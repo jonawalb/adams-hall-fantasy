@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "scoringPeriodId": 12,
- "archivedAt": "2026-11-27T15:58:11.583Z",
+ "archivedAt": "2026-11-28T14:54:21.296Z",
  "matchups": [
   {
    "id": 56,
@@ -94,7 +94,7 @@
       "name": "Rico Dowdle",
       "pos": "RB",
       "slot": "BE",
-      "points": 0
+      "points": 6.4
      },
      {
       "playerId": 3046439,
@@ -191,7 +191,7 @@
       "name": "Jaylen Warren",
       "pos": "RB",
       "slot": "RB",
-      "points": 0
+      "points": 5.6000000000000005
      },
      {
       "playerId": 4360310,
@@ -247,7 +247,7 @@
       "name": "Pat Freiermuth",
       "pos": "TE",
       "slot": "TE",
-      "points": 0
+      "points": 1.1
      },
      {
       "playerId": 4038441,
@@ -343,7 +343,7 @@
       "name": "Chris Boswell",
       "pos": "K",
       "slot": "K",
-      "points": 0
+      "points": 10
      },
      {
       "playerId": -16030,
@@ -433,7 +433,7 @@
       "name": "DK Metcalf",
       "pos": "WR",
       "slot": "BE",
-      "points": 0
+      "points": 12.6
      },
      {
       "playerId": 3916148,
@@ -496,7 +496,7 @@
       "name": "Bo Nix",
       "pos": "QB",
       "slot": "QB",
-      "points": 0
+      "points": 1.46
      },
      {
       "playerId": 4575131,
@@ -696,7 +696,7 @@
       "name": "Steelers D/ST",
       "pos": "D/ST",
       "slot": "BE",
-      "points": 0
+      "points": 26
      },
      {
       "playerId": 4036133,
@@ -792,7 +792,7 @@
       "name": "Jaylen Waddle",
       "pos": "WR",
       "slot": "WR",
-      "points": 0
+      "points": 10.3
      },
      {
       "playerId": 4882093,
@@ -883,7 +883,7 @@
       "name": "Mason Rudolph",
       "pos": "QB",
       "slot": "QB",
-      "points": 0
+      "points": 9.68
      }
     ]
    },
@@ -987,7 +987,7 @@
       "name": "Broncos D/ST",
       "pos": "D/ST",
       "slot": "BE",
-      "points": 0
+      "points": 8
      },
      {
       "playerId": 3122840,
@@ -1097,7 +1097,7 @@
       "name": "Germie Bernard",
       "pos": "WR",
       "slot": "BE",
-      "points": 0
+      "points": 6.800000000000001
      },
      {
       "playerId": 4373626,
@@ -1158,7 +1158,7 @@
       "playerId": 4258173,
       "name": "Nico Collins",
       "pos": "WR",
-      "slot": "BE",
+      "slot": "WR",
       "points": 0
      },
      {
@@ -1200,7 +1200,7 @@
       "playerId": 4432620,
       "name": "Parker Washington",
       "pos": "WR",
-      "slot": "WR",
+      "slot": "BE",
       "points": 0
      },
      {
@@ -1236,7 +1236,7 @@
       "name": "Jonah Coleman",
       "pos": "RB",
       "slot": "RB",
-      "points": 0
+      "points": 15.2
      },
      {
       "playerId": 2971573,
