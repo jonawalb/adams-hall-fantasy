@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "scoringPeriodId": 12,
- "archivedAt": "2026-11-28T14:54:21.296Z",
+ "archivedAt": "2026-11-29T14:53:29.995Z",
  "matchups": [
   {
    "id": 56,
@@ -450,24 +450,10 @@
       "points": 3.6000000000000005
      },
      {
-      "playerId": 3054850,
-      "name": "Alvin Kamara",
-      "pos": "RB",
-      "slot": "BE",
-      "points": 0
-     },
-     {
       "playerId": -16016,
       "name": "Vikings D/ST",
       "pos": "D/ST",
       "slot": "D/ST",
-      "points": 0
-     },
-     {
-      "playerId": 15818,
-      "name": "Keenan Allen",
-      "pos": "WR",
-      "slot": "BE",
       "points": 0
      },
      {
@@ -501,6 +487,20 @@
      {
       "playerId": 4575131,
       "name": "Jacory Croskey-Merritt",
+      "pos": "RB",
+      "slot": "BE",
+      "points": 0
+     },
+     {
+      "playerId": 4366031,
+      "name": "Tank Dell",
+      "pos": "WR",
+      "slot": "BE",
+      "points": 0
+     },
+     {
+      "playerId": 4360569,
+      "name": "Jordan Mason",
       "pos": "RB",
       "slot": "BE",
       "points": 0
@@ -778,13 +778,6 @@
       "name": "Jaxon Smith-Njigba",
       "pos": "WR",
       "slot": "WR",
-      "points": 0
-     },
-     {
-      "playerId": 4047646,
-      "name": "A.J. Brown",
-      "pos": "WR",
-      "slot": "BE",
       "points": 0
      },
      {

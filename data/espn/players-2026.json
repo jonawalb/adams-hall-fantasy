@@ -1071,7 +1071,7 @@
   "id": 3128444,
   "name": "Matthew Wright",
   "pos": "K",
-  "proTeamId": 0
+  "proTeamId": 10
  },
  "3128452": {
   "id": 3128452,
@@ -1587,7 +1587,7 @@
   "id": 4034862,
   "name": "Jack Stoll",
   "pos": "TE",
-  "proTeamId": 25
+  "proTeamId": 14
  },
  "4034946": {
   "id": 4034946,
@@ -2223,7 +2223,7 @@
   "id": 4241479,
   "name": "Tua Tagovailoa",
   "pos": "QB",
-  "proTeamId": 1
+  "proTeamId": 0
  },
  "4241555": {
   "id": 4241555,
@@ -2445,7 +2445,7 @@
   "id": 4244856,
   "name": "Austin Trammell",
   "pos": "WR",
-  "proTeamId": 0
+  "proTeamId": 30
  },
  "4245131": {
   "id": 4245131,
@@ -4149,7 +4149,7 @@
   "id": 4430684,
   "name": "Treyton Welch",
   "pos": "TE",
-  "proTeamId": 0
+  "proTeamId": 18
  },
  "4430723": {
   "id": 4430723,
@@ -5193,7 +5193,7 @@
   "id": 4685477,
   "name": "Jam Miller",
   "pos": "RB",
-  "proTeamId": 0
+  "proTeamId": 1
  },
  "4685489": {
   "id": 4685489,
@@ -5631,7 +5631,7 @@
   "id": 4722893,
   "name": "Jaleel McLaughlin",
   "pos": "RB",
-  "proTeamId": 5
+  "proTeamId": 0
  },
  "4722908": {
   "id": 4722908,
@@ -5835,7 +5835,7 @@
   "id": 4877203,
   "name": "Gage Larvadain",
   "pos": "WR",
-  "proTeamId": 0
+  "proTeamId": 33
  },
  "4877706": {
   "id": 4877706,
