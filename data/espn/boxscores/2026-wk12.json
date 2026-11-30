@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "scoringPeriodId": 12,
- "archivedAt": "2026-11-30T01:42:21.862Z",
+ "archivedAt": "2026-11-30T11:20:35.012Z",
  "matchups": [
   {
    "id": 56,
@@ -163,7 +163,7 @@
       "name": "Quinshon Judkins",
       "pos": "RB",
       "slot": "RB",
-      "points": 0.1
+      "points": 8.600000000000001
      },
      {
       "playerId": 4431459,
@@ -212,7 +212,7 @@
       "name": "KC Concepcion",
       "pos": "WR",
       "slot": "FLEX",
-      "points": 1.5
+      "points": 11.3
      },
      {
       "playerId": 2577417,
@@ -461,14 +461,14 @@
       "name": "Matt Gay",
       "pos": "K",
       "slot": "K",
-      "points": 0
+      "points": 13
      },
      {
       "playerId": 4428718,
       "name": "Tre Tucker",
       "pos": "WR",
       "slot": "BE",
-      "points": 0
+      "points": 3.4000000000000004
      },
      {
       "playerId": 4696044,
@@ -627,7 +627,7 @@
       "name": "Michael Mayer",
       "pos": "TE",
       "slot": "TE",
-      "points": 1.1
+      "points": 18.3
      },
      {
       "playerId": 4432773,
@@ -752,7 +752,7 @@
       "name": "Dylan Sampson",
       "pos": "RB",
       "slot": "RB",
-      "points": -0.1
+      "points": 6.1
      },
      {
       "playerId": -16019,
@@ -806,7 +806,7 @@
       "name": "Harold Fannin Jr.",
       "pos": "TE",
       "slot": "TE",
-      "points": 3.5
+      "points": 10.9
      },
      {
       "playerId": 4608686,
@@ -987,7 +987,7 @@
       "name": "Deshaun Watson",
       "pos": "QB",
       "slot": "QB",
-      "points": 1.68
+      "points": 17.4
      },
      {
       "playerId": 4360438,
@@ -1145,7 +1145,7 @@
       "name": "Ashton Jeanty",
       "pos": "RB",
       "slot": "FLEX",
-      "points": 0.9
+      "points": 13.8
      },
      {
       "playerId": 4258173,
