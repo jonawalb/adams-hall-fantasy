@@ -41312,5 +41312,34 @@
   "status": "EXECUTED",
   "teamId": 10,
   "type": "WAIVER"
+ },
+ {
+  "bidAmount": 0,
+  "executionType": "PROCESS",
+  "id": "4928549e-4afe-41fe-b837-4e4d7bb48539",
+  "isActingAsTeamOwner": false,
+  "isLeagueManager": false,
+  "isPending": false,
+  "items": [
+   {
+    "fromLineupSlotId": -1,
+    "fromTeamId": 0,
+    "isKeeper": false,
+    "overallPickNumber": 0,
+    "playerId": 4696044,
+    "toLineupSlotId": 20,
+    "toTeamId": 12,
+    "type": "ADD"
+   }
+  ],
+  "memberId": "NightlyLeagueUpdateTaskProcessor",
+  "processDate": 1796288156935,
+  "proposedDate": 1796288156772,
+  "rating": 0,
+  "relatedTransactionId": "2400a328-838a-4884-8c35-9f16b59a936b",
+  "scoringPeriodId": 13,
+  "status": "EXECUTED",
+  "teamId": 12,
+  "type": "WAIVER"
  }
 ]

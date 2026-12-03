@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "scoringPeriodId": 13,
- "archivedAt": "2026-12-03T06:02:28.496Z",
+ "archivedAt": "2026-12-03T14:25:34.226Z",
  "matchups": [
   {
    "id": 61,
@@ -495,6 +495,13 @@
       "playerId": 3052587,
       "name": "Baker Mayfield",
       "pos": "QB",
+      "slot": "BE",
+      "points": 0
+     },
+     {
+      "playerId": 4696044,
+      "name": "Kaelon Black",
+      "pos": "RB",
       "slot": "BE",
       "points": 0
      }

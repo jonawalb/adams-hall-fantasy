@@ -53,17 +53,33 @@
    "source": "{63997D52-0196-4BC4-B322-161E7342C352}"
   },
   "date": 1692632484456,
-  "dateEdited": 1796231833282,
+  "dateEdited": 1796288157288,
   "id": "fe4a54bf-0800-33f3-a06e-f0d44c44f4a0",
   "isDeleted": false,
   "isEdited": true,
   "lastUpdateInfo": {
    "clientAddress": null,
-   "date": 1796231833282,
+   "date": 1796288157288,
    "platform": null,
    "source": "LM"
   },
   "messages": [
+   {
+    "author": "LM",
+    "creationInfo": {
+     "clientAddress": null,
+     "date": 1796288157288,
+     "platform": null,
+     "source": "LM"
+    },
+    "date": 1796288157288,
+    "id": "9ade01af-2be5-4446-a85a-067e9e9ae68b",
+    "isAlternateFormat": false,
+    "isDeleted": false,
+    "isEdited": false,
+    "messageTypeId": 273,
+    "topicId": "fe4a54bf-0800-33f3-a06e-f0d44c44f4a0"
+   },
    {
     "author": "LM",
     "creationInfo": {
@@ -3825,7 +3841,7 @@
     "topicId": "fe4a54bf-0800-33f3-a06e-f0d44c44f4a0"
    }
   ],
-  "totalMessageCount": 233,
+  "totalMessageCount": 234,
   "type": "CHAT_ALL_MEMBERS"
  },
  {
@@ -65845,6 +65861,51 @@
    }
   ],
   "targetId": 13,
+  "totalMessageCount": 1,
+  "type": "ACTIVITY_TRANSACTIONS"
+ },
+ {
+  "author": "NightlyLeagueUpdateTaskProcessor",
+  "creationInfo": {
+   "clientAddress": null,
+   "date": 1796288157278,
+   "platform": "lm-processor",
+   "source": "NightlyLeagueUpdateTaskProcessor"
+  },
+  "date": 1796288157278,
+  "dateEdited": 1796288157278,
+  "for": 1,
+  "id": "02c4072d-d896-4d07-ada0-36222ac1ef2f",
+  "isDeleted": false,
+  "isEdited": true,
+  "lastUpdateInfo": {
+   "clientAddress": null,
+   "date": 1796288157278,
+   "platform": "lm-processor",
+   "source": "NightlyLeagueUpdateTaskProcessor"
+  },
+  "messages": [
+   {
+    "author": "NightlyLeagueUpdateTaskProcessor",
+    "creationInfo": {
+     "clientAddress": null,
+     "date": 1796288157278,
+     "platform": "lm-processor",
+     "source": "NightlyLeagueUpdateTaskProcessor"
+    },
+    "date": 1796288157278,
+    "for": 1,
+    "from": 0,
+    "id": "32b54318-8727-4614-b72c-3fcf1fca747b",
+    "isAlternateFormat": false,
+    "isDeleted": false,
+    "isEdited": false,
+    "messageTypeId": 180,
+    "targetId": 4696044,
+    "to": 12,
+    "topicId": "02c4072d-d896-4d07-ada0-36222ac1ef2f"
+   }
+  ],
   "totalMessageCount": 1,
   "type": "ACTIVITY_TRANSACTIONS"
  }
