@@ -2,7 +2,7 @@
  "season": 2026,
  "week": 14,
  "poll": "AP Top 25",
- "fetchedAt": "2026-12-02T00:53:33.506Z",
+ "fetchedAt": "2026-12-03T06:02:23.085Z",
  "rankings": [
   {
    "rank": 1,
@@ -316,7 +316,7 @@
    "venue": "Williams Stadium (VA)",
    "broadcast": "CBSSN",
    "spread": "LIB -13.5",
-   "overUnder": 51.5,
+   "overUnder": 50.5,
    "headline": null,
    "home": {
     "abbr": "LIB",
@@ -352,8 +352,8 @@
    "detail": "12/4 - 7:00 PM EST",
    "venue": "Allen E. Paulson Stadium",
    "broadcast": "ESPN",
-   "spread": "GASO -2.5",
-   "overUnder": 52.5,
+   "spread": "GASO -3",
+   "overUnder": 51.5,
    "headline": null,
    "home": {
     "abbr": "GASO",
@@ -426,7 +426,7 @@
    "detail": "12/4 - 8:00 PM EST",
    "venue": "Albertsons Stadium",
    "broadcast": "CBS",
-   "spread": "BOIS -16.5",
+   "spread": "BOIS -17.5",
    "overUnder": 57.5,
    "headline": null,
    "home": {
@@ -500,8 +500,8 @@
    "detail": "12/5 - 12:00 PM EST",
    "venue": "Bank of America Stadium",
    "broadcast": "ABC",
-   "spread": "MIA -3.5",
-   "overUnder": 57.5,
+   "spread": "MIA -3",
+   "overUnder": 56.5,
    "headline": null,
    "home": {
     "abbr": "MIA",
@@ -574,8 +574,8 @@
    "detail": "12/5 - 4:00 PM EST",
    "venue": "Mercedes-Benz Stadium",
    "broadcast": "ABC",
-   "spread": "UGA -9.5",
-   "overUnder": 44.5,
+   "spread": "UGA -8.5",
+   "overUnder": 43.5,
    "headline": null,
    "home": {
     "abbr": "UGA",
@@ -648,7 +648,7 @@
    "detail": "12/5 - 8:00 PM EST",
    "venue": "Alamodome",
    "broadcast": "ABC",
-   "spread": "UTSA -7",
+   "spread": "UTSA -6.5",
    "overUnder": 54.5,
    "headline": null,
    "home": {

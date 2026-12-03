@@ -2265,7 +2265,7 @@
   "id": 4241985,
   "name": "J.K. Dobbins",
   "pos": "RB",
-  "proTeamId": 7
+  "proTeamId": 0
  },
  "4242214": {
   "id": 4242214,
@@ -3441,7 +3441,7 @@
   "id": 4379401,
   "name": "John FitzPatrick",
   "pos": "TE",
-  "proTeamId": 0
+  "proTeamId": 12
  },
  "4379405": {
   "id": 4379405,
