@@ -2,7 +2,7 @@
  "season": 2026,
  "week": 14,
  "poll": "AP Top 25",
- "fetchedAt": "2026-12-03T14:25:30.861Z",
+ "fetchedAt": "2026-12-04T08:29:08.827Z",
  "rankings": [
   {
    "rank": 1,
@@ -315,7 +315,7 @@
    "detail": "12/4 - 6:00 PM EST",
    "venue": "Williams Stadium (VA)",
    "broadcast": "CBSSN",
-   "spread": "LIB -13.5",
+   "spread": "LIB -12.5",
    "overUnder": 50.5,
    "headline": null,
    "home": {
@@ -463,7 +463,7 @@
    "detail": "12/4 - 9:00 PM EST",
    "venue": "University Stadium (NM)",
    "broadcast": "Fox",
-   "spread": "UNM -7",
+   "spread": "UNM -9.5",
    "overUnder": 39.5,
    "headline": null,
    "home": {
@@ -501,7 +501,7 @@
    "venue": "Bank of America Stadium",
    "broadcast": "ABC",
    "spread": "MIA -3",
-   "overUnder": 56.5,
+   "overUnder": 57.5,
    "headline": null,
    "home": {
     "abbr": "MIA",
@@ -574,7 +574,7 @@
    "detail": "12/5 - 4:00 PM EST",
    "venue": "Mercedes-Benz Stadium",
    "broadcast": "ABC",
-   "spread": "UGA -8.5",
+   "spread": "UGA -7.5",
    "overUnder": 43.5,
    "headline": null,
    "home": {
@@ -648,8 +648,8 @@
    "detail": "12/5 - 8:00 PM EST",
    "venue": "Alamodome",
    "broadcast": "ABC",
-   "spread": "UTSA -6.5",
-   "overUnder": 54.5,
+   "spread": "UTSA -4.5",
+   "overUnder": 56.5,
    "headline": null,
    "home": {
     "abbr": "UTSA",
