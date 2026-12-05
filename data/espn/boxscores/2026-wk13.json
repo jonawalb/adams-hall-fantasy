@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "scoringPeriodId": 13,
- "archivedAt": "2026-12-04T14:12:00.865Z",
+ "archivedAt": "2026-12-05T15:01:56.399Z",
  "matchups": [
   {
    "id": 61,
@@ -411,7 +411,7 @@
       "playerId": 4882093,
       "name": "Bhayshul Tuten",
       "pos": "RB",
-      "slot": "RB",
+      "slot": "BE",
       "points": 0
      },
      {
@@ -432,7 +432,7 @@
       "playerId": 4608686,
       "name": "Kyle Monangai",
       "pos": "RB",
-      "slot": "BE",
+      "slot": "RB",
       "points": 0
      },
      {
@@ -556,7 +556,7 @@
       "playerId": 4239993,
       "name": "Tee Higgins",
       "pos": "WR",
-      "slot": "BE",
+      "slot": "FLEX",
       "points": 0
      },
      {
@@ -570,14 +570,14 @@
       "playerId": 4685512,
       "name": "Jadarian Price",
       "pos": "RB",
-      "slot": "FLEX",
+      "slot": "BE",
       "points": 0
      },
      {
       "playerId": 4432620,
       "name": "Parker Washington",
       "pos": "WR",
-      "slot": "BE",
+      "slot": "IR",
       "points": 0
      },
      {
@@ -628,6 +628,13 @@
       "pos": "D/ST",
       "slot": "D/ST",
       "points": 0
+     },
+     {
+      "playerId": 4879194,
+      "name": "Josh Cameron",
+      "pos": "WR",
+      "slot": "BE",
+      "points": 0
      }
     ]
    },
@@ -674,7 +681,7 @@
       "playerId": 4426348,
       "name": "Jayden Daniels",
       "pos": "QB",
-      "slot": "QB",
+      "slot": "BE",
       "points": 0
      },
      {
@@ -716,7 +723,7 @@
       "playerId": 2577417,
       "name": "Dak Prescott",
       "pos": "QB",
-      "slot": "BE",
+      "slot": "QB",
       "points": 0
      },
      {
