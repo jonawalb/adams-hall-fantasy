@@ -2,7 +2,7 @@
  "season": 2026,
  "week": 14,
  "poll": "AP Top 25",
- "fetchedAt": "2026-12-05T15:01:52.792Z",
+ "fetchedAt": "2026-12-06T15:01:37.308Z",
  "rankings": [
   {
    "rank": 1,
@@ -495,14 +495,14 @@
    "id": "401858318",
    "date": "2026-12-05T17:00Z",
    "name": "WAKE VS MIA",
-   "state": "pre",
-   "completed": false,
-   "detail": "12/5 - 12:00 PM EST",
+   "state": "post",
+   "completed": true,
+   "detail": "Final",
    "venue": "Bank of America Stadium",
    "broadcast": "ABC",
-   "spread": "MIA -3",
-   "overUnder": 58.5,
-   "headline": null,
+   "spread": null,
+   "overUnder": null,
+   "headline": "Gio Lopez and No. 7 Wake Forest battle back to beat No. 4 Miami 34-31 for ACC title, CFP berth",
    "home": {
     "abbr": "MIA",
     "name": "Miami Hurricanes",
@@ -510,8 +510,8 @@
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2390.png",
     "color": "f47423",
     "rank": 6,
-    "score": 0,
-    "record": "11-1",
+    "score": 31,
+    "record": "11-2",
     "conferenceId": "1",
     "winner": false
    },
@@ -522,23 +522,23 @@
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/154.png",
     "color": "ceb888",
     "rank": 7,
-    "score": 0,
-    "record": "11-1",
+    "score": 34,
+    "record": "12-1",
     "conferenceId": "1",
-    "winner": false
+    "winner": true
    }
   },
   {
    "id": "401869536",
    "date": "2026-12-05T17:00Z",
    "name": "TOL VS BUFF",
-   "state": "pre",
-   "completed": false,
-   "detail": "12/5 - 12:00 PM EST",
+   "state": "post",
+   "completed": true,
+   "detail": "Final",
    "venue": "Ford Field",
    "broadcast": "ESPN",
-   "spread": "TOL -7.5",
-   "overUnder": 49.5,
+   "spread": null,
+   "overUnder": null,
    "headline": null,
    "home": {
     "abbr": "BUFF",
@@ -547,8 +547,8 @@
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2084.png",
     "color": "005bbb",
     "rank": null,
-    "score": 0,
-    "record": "9-3",
+    "score": 16,
+    "record": "9-4",
     "conferenceId": "15",
     "winner": false
    },
@@ -559,24 +559,24 @@
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2649.png",
     "color": "0b2240",
     "rank": null,
-    "score": 0,
-    "record": "10-2",
+    "score": 17,
+    "record": "11-2",
     "conferenceId": "15",
-    "winner": false
+    "winner": true
    }
   },
   {
    "id": "401869545",
    "date": "2026-12-05T21:00Z",
    "name": "TEX VS UGA",
-   "state": "pre",
-   "completed": false,
-   "detail": "12/5 - 4:00 PM EST",
+   "state": "post",
+   "completed": true,
+   "detail": "Final",
    "venue": "Mercedes-Benz Stadium",
    "broadcast": "ABC",
-   "spread": "UGA -8.5",
-   "overUnder": 43.5,
-   "headline": null,
+   "spread": null,
+   "overUnder": null,
+   "headline": "No. 1 Georgia beats No. 5 Texas 34-17 to close out SEC title game era with 3rd straight championship",
    "home": {
     "abbr": "UGA",
     "name": "Georgia Bulldogs",
@@ -584,10 +584,10 @@
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/61.png",
     "color": "ba0c2f",
     "rank": 1,
-    "score": 0,
-    "record": "11-1",
+    "score": 34,
+    "record": "12-1",
     "conferenceId": "8",
-    "winner": false
+    "winner": true
    },
    "away": {
     "abbr": "TEX",
@@ -596,8 +596,8 @@
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/251.png",
     "color": "af5c37",
     "rank": 3,
-    "score": 0,
-    "record": "10-2",
+    "score": 17,
+    "record": "10-3",
     "conferenceId": "8",
     "winner": false
    }
@@ -606,14 +606,14 @@
    "id": "401869534",
    "date": "2026-12-06T01:00Z",
    "name": "UCLA VS IU",
-   "state": "pre",
-   "completed": false,
-   "detail": "12/5 - 8:00 PM EST",
+   "state": "post",
+   "completed": true,
+   "detail": "Final",
    "venue": "Lucas Oil Stadium",
    "broadcast": "Fox",
-   "spread": "IU -14",
-   "overUnder": 38.5,
-   "headline": null,
+   "spread": null,
+   "overUnder": null,
+   "headline": "No. 10 Indiana takes playoff spot with 31-21 win over No. 15 UCLA in Big Ten title game",
    "home": {
     "abbr": "IU",
     "name": "Indiana Hoosiers",
@@ -621,10 +621,10 @@
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/84.png",
     "color": "970310",
     "rank": 11,
-    "score": 0,
-    "record": "10-2",
+    "score": 31,
+    "record": "11-2",
     "conferenceId": "5",
-    "winner": false
+    "winner": true
    },
    "away": {
     "abbr": "UCLA",
@@ -633,8 +633,8 @@
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/26.png",
     "color": "2774ae",
     "rank": 14,
-    "score": 0,
-    "record": "10-2",
+    "score": 21,
+    "record": "10-3",
     "conferenceId": "5",
     "winner": false
    }
@@ -643,13 +643,13 @@
    "id": "401869532",
    "date": "2026-12-06T01:00Z",
    "name": "UNT @ UTSA",
-   "state": "pre",
-   "completed": false,
-   "detail": "12/5 - 8:00 PM EST",
+   "state": "post",
+   "completed": true,
+   "detail": "Final/OT",
    "venue": "Alamodome",
    "broadcast": "ABC",
-   "spread": "UTSA -4.5",
-   "overUnder": 57.5,
+   "spread": null,
+   "overUnder": null,
    "headline": null,
    "home": {
     "abbr": "UTSA",
@@ -658,10 +658,10 @@
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2636.png",
     "color": "0c2340",
     "rank": null,
-    "score": 0,
-    "record": "10-2",
+    "score": 39,
+    "record": "11-2",
     "conferenceId": "151",
-    "winner": false
+    "winner": true
    },
    "away": {
     "abbr": "UNT",
@@ -670,8 +670,8 @@
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/249.png",
     "color": "068f33",
     "rank": null,
-    "score": 0,
-    "record": "8-4",
+    "score": 38,
+    "record": "8-5",
     "conferenceId": "151",
     "winner": false
    }

@@ -393,7 +393,7 @@
   "id": 2579604,
   "name": "Phillip Dorsett II",
   "pos": "WR",
-  "proTeamId": 0
+  "proTeamId": 22
  },
  "2580216": {
   "id": 2580216,
@@ -2025,7 +2025,7 @@
   "id": 4239934,
   "name": "AJ Dillon",
   "pos": "RB",
-  "proTeamId": 0
+  "proTeamId": 21
  },
  "4239944": {
   "id": 4239944,
@@ -2643,7 +2643,7 @@
   "id": 4259592,
   "name": "Sean Clifford",
   "pos": "QB",
-  "proTeamId": 0
+  "proTeamId": 4
  },
  "4259619": {
   "id": 4259619,
@@ -5565,7 +5565,7 @@
   "id": 4708486,
   "name": "Jimmy Horn Jr.",
   "pos": "WR",
-  "proTeamId": 0
+  "proTeamId": 5
  },
  "4709392": {
   "id": 4709392,
@@ -5859,7 +5859,7 @@
   "id": 4878878,
   "name": "Amar Johnson",
   "pos": "RB",
-  "proTeamId": 0
+  "proTeamId": 24
  },
  "4879194": {
   "id": 4879194,

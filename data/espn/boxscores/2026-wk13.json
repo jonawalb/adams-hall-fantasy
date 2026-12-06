@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "scoringPeriodId": 13,
- "archivedAt": "2026-12-05T15:01:56.399Z",
+ "archivedAt": "2026-12-06T15:01:40.202Z",
  "matchups": [
   {
    "id": 61,
@@ -457,13 +457,6 @@
       "points": 0
      },
      {
-      "playerId": -16002,
-      "name": "Bills D/ST",
-      "pos": "D/ST",
-      "slot": "BE",
-      "points": 0
-     },
-     {
       "playerId": 3916433,
       "name": "Jakobi Meyers",
       "pos": "WR",
@@ -501,6 +494,13 @@
      {
       "playerId": 4696044,
       "name": "Kaelon Black",
+      "pos": "RB",
+      "slot": "BE",
+      "points": 0
+     },
+     {
+      "playerId": 4887558,
+      "name": "Emanuel Wilson",
       "pos": "RB",
       "slot": "BE",
       "points": 0
@@ -556,21 +556,14 @@
       "playerId": 4239993,
       "name": "Tee Higgins",
       "pos": "WR",
-      "slot": "FLEX",
+      "slot": "WR",
       "points": 0
      },
      {
       "playerId": 4685278,
       "name": "Luther Burden III",
       "pos": "WR",
-      "slot": "WR",
-      "points": 0
-     },
-     {
-      "playerId": 4685512,
-      "name": "Jadarian Price",
-      "pos": "RB",
-      "slot": "BE",
+      "slot": "FLEX",
       "points": 0
      },
      {
@@ -633,6 +626,13 @@
       "playerId": 4879194,
       "name": "Josh Cameron",
       "pos": "WR",
+      "slot": "BE",
+      "points": 0
+     },
+     {
+      "playerId": -16003,
+      "name": "Bears D/ST",
+      "pos": "D/ST",
       "slot": "BE",
       "points": 0
      }
