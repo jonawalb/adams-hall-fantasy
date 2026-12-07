@@ -2397,7 +2397,7 @@
   "id": 4243322,
   "name": "Jake Haener",
   "pos": "QB",
-  "proTeamId": 0
+  "proTeamId": 19
  },
  "4243331": {
   "id": 4243331,
@@ -3448,6 +3448,12 @@
   "name": "Jaylen Johnson",
   "pos": "WR",
   "proTeamId": 0
+ },
+ "4379769": {
+  "id": 4379769,
+  "name": "Qadir Ismail",
+  "pos": "TE",
+  "proTeamId": 3
  },
  "4382466": {
   "id": 4382466,
@@ -5410,6 +5416,12 @@
   "name": "Jalin Hyatt",
   "pos": "WR",
   "proTeamId": 19
+ },
+ "4692796": {
+  "id": 4692796,
+  "name": "Nick DeGennaro",
+  "pos": "WR",
+  "proTeamId": 28
  },
  "4692835": {
   "id": 4692835,
