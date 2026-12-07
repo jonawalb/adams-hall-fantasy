@@ -2265,7 +2265,7 @@
   "id": 4241985,
   "name": "J.K. Dobbins",
   "pos": "RB",
-  "proTeamId": 0
+  "proTeamId": 30
  },
  "4242214": {
   "id": 4242214,
@@ -4774,6 +4774,12 @@
   "name": "Jacory Croskey-Merritt",
   "pos": "RB",
   "proTeamId": 28
+ },
+ "4575558": {
+  "id": 4575558,
+  "name": "Josh Kelly",
+  "pos": "WR",
+  "proTeamId": 34
  },
  "4575665": {
   "id": 4575665,

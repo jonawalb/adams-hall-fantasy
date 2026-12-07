@@ -6245,17 +6245,17 @@
       "score": 0
      },
      "odds": {
-      "provider": "DraftKings",
+      "provider": "Draft Kings",
       "details": "SEA -6.5",
       "overUnder": 51.5,
       "moneyline": {
-       "home": "-298",
-       "away": "+243"
+       "home": "-276",
+       "away": "+227"
       }
      }
     }
    ]
   }
  },
- "fetchedAt": "2026-12-07T11:14:00.481Z"
+ "fetchedAt": "2026-12-07T18:08:26.850Z"
 }
