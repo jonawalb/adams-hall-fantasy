@@ -53,17 +53,50 @@
    "source": "{63997D52-0196-4BC4-B322-161E7342C352}"
   },
   "date": 1692632484456,
-  "dateEdited": 1796578130538,
+  "dateEdited": 1796747272228,
   "id": "fe4a54bf-0800-33f3-a06e-f0d44c44f4a0",
   "isDeleted": false,
   "isEdited": true,
   "lastUpdateInfo": {
    "clientAddress": null,
-   "date": 1796578130538,
+   "date": 1796747272228,
    "platform": null,
    "source": "LM"
   },
   "messages": [
+   {
+    "author": "LM",
+    "creationInfo": {
+     "clientAddress": null,
+     "date": 1796747272228,
+     "platform": null,
+     "source": "LM"
+    },
+    "date": 1796747272228,
+    "id": "765ac029-f25a-4fc9-a7fa-ec9419032cfc",
+    "isAlternateFormat": false,
+    "isDeleted": false,
+    "isEdited": false,
+    "messageTypeId": 281,
+    "topicId": "fe4a54bf-0800-33f3-a06e-f0d44c44f4a0"
+   },
+   {
+    "author": "LM",
+    "content": "What a matchup! Check out your league's recap in the Fantasy app.",
+    "creationInfo": {
+     "clientAddress": null,
+     "date": 1796747272228,
+     "platform": null,
+     "source": "LM"
+    },
+    "date": 1796747272228,
+    "id": "49ad2fdf-69bd-40ce-8c8b-9dd6b5379f02",
+    "isAlternateFormat": false,
+    "isDeleted": false,
+    "isEdited": false,
+    "messageTypeId": 270,
+    "topicId": "fe4a54bf-0800-33f3-a06e-f0d44c44f4a0"
+   },
    {
     "author": "LM",
     "creationInfo": {
@@ -3985,7 +4018,7 @@
     "topicId": "fe4a54bf-0800-33f3-a06e-f0d44c44f4a0"
    }
   ],
-  "totalMessageCount": 243,
+  "totalMessageCount": 245,
   "type": "CHAT_ALL_MEMBERS"
  },
  {
@@ -68175,6 +68208,71 @@
   ],
   "targetId": 13,
   "totalMessageCount": 1,
+  "type": "ACTIVITY_TRANSACTIONS"
+ },
+ {
+  "author": "{C2489537-0A8B-4E67-9914-7A2C71341A12}",
+  "creationInfo": {
+   "clientAddress": null,
+   "date": 1796744952104,
+   "platform": "espn-fantasy-app-ios",
+   "source": "{C2489537-0A8B-4E67-9914-7A2C71341A12}"
+  },
+  "date": 1796744952104,
+  "dateEdited": 1796744952104,
+  "id": "2ccd4727-802e-4c3b-b05d-408848d182b1",
+  "isDeleted": false,
+  "isEdited": true,
+  "lastUpdateInfo": {
+   "clientAddress": null,
+   "date": 1796744952104,
+   "platform": "espn-fantasy-app-ios",
+   "source": "{C2489537-0A8B-4E67-9914-7A2C71341A12}"
+  },
+  "messages": [
+   {
+    "author": "{C2489537-0A8B-4E67-9914-7A2C71341A12}",
+    "creationInfo": {
+     "clientAddress": null,
+     "date": 1796744952104,
+     "platform": "espn-fantasy-app-ios",
+     "source": "{C2489537-0A8B-4E67-9914-7A2C71341A12}"
+    },
+    "date": 1796744952104,
+    "for": 10,
+    "from": 20,
+    "id": "60c52672-726e-4a9a-a496-54f7954a1490",
+    "isAlternateFormat": false,
+    "isDeleted": false,
+    "isEdited": false,
+    "messageTypeId": 188,
+    "targetId": -16012,
+    "to": 16,
+    "topicId": "2ccd4727-802e-4c3b-b05d-408848d182b1"
+   },
+   {
+    "author": "{C2489537-0A8B-4E67-9914-7A2C71341A12}",
+    "creationInfo": {
+     "clientAddress": null,
+     "date": 1796744952104,
+     "platform": "espn-fantasy-app-ios",
+     "source": "{C2489537-0A8B-4E67-9914-7A2C71341A12}"
+    },
+    "date": 1796744952104,
+    "for": 10,
+    "from": 16,
+    "id": "8e36d385-3bd4-4dd3-9bec-b6ae0c4680d3",
+    "isAlternateFormat": false,
+    "isDeleted": false,
+    "isEdited": false,
+    "messageTypeId": 188,
+    "targetId": -16004,
+    "to": 20,
+    "topicId": "2ccd4727-802e-4c3b-b05d-408848d182b1"
+   }
+  ],
+  "targetId": 14,
+  "totalMessageCount": 2,
   "type": "ACTIVITY_TRANSACTIONS"
  }
 ]
