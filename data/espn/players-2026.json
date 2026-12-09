@@ -1179,7 +1179,7 @@
   "id": 3886598,
   "name": "Jauan Jennings",
   "pos": "WR",
-  "proTeamId": 16
+  "proTeamId": 0
  },
  "3886809": {
   "id": 3886809,
@@ -1497,7 +1497,7 @@
   "id": 3929785,
   "name": "Nick Westbrook-Ikhine",
   "pos": "WR",
-  "proTeamId": 11
+  "proTeamId": 0
  },
  "3929914": {
   "id": 3929914,
@@ -2079,7 +2079,7 @@
   "id": 4240573,
   "name": "Ihmir Smith-Marsette",
   "pos": "WR",
-  "proTeamId": 0
+  "proTeamId": 33
  },
  "4240577": {
   "id": 4240577,

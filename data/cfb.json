@@ -2,7 +2,7 @@
  "season": 2026,
  "week": 15,
  "poll": "AP Top 25",
- "fetchedAt": "2026-12-08T17:32:23.071Z",
+ "fetchedAt": "2026-12-09T19:50:15.159Z",
  "rankings": [
   {
    "rank": 1,
@@ -315,7 +315,7 @@
    "detail": "12/12 - 3:00 PM EST",
    "venue": "MetLife Stadium",
    "broadcast": "CBS",
-   "spread": "NAVY -1.5",
+   "spread": "NAVY -2.5",
    "overUnder": 37.5,
    "headline": null,
    "home": {
