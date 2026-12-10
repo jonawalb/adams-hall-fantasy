@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "scoringPeriodId": 14,
- "archivedAt": "2026-12-09T19:50:18.898Z",
+ "archivedAt": "2026-12-10T02:17:22.329Z",
  "matchups": [
   {
    "id": 66,
@@ -983,17 +983,24 @@
       "points": 0
      },
      {
-      "playerId": -16021,
-      "name": "Eagles D/ST",
-      "pos": "D/ST",
-      "slot": "D/ST",
-      "points": 0
-     },
-     {
       "playerId": 4367209,
       "name": "Greg Dulcich",
       "pos": "TE",
       "slot": "TE",
+      "points": 0
+     },
+     {
+      "playerId": -16033,
+      "name": "Ravens D/ST",
+      "pos": "D/ST",
+      "slot": "BE",
+      "points": 0
+     },
+     {
+      "playerId": -16030,
+      "name": "Jaguars D/ST",
+      "pos": "D/ST",
+      "slot": "D/ST",
       "points": 0
      }
     ]
