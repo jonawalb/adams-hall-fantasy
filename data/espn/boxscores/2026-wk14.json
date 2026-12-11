@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "scoringPeriodId": 14,
- "archivedAt": "2026-12-10T21:47:52.915Z",
+ "archivedAt": "2026-12-11T07:00:21.747Z",
  "matchups": [
   {
    "id": 66,
@@ -308,7 +308,7 @@
       "name": "Aaron Jones Sr.",
       "pos": "RB",
       "slot": "RB",
-      "points": 0
+      "points": 9.700000000000001
      },
      {
       "playerId": -16034,
@@ -336,7 +336,7 @@
       "name": "Will Reichard",
       "pos": "K",
       "slot": "K",
-      "points": 0
+      "points": 6
      },
      {
       "playerId": 4685261,
@@ -357,14 +357,14 @@
       "name": "Jordan Addison",
       "pos": "WR",
       "slot": "WR",
-      "points": 0
+      "points": 10
      },
      {
       "playerId": 4427095,
       "name": "DeMario Douglas",
       "pos": "WR",
       "slot": "BE",
-      "points": 0
+      "points": 8.100000000000001
      },
      {
       "playerId": 4433970,
@@ -447,7 +447,7 @@
       "name": "Vikings D/ST",
       "pos": "D/ST",
       "slot": "D/ST",
-      "points": 0
+      "points": 13
      },
      {
       "playerId": 4428718,
@@ -475,7 +475,7 @@
       "name": "Jordan Mason",
       "pos": "RB",
       "slot": "BE",
-      "points": 0
+      "points": 11
      },
      {
       "playerId": 4689936,
@@ -689,7 +689,7 @@
       "name": "Kirk Cousins",
       "pos": "QB",
       "slot": "BE",
-      "points": 0
+      "points": 4.540000000000001
      },
      {
       "playerId": 3917232,
@@ -710,7 +710,7 @@
       "name": "Hunter Henry",
       "pos": "TE",
       "slot": "TE",
-      "points": 0
+      "points": 7.3
      },
      {
       "playerId": 4832800,
@@ -902,7 +902,7 @@
       "playerId": 4595348,
       "name": "Malik Nabers",
       "pos": "WR",
-      "slot": "WR",
+      "slot": "FLEX",
       "points": 0
      },
      {
@@ -930,7 +930,7 @@
       "playerId": 4871023,
       "name": "Carnell Tate",
       "pos": "WR",
-      "slot": "FLEX",
+      "slot": "WR",
       "points": 0
      },
      {
@@ -1020,7 +1020,7 @@
       "name": "Justin Jefferson",
       "pos": "WR",
       "slot": "FLEX",
-      "points": 0
+      "points": 15.3
      },
      {
       "playerId": 4047365,
@@ -1048,7 +1048,7 @@
       "name": "Rhamondre Stevenson",
       "pos": "RB",
       "slot": "RB",
-      "points": 0
+      "points": 7.5
      },
      {
       "playerId": 4701936,
@@ -1069,7 +1069,7 @@
       "name": "T.J. Hockenson",
       "pos": "TE",
       "slot": "TE",
-      "points": 0
+      "points": 9.8
      },
      {
       "playerId": 3139477,

@@ -6264,23 +6264,23 @@
      "id": "401873109",
      "date": "2026-12-11T01:15Z",
      "name": "MIN @ NE",
-     "state": "pre",
-     "completed": false,
-     "winner": null,
-     "detail": "12/10 - 8:15 PM EST",
+     "state": "post",
+     "completed": true,
+     "winner": "away",
+     "detail": "Final",
      "home": {
       "abbr": "NE",
       "name": "New England Patriots",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png",
       "color": "002a5c",
-      "score": 0
+      "score": 9
      },
      "away": {
       "abbr": "MIN",
       "name": "Minnesota Vikings",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/min.png",
       "color": "4f2683",
-      "score": 0
+      "score": 10
      },
      "odds": {
       "provider": "DraftKings",
@@ -6315,12 +6315,12 @@
       "score": 0
      },
      "odds": {
-      "provider": null,
+      "provider": "DraftKings",
       "details": "KC -2.5",
-      "overUnder": 46.5,
+      "overUnder": 47.5,
       "moneyline": {
-       "home": "+120",
-       "away": "-142"
+       "home": "+124",
+       "away": "-147"
       }
      }
     },
@@ -6351,8 +6351,8 @@
       "details": "CLE -3",
       "overUnder": 35.5,
       "moneyline": {
-       "home": "-169",
-       "away": "+143"
+       "home": "-173",
+       "away": "+146"
       }
      }
     },
@@ -6383,8 +6383,8 @@
       "details": "DET -9.5",
       "overUnder": 53.5,
       "moneyline": {
-       "home": "-556",
-       "away": "+419"
+       "home": "-575",
+       "away": "+431"
       }
      }
     },
@@ -6448,7 +6448,7 @@
       "overUnder": 42.5,
       "moneyline": {
        "home": "+132",
-       "away": "-157"
+       "away": "-156"
       }
      }
     },
@@ -6479,8 +6479,8 @@
       "details": "PHI -3",
       "overUnder": 42.5,
       "moneyline": {
-       "home": "-162",
-       "away": "+137"
+       "home": "-154",
+       "away": "+130"
       }
      }
     },
@@ -6543,8 +6543,8 @@
       "details": "CAR -5.5",
       "overUnder": 45.5,
       "moneyline": {
-       "home": "-253",
-       "away": "+209"
+       "home": "-255",
+       "away": "+210"
       }
      }
     },
@@ -6575,7 +6575,7 @@
       "details": "BAL -2.5",
       "overUnder": 43.5,
       "moneyline": {
-       "home": "-138",
+       "home": "-137",
        "away": "+116"
       }
      }
@@ -6639,8 +6639,8 @@
       "details": "SF -5.5",
       "overUnder": 46.5,
       "moneyline": {
-       "home": "-261",
-       "away": "+215"
+       "home": "-267",
+       "away": "+220"
       }
      }
     },
@@ -6668,11 +6668,11 @@
      },
      "odds": {
       "provider": null,
-      "details": "SEA -7.5",
-      "overUnder": 40.5,
+      "details": "SEA -8.5",
+      "overUnder": 39.5,
       "moneyline": {
-       "home": "-385",
-       "away": "+306"
+       "home": "-418",
+       "away": "+329"
       }
      }
     },
@@ -6701,10 +6701,10 @@
      "odds": {
       "provider": null,
       "details": "BUF -2.5",
-      "overUnder": 49.5,
+      "overUnder": 50.5,
       "moneyline": {
-       "home": "+121",
-       "away": "-143"
+       "home": "+122",
+       "away": "-145"
       }
      }
     },
@@ -6735,13 +6735,13 @@
       "details": "JAX -6.5",
       "overUnder": 38.5,
       "moneyline": {
-       "home": "-302",
-       "away": "+246"
+       "home": "-306",
+       "away": "+249"
       }
      }
     }
    ]
   }
  },
- "fetchedAt": "2026-12-10T21:47:46.968Z"
+ "fetchedAt": "2026-12-11T07:00:16.242Z"
 }
