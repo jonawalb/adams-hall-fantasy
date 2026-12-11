@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "scoringPeriodId": 14,
- "archivedAt": "2026-12-11T07:00:21.747Z",
+ "archivedAt": "2026-12-11T20:17:09.626Z",
  "matchups": [
   {
    "id": 66,
@@ -450,13 +450,6 @@
       "points": 13
      },
      {
-      "playerId": 4428718,
-      "name": "Tre Tucker",
-      "pos": "WR",
-      "slot": "BE",
-      "points": 0
-     },
-     {
       "playerId": 4575131,
       "name": "Jacory Croskey-Merritt",
       "pos": "RB",
@@ -497,6 +490,13 @@
       "pos": "QB",
       "slot": "QB",
       "points": 0
+     },
+     {
+      "playerId": 4426348,
+      "name": "Jayden Daniels",
+      "pos": "QB",
+      "slot": "BE",
+      "points": 0
      }
     ]
    }
@@ -521,7 +521,7 @@
       "playerId": 4685382,
       "name": "Omarion Hampton",
       "pos": "RB",
-      "slot": "FLEX",
+      "slot": "RB",
       "points": 0
      },
      {
@@ -605,7 +605,7 @@
       "playerId": 4711533,
       "name": "Ollie Gordon II",
       "pos": "RB",
-      "slot": "RB",
+      "slot": "BE",
       "points": 0
      },
      {
@@ -791,7 +791,7 @@
       "playerId": 4685702,
       "name": "Quinshon Judkins",
       "pos": "RB",
-      "slot": "RB",
+      "slot": "IR",
       "points": 0
      },
      {
@@ -805,14 +805,14 @@
       "playerId": 4431299,
       "name": "Rome Odunze",
       "pos": "WR",
-      "slot": "BE",
+      "slot": "FLEX",
       "points": 0
      },
      {
       "playerId": 4569987,
       "name": "Jaylen Warren",
       "pos": "RB",
-      "slot": "FLEX",
+      "slot": "RB",
       "points": 0
      },
      {
@@ -876,6 +876,13 @@
       "name": "Fernando Mendoza",
       "pos": "QB",
       "slot": "QB",
+      "points": 0
+     },
+     {
+      "playerId": 3116389,
+      "name": "Samaje Perine",
+      "pos": "RB",
+      "slot": "BE",
       "points": 0
      }
     ]

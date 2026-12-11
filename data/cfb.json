@@ -2,7 +2,7 @@
  "season": 2026,
  "week": 15,
  "poll": "AP Top 25",
- "fetchedAt": "2026-12-11T07:00:16.528Z",
+ "fetchedAt": "2026-12-11T20:17:05.358Z",
  "rankings": [
   {
    "rank": 1,
@@ -315,8 +315,8 @@
    "detail": "12/12 - 3:00 PM EST",
    "venue": "MetLife Stadium",
    "broadcast": "CBS",
-   "spread": "NAVY -3",
-   "overUnder": 36.5,
+   "spread": "NAVY -2.5",
+   "overUnder": 37.5,
    "headline": null,
    "home": {
     "abbr": "ARMY",
