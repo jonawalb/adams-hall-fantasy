@@ -2,7 +2,7 @@
  "season": 2026,
  "week": 15,
  "poll": "AP Top 25",
- "fetchedAt": "2026-12-11T22:44:56.472Z",
+ "fetchedAt": "2026-12-12T21:26:11.083Z",
  "rankings": [
   {
    "rank": 1,
@@ -310,13 +310,13 @@
    "id": "401862844",
    "date": "2026-12-12T20:00Z",
    "name": "NAVY VS ARMY",
-   "state": "pre",
+   "state": "in",
    "completed": false,
-   "detail": "12/12 - 3:00 PM EST",
+   "detail": "0:38 - 2nd",
    "venue": "MetLife Stadium",
    "broadcast": "CBS",
-   "spread": "NAVY -2.5",
-   "overUnder": 37.5,
+   "spread": null,
+   "overUnder": null,
    "headline": null,
    "home": {
     "abbr": "ARMY",
@@ -325,7 +325,7 @@
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/349.png",
     "color": "000000",
     "rank": null,
-    "score": 0,
+    "score": 17,
     "record": "6-5",
     "conferenceId": "151",
     "winner": false
@@ -337,7 +337,7 @@
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2426.png",
     "color": "00225b",
     "rank": null,
-    "score": 0,
+    "score": 14,
     "record": "5-6",
     "conferenceId": "151",
     "winner": false

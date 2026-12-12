@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "scoringPeriodId": 14,
- "archivedAt": "2026-12-11T22:44:59.781Z",
+ "archivedAt": "2026-12-12T21:26:14.918Z",
  "matchups": [
   {
    "id": 66,
@@ -488,14 +488,14 @@
       "playerId": 4426338,
       "name": "Bo Nix",
       "pos": "QB",
-      "slot": "QB",
+      "slot": "BE",
       "points": 0
      },
      {
       "playerId": 4426348,
       "name": "Jayden Daniels",
       "pos": "QB",
-      "slot": "BE",
+      "slot": "QB",
       "points": 0
      }
     ]
@@ -542,7 +542,7 @@
       "playerId": 4612826,
       "name": "Ladd McConkey",
       "pos": "WR",
-      "slot": "BE",
+      "slot": "FLEX",
       "points": 0
      },
      {
@@ -653,7 +653,7 @@
       "playerId": 4426354,
       "name": "George Pickens",
       "pos": "WR",
-      "slot": "WR",
+      "slot": "BE",
       "points": 0
      },
      {
@@ -674,7 +674,7 @@
       "playerId": 2976212,
       "name": "Stefon Diggs",
       "pos": "WR",
-      "slot": "FLEX",
+      "slot": "BE",
       "points": 0
      },
      {
@@ -716,7 +716,7 @@
       "playerId": 4832800,
       "name": "Denzel Boston",
       "pos": "WR",
-      "slot": "BE",
+      "slot": "WR",
       "points": 0
      },
      {
@@ -744,12 +744,12 @@
       "playerId": 4568490,
       "name": "RJ Harvey",
       "pos": "RB",
-      "slot": "BE",
+      "slot": "FLEX",
       "points": 0
      },
      {
-      "playerId": -16022,
-      "name": "Cardinals D/ST",
+      "playerId": -16013,
+      "name": "Raiders D/ST",
       "pos": "D/ST",
       "slot": "D/ST",
       "points": 0
