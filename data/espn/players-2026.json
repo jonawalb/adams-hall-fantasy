@@ -1893,7 +1893,7 @@
   "id": 4040774,
   "name": "Harrison Bryant",
   "pos": "TE",
-  "proTeamId": 0
+  "proTeamId": 11
  },
  "4040980": {
   "id": 4040980,
@@ -4797,7 +4797,7 @@
   "id": 4578436,
   "name": "Coleman Owen",
   "pos": "WR",
-  "proTeamId": 0
+  "proTeamId": 9
  },
  "4586312": {
   "id": 4586312,
@@ -4845,7 +4845,7 @@
   "id": 4596439,
   "name": "Dominic Lovett",
   "pos": "WR",
-  "proTeamId": 0
+  "proTeamId": 8
  },
  "4596448": {
   "id": 4596448,
@@ -5409,7 +5409,7 @@
   "id": 4691889,
   "name": "Greg Desrosiers Jr.",
   "pos": "RB",
-  "proTeamId": 19
+  "proTeamId": 0
  },
  "4692022": {
   "id": 4692022,

@@ -6296,23 +6296,23 @@
      "id": "401873119",
      "date": "2026-12-13T18:00Z",
      "name": "KC @ CIN",
-     "state": "pre",
+     "state": "in",
      "completed": false,
      "winner": null,
-     "detail": "12/13 - 1:00 PM EST",
+     "detail": "7:13 - 4th",
      "home": {
       "abbr": "CIN",
       "name": "Cincinnati Bengals",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cin.png",
       "color": "fb4f14",
-      "score": 0
+      "score": 23
      },
      "away": {
       "abbr": "KC",
       "name": "Kansas City Chiefs",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/kc.png",
       "color": "e31837",
-      "score": 0
+      "score": 20
      },
      "odds": {
       "provider": "Draft Kings",
@@ -6328,23 +6328,23 @@
      "id": "401873110",
      "date": "2026-12-13T18:00Z",
      "name": "ATL @ CLE",
-     "state": "pre",
+     "state": "in",
      "completed": false,
      "winner": null,
-     "detail": "12/13 - 1:00 PM EST",
+     "detail": "2:00 - 4th",
      "home": {
       "abbr": "CLE",
       "name": "Cleveland Browns",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cle.png",
       "color": "472a08",
-      "score": 0
+      "score": 27
      },
      "away": {
       "abbr": "ATL",
       "name": "Atlanta Falcons",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/atl.png",
       "color": "a71930",
-      "score": 0
+      "score": 6
      },
      "odds": {
       "provider": null,
@@ -6360,23 +6360,23 @@
      "id": "401873117",
      "date": "2026-12-13T18:00Z",
      "name": "TEN @ DET",
-     "state": "pre",
+     "state": "in",
      "completed": false,
      "winner": null,
-     "detail": "12/13 - 1:00 PM EST",
+     "detail": "6:27 - 4th",
      "home": {
       "abbr": "DET",
       "name": "Detroit Lions",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/det.png",
       "color": "0076b6",
-      "score": 0
+      "score": 31
      },
      "away": {
       "abbr": "TEN",
       "name": "Tennessee Titans",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ten.png",
       "color": "4495d2",
-      "score": 0
+      "score": 17
      },
      "odds": {
       "provider": null,
@@ -6392,23 +6392,23 @@
      "id": "401873111",
      "date": "2026-12-13T18:00Z",
      "name": "CHI @ MIA",
-     "state": "pre",
+     "state": "in",
      "completed": false,
      "winner": null,
-     "detail": "12/13 - 1:00 PM EST",
+     "detail": "9:02 - 4th",
      "home": {
       "abbr": "MIA",
       "name": "Miami Dolphins",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/mia.png",
       "color": "008e97",
-      "score": 0
+      "score": 20
      },
      "away": {
       "abbr": "CHI",
       "name": "Chicago Bears",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png",
       "color": "0b1c3a",
-      "score": 0
+      "score": 26
      },
      "odds": {
       "provider": null,
@@ -6424,23 +6424,23 @@
      "id": "401873112",
      "date": "2026-12-13T18:00Z",
      "name": "DEN @ NYJ",
-     "state": "pre",
+     "state": "in",
      "completed": false,
      "winner": null,
-     "detail": "12/13 - 1:00 PM EST",
+     "detail": "9:45 - 4th",
      "home": {
       "abbr": "NYJ",
       "name": "New York Jets",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyj.png",
       "color": "115740",
-      "score": 0
+      "score": 15
      },
      "away": {
       "abbr": "DEN",
       "name": "Denver Broncos",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/den.png",
       "color": "0a2343",
-      "score": 0
+      "score": 13
      },
      "odds": {
       "provider": null,
@@ -6456,10 +6456,10 @@
      "id": "401873114",
      "date": "2026-12-13T18:00Z",
      "name": "IND @ PHI",
-     "state": "pre",
+     "state": "in",
      "completed": false,
      "winner": null,
-     "detail": "12/13 - 1:00 PM EST",
+     "detail": "2:00 - 4th",
      "home": {
       "abbr": "PHI",
       "name": "Philadelphia Eagles",
@@ -6472,7 +6472,7 @@
       "name": "Indianapolis Colts",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ind.png",
       "color": "003b75",
-      "score": 0
+      "score": 27
      },
      "odds": {
       "provider": null,
@@ -6488,23 +6488,23 @@
      "id": "401873113",
      "date": "2026-12-13T18:00Z",
      "name": "HOU @ WSH",
-     "state": "pre",
+     "state": "in",
      "completed": false,
      "winner": null,
-     "detail": "12/13 - 1:00 PM EST",
+     "detail": "2:00 - 4th",
      "home": {
       "abbr": "WSH",
       "name": "Washington Commanders",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/wsh.png",
       "color": "5a1414",
-      "score": 0
+      "score": 19
      },
      "away": {
       "abbr": "HOU",
       "name": "Houston Texans",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/hou.png",
       "color": "021018",
-      "score": 0
+      "score": 19
      },
      "odds": {
       "provider": null,
@@ -6520,23 +6520,23 @@
      "id": "401873115",
      "date": "2026-12-13T18:00Z",
      "name": "NO @ CAR",
-     "state": "pre",
+     "state": "in",
      "completed": false,
      "winner": null,
-     "detail": "12/13 - 1:00 PM EST",
+     "detail": "10:11 - 4th",
      "home": {
       "abbr": "CAR",
       "name": "Carolina Panthers",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/car.png",
       "color": "0085ca",
-      "score": 0
+      "score": 42
      },
      "away": {
       "abbr": "NO",
       "name": "New Orleans Saints",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/no.png",
       "color": "d3bc8d",
-      "score": 0
+      "score": 35
      },
      "odds": {
       "provider": null,
@@ -6552,23 +6552,23 @@
      "id": "401873116",
      "date": "2026-12-13T18:00Z",
      "name": "TB @ BAL",
-     "state": "pre",
+     "state": "in",
      "completed": false,
      "winner": null,
-     "detail": "12/13 - 1:00 PM EST",
+     "detail": "9:26 - 4th",
      "home": {
       "abbr": "BAL",
       "name": "Baltimore Ravens",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/bal.png",
       "color": "29126f",
-      "score": 0
+      "score": 30
      },
      "away": {
       "abbr": "TB",
       "name": "Tampa Bay Buccaneers",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/tb.png",
       "color": "bd1c36",
-      "score": 0
+      "score": 21
      },
      "odds": {
       "provider": null,
@@ -6603,12 +6603,12 @@
       "score": 0
      },
      "odds": {
-      "provider": null,
+      "provider": "DraftKings",
       "details": "LV -3",
       "overUnder": 43.5,
       "moneyline": {
-       "home": "-173",
-       "away": "+146"
+       "home": "-165",
+       "away": "+139"
       }
      }
     },
@@ -6636,11 +6636,11 @@
      },
      "odds": {
       "provider": null,
-      "details": "SF -5.5",
+      "details": "SF -4.5",
       "overUnder": 46.5,
       "moneyline": {
-       "home": "-250",
-       "away": "+207"
+       "home": "-238",
+       "away": "+197"
       }
      }
     },
@@ -6671,8 +6671,8 @@
       "details": "SEA -9.5",
       "overUnder": 39.5,
       "moneyline": {
-       "home": "-471",
-       "away": "+364"
+       "home": "-469",
+       "away": "+363"
       }
      }
     },
@@ -6701,10 +6701,10 @@
      "odds": {
       "provider": null,
       "details": "BUF -2.5",
-      "overUnder": 50.5,
+      "overUnder": 51.5,
       "moneyline": {
-       "home": "+122",
-       "away": "-144"
+       "home": "+127",
+       "away": "-150"
       }
      }
     },
@@ -6735,13 +6735,13 @@
       "details": "JAX -6.5",
       "overUnder": 37.5,
       "moneyline": {
-       "home": "-303",
-       "away": "+247"
+       "home": "-284",
+       "away": "+233"
       }
      }
     }
    ]
   }
  },
- "fetchedAt": "2026-12-12T21:26:10.751Z"
+ "fetchedAt": "2026-12-13T20:45:14.905Z"
 }
