@@ -2,7 +2,7 @@
  "season": 2026,
  "week": 1,
  "poll": "AP Top 25",
- "fetchedAt": "2026-12-14T08:49:02.645Z",
+ "fetchedAt": "2026-12-14T17:04:46.911Z",
  "rankings": [
   {
    "rank": 1,
@@ -389,7 +389,7 @@
    "detail": "12/16 - 7:30 PM EST",
    "venue": "Hiram Bithorn Stadium",
    "broadcast": "CBSSN",
-   "spread": "FRES -4",
+   "spread": "FRES -4.5",
    "overUnder": 55.5,
    "headline": null,
    "home": {
@@ -1537,7 +1537,7 @@
    "venue": "Raymond James Stadium",
    "broadcast": "ESPN",
    "spread": "FLA -3",
-   "overUnder": 47.5,
+   "overUnder": 46.5,
    "headline": null,
    "home": {
     "abbr": "NEB",

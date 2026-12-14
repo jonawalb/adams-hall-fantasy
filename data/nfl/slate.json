@@ -6731,17 +6731,17 @@
       "score": 0
      },
      "odds": {
-      "provider": "Draft Kings",
+      "provider": "DraftKings",
       "details": "JAX -6",
       "overUnder": 37.5,
       "moneyline": {
-       "home": "-280",
-       "away": "+229"
+       "home": "-286",
+       "away": "+234"
       }
      }
     }
    ]
   }
  },
- "fetchedAt": "2026-12-14T08:49:02.402Z"
+ "fetchedAt": "2026-12-14T17:04:46.550Z"
 }
