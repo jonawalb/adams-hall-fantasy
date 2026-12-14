@@ -2,7 +2,7 @@
  "season": 2026,
  "week": 1,
  "poll": "AP Top 25",
- "fetchedAt": "2026-12-13T20:45:15.297Z",
+ "fetchedAt": "2026-12-14T08:49:02.645Z",
  "rankings": [
   {
    "rank": 1,
@@ -315,7 +315,7 @@
    "detail": "12/15 - 5:30 PM EST",
    "venue": "Cramton Bowl",
    "broadcast": "ESPN",
-   "spread": "TLSA -6.5",
+   "spread": "TLSA -6",
    "overUnder": 53.5,
    "headline": null,
    "home": {
@@ -426,7 +426,7 @@
    "detail": "12/18 - 11:00 AM EST",
    "venue": "Flagler Credit Union Stadium",
    "broadcast": "ESPN",
-   "spread": "CONN -3",
+   "spread": "CONN -2.5",
    "overUnder": 65.5,
    "headline": null,
    "home": {
@@ -796,7 +796,7 @@
    "detail": "12/22 - 8:30 PM EST",
    "venue": "Independence Stadium",
    "broadcast": "ESPN",
-   "spread": "WASH -5.5",
+   "spread": "WASH -6",
    "overUnder": 49.5,
    "headline": null,
    "home": {
