@@ -2,7 +2,7 @@
  "season": 2026,
  "week": 1,
  "poll": "AP Top 25",
- "fetchedAt": "2026-12-14T17:04:46.911Z",
+ "fetchedAt": "2026-12-15T00:10:14.571Z",
  "rankings": [
   {
    "rank": 1,
@@ -315,7 +315,7 @@
    "detail": "12/15 - 5:30 PM EST",
    "venue": "Cramton Bowl",
    "broadcast": "ESPN",
-   "spread": "TLSA -6",
+   "spread": "TLSA -4.5",
    "overUnder": 53.5,
    "headline": null,
    "home": {
@@ -352,7 +352,7 @@
    "detail": "12/15 - 9:00 PM EST",
    "venue": "Ford Center At The Star",
    "broadcast": "ESPN",
-   "spread": "UNT -11.5",
+   "spread": "UNT -12.5",
    "overUnder": 57.5,
    "headline": null,
    "home": {
@@ -537,7 +537,7 @@
    "detail": "12/19 - 12:00 PM EST",
    "venue": "Neyland Stadium",
    "broadcast": "ABC",
-   "spread": "TENN -4",
+   "spread": "TENN -4.5",
    "overUnder": 36.5,
    "headline": null,
    "home": {
@@ -648,7 +648,7 @@
    "detail": "12/21 - 11:00 AM EST",
    "venue": "Brooks Stadium (SC)",
    "broadcast": "ESPN",
-   "spread": "APP -4.5",
+   "spread": "APP -6",
    "overUnder": 52.5,
    "headline": null,
    "home": {
@@ -685,8 +685,8 @@
    "detail": "12/21 - 2:30 PM EST",
    "venue": "Albertsons Stadium",
    "broadcast": "ESPN",
-   "spread": "TXST -12.5",
-   "overUnder": 56.5,
+   "spread": "TXST -13.5",
+   "overUnder": 55.5,
    "headline": null,
    "home": {
     "abbr": "TXST",
@@ -760,7 +760,7 @@
    "venue": "Acrisure Bounce House",
    "broadcast": "ESPN",
    "spread": "GASO -7.5",
-   "overUnder": 51.5,
+   "overUnder": 53.5,
    "headline": null,
    "home": {
     "abbr": "GASO",
@@ -1314,7 +1314,7 @@
    "detail": "12/29 - 2:00 PM EST",
    "venue": "Protective Stadium",
    "broadcast": "ESPN",
-   "spread": "SC -12.5",
+   "spread": "SC -14.5",
    "overUnder": 45.5,
    "headline": null,
    "home": {
