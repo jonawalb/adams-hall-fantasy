@@ -5,6 +5,8 @@ import TuesdayTape from "@/components/TuesdayTape";
 import TuesdayRecap from "@/components/TuesdayRecap";
 import { TurkeyBanner } from "@/components/TurkeyBowl";
 import { TURKEY } from "@/lib/turkey";
+import PlayoffBracket from "@/components/PlayoffBracket";
+import { BRACKET, buildBracket } from "@/lib/bracket";
 
 const f1 = (n: number) => n.toFixed(1);
 type Extra = { bio: string; photo: string };
@@ -16,10 +18,15 @@ export default function BrethrenPage() {
   const lines = careers(seasons).sort((a, b) => a.firstSeason - b.firstSeason || a.name.localeCompare(b.name));
 
   const current = seasons.find((s) => s.year === TURKEY.season);
+  const bracketSeason = seasons.find((s) => s.year === BRACKET.season);
+  const bracket = bracketSeason ? buildBracket(bracketSeason) : null;
+  const owners = bracketSeason ? bracketSeason.teams.map((t) => ({ ownerId: t.ownerId, name: t.ownerName })) : [];
+
   const turkeyLive = Boolean(current && current.currentMatchupPeriod <= TURKEY.week + 1);
 
   return (
     <div className="space-y-12">
+      {bracket && <PlayoffBracket data={bracket} owners={owners} />}
       {turkeyLive && <TurkeyBanner />}
       <div className="grid gap-8 lg:grid-cols-2">
         <TuesdayTape />
