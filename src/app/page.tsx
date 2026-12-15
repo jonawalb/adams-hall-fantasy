@@ -7,6 +7,7 @@ import { TurkeyBanner } from "@/components/TurkeyBowl";
 import { TURKEY } from "@/lib/turkey";
 import PlayoffBracket from "@/components/PlayoffBracket";
 import { BRACKET, buildBracket } from "@/lib/bracket";
+import { scoutBracket } from "@/lib/bracketScouting";
 
 const f1 = (n: number) => n.toFixed(1);
 type Extra = { bio: string; photo: string };
@@ -19,7 +20,8 @@ export default function BrethrenPage() {
 
   const current = seasons.find((s) => s.year === TURKEY.season);
   const bracketSeason = seasons.find((s) => s.year === BRACKET.season);
-  const bracket = bracketSeason ? buildBracket(bracketSeason) : null;
+  const built = bracketSeason ? buildBracket(bracketSeason) : null;
+  const bracket = built ? scoutBracket(built, seasons) : null;
   const owners = bracketSeason ? bracketSeason.teams.map((t) => ({ ownerId: t.ownerId, name: t.ownerName })) : [];
 
   const turkeyLive = Boolean(current && current.currentMatchupPeriod <= TURKEY.week + 1);

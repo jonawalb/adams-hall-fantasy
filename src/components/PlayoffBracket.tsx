@@ -6,8 +6,47 @@ import { useUser } from "@/lib/useUser";
 import type { Member } from "@/lib/pickem";
 import GambleYouWuss, { Owner } from "@/components/StillToPick";
 import {
-  BracketData, BracketGame, BracketTeam, MAX_POINTS, Picks, POINTS, Slot, prune, scoreBracket, sidesFor,
+  BracketData, BracketGame, BracketTeam, MAX_POINTS, Picks, POINTS, Slot, applyResults, moneyline, prune, scoreBracket, sidesFor, winProb,
 } from "@/lib/bracket";
+import type { Game } from "@/lib/espn";
+
+const ESPN_LEAGUE = "https://lm-api-reads.fantasy.espn.com/apis/v3/games/ffl/seasons/{season}/segments/0/leagues/833808174?view=mMatchupScore";
+
+/** Pull playoff results live from ESPN (CORS is open to the site), so scoring needs no redeploy. */
+function useLiveResults(base: BracketData): BracketData {
+  const [live, setLive] = useState<BracketData | null>(null);
+  useEffect(() => {
+    let stop = false;
+    const load = () =>
+      fetch(ESPN_LEAGUE.replace("{season}", String(base.season)))
+        .then((r) => (r.ok ? r.json() : null))
+        .then((raw) => {
+          if (stop || !raw?.schedule) return;
+          /* eslint-disable @typescript-eslint/no-explicit-any */
+          const games: Game[] = raw.schedule
+            .filter((g: any) => g.home?.teamId != null && g.away?.teamId != null)
+            .map((g: any) => ({
+              week: g.matchupPeriodId,
+              tier: g.playoffTierType ?? "NONE",
+              homeId: g.home.teamId,
+              awayId: g.away.teamId,
+              homePts: g.home.totalPoints ?? 0,
+              awayPts: g.away.totalPoints ?? 0,
+              winner: g.winner ?? "UNDECIDED",
+            }));
+          /* eslint-enable @typescript-eslint/no-explicit-any */
+          setLive(applyResults(base, games));
+        })
+        .catch(() => {});
+    load();
+    const t = setInterval(load, 5 * 60_000);
+    return () => {
+      stop = true;
+      clearInterval(t);
+    };
+  }, [base]);
+  return live ?? base;
+}
 
 interface Row {
   member_id: string;
@@ -26,7 +65,8 @@ const SLOTS: Slot[] = ["q1", "q2", "s1", "s2", "champ"];
 const fmt = (iso: string) =>
   new Date(iso).toLocaleString("en-US", { weekday: "short", month: "short", day: "numeric", hour: "numeric", minute: "2-digit", timeZone: "America/New_York" });
 
-export default function PlayoffBracket({ data, owners }: Props) {
+export default function PlayoffBracket({ data: baked, owners }: Props) {
+  const data = useLiveResults(baked);
   const supabase = getSupabase();
   const user = useUser();
   const myId = supabase ? user?.id ?? null : PREVIEW_ID;
@@ -195,6 +235,8 @@ export default function PlayoffBracket({ data, owners }: Props) {
         <Champion team={boardPicks.champ != null ? teamById.get(boardPicks.champ) ?? null : null} actual={gameOf(data, "champ").winner} />
       </div>
 
+      <ScoutingReport teams={data.teams} />
+
       {editable && !shown && (
         <div className="flex flex-wrap items-center gap-3 border-t border-line pt-4">
           <label className="flex items-center gap-2 text-sm">
@@ -355,6 +397,8 @@ function GameCard({
 }) {
   const sides = sidesFor(game, picks);
   const pick = picks[game.slot];
+  const [ta, tb] = sides.map((id) => (id != null ? teams.get(id) : undefined));
+  const pa = game.winner == null ? winProb(ta?.scout, tb?.scout) : null;
   return (
     <div className="rounded-sm border border-line bg-felt-deep/60">
       <p className="border-b border-line px-3 py-1 text-[10px] uppercase tracking-widest text-cream-dim">
@@ -386,6 +430,12 @@ function GameCard({
             <TeamLine team={team} />
             <span className="flex shrink-0 items-center gap-1.5">
               {score != null && <span className={`font-mono-num text-xs ${won ? "text-gold-bright" : "text-cream-dim"}`}>{score.toFixed(1)}</span>}
+              {pa != null && (
+                <span className="font-mono-num text-right text-[11px] leading-tight text-cream-dim" title="Implied by each team's 2026 scoring">
+                  {Math.round((i === 0 ? pa : 1 - pa) * 100)}%
+                  <span className="block text-[10px] opacity-70">{moneyline(i === 0 ? pa : 1 - pa)}</span>
+                </span>
+              )}
               {mark && <span className={mark === "✓" ? "text-gold-bright" : "text-blood"}>{mark}</span>}
             </span>
           </button>
@@ -412,6 +462,47 @@ function Champion({ team, actual }: { team: BracketTeam | null; actual: number |
       ) : (
         <p className="text-xs italic text-cream-dim">Your pick goes here</p>
       )}
+    </div>
+  );
+}
+
+function ScoutingReport({ teams }: { teams: BracketTeam[] }) {
+  if (!teams.some((t) => t.scout)) return null;
+  const byOdds = [...teams].sort((a, b) => (b.scout?.titlePct ?? 0) - (a.scout?.titlePct ?? 0));
+  return (
+    <div className="space-y-2 border-t border-line pt-4">
+      <div className="flex flex-wrap items-baseline justify-between gap-2">
+        <p className="kicker">Scouting report · implied odds</p>
+        <p className="text-[11px] text-cream-dim">
+          20,000 simulated playoffs from each team&rsquo;s 2026 weekly scoring (season blended with the last five weeks).
+        </p>
+      </div>
+      <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+        {byOdds.map((t) => (
+          <div key={t.id} className="rounded-sm border border-line bg-felt-deep/40 p-3">
+            <div className="flex items-start justify-between gap-2">
+              <TeamLine team={t} />
+              <div className="shrink-0 text-right">
+                <p className="font-display text-xl leading-none text-gold-bright">{Math.round((t.scout?.titlePct ?? 0) * 100)}%</p>
+                <p className="text-[10px] uppercase tracking-widest text-cream-dim">title</p>
+              </div>
+            </div>
+            {t.scout && (
+              <>
+                <p className="font-mono-num mt-2 text-[11px] text-cream-dim">
+                  {t.scout.mean.toFixed(1)} pts/wk ± {t.scout.sd.toFixed(1)} · {Math.round(t.scout.finalPct * 100)}% to make the final ·{" "}
+                  {moneyline(t.scout.titlePct)}
+                </p>
+                <p className="mt-1 text-xs">
+                  <span className="text-cream-dim">Playoff history: </span>
+                  {t.scout.resume}
+                </p>
+                {t.scout.fact && <p className="mt-1 text-xs italic text-cream">{t.scout.fact}</p>}
+              </>
+            )}
+          </div>
+        ))}
+      </div>
     </div>
   );
 }
