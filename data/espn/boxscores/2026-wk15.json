@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "scoringPeriodId": 15,
- "archivedAt": "2026-12-16T01:49:16.849Z",
+ "archivedAt": "2026-12-16T16:36:35.540Z",
  "matchups": [
   {
    "id": 72,
@@ -125,9 +125,9 @@
       "points": 0
      },
      {
-      "playerId": 15818,
-      "name": "Keenan Allen",
-      "pos": "WR",
+      "playerId": 4696044,
+      "name": "Kaelon Black",
+      "pos": "RB",
       "slot": "BE",
       "points": 0
      }
@@ -155,7 +155,7 @@
       "playerId": 4258173,
       "name": "Nico Collins",
       "pos": "WR",
-      "slot": "WR",
+      "slot": "BE",
       "points": 0
      },
      {
@@ -169,7 +169,7 @@
       "playerId": 4429615,
       "name": "Zay Flowers",
       "pos": "WR",
-      "slot": "BE",
+      "slot": "WR",
       "points": 0
      },
      {
@@ -243,16 +243,16 @@
       "points": 0
      },
      {
-      "playerId": -16003,
-      "name": "Bears D/ST",
-      "pos": "D/ST",
+      "playerId": 4430871,
+      "name": "Sean Tucker",
+      "pos": "RB",
       "slot": "BE",
       "points": 0
      },
      {
-      "playerId": 4912274,
-      "name": "Sione Vaki",
-      "pos": "RB",
+      "playerId": -16024,
+      "name": "Chargers D/ST",
+      "pos": "D/ST",
       "slot": "BE",
       "points": 0
      }
@@ -279,7 +279,7 @@
       "playerId": 3043078,
       "name": "Derrick Henry",
       "pos": "RB",
-      "slot": "RB",
+      "slot": "FLEX",
       "points": 0
      },
      {
@@ -314,7 +314,7 @@
       "playerId": 3916148,
       "name": "Tony Pollard",
       "pos": "RB",
-      "slot": "FLEX",
+      "slot": "RB",
       "points": 0
      },
      {
@@ -356,7 +356,7 @@
       "playerId": 4689936,
       "name": "Jake Bates",
       "pos": "K",
-      "slot": "K",
+      "slot": "BE",
       "points": 0
      },
      {
@@ -374,10 +374,10 @@
       "points": 0
      },
      {
-      "playerId": 4576297,
-      "name": "AJ Barner",
-      "pos": "TE",
-      "slot": "BE",
+      "playerId": 4249087,
+      "name": "Matt Gay",
+      "pos": "K",
+      "slot": "K",
       "points": 0
      }
     ]
@@ -478,17 +478,24 @@
       "points": 0
      },
      {
-      "playerId": 4429059,
-      "name": "Woody Marks",
-      "pos": "RB",
-      "slot": "BE",
-      "points": 0
-     },
-     {
       "playerId": 15683,
       "name": "Justin Tucker",
       "pos": "K",
       "slot": "K",
+      "points": 0
+     },
+     {
+      "playerId": 4432762,
+      "name": "Shedeur Sanders",
+      "pos": "QB",
+      "slot": "BE",
+      "points": 0
+     },
+     {
+      "playerId": 4373678,
+      "name": "Khalil Shakir",
+      "pos": "WR",
+      "slot": "BE",
       "points": 0
      }
     ]
@@ -770,21 +777,21 @@
       "playerId": 4426354,
       "name": "George Pickens",
       "pos": "WR",
-      "slot": "BE",
+      "slot": "WR",
       "points": 0
      },
      {
       "playerId": 4239996,
       "name": "Travis Etienne Jr.",
       "pos": "RB",
-      "slot": "RB",
+      "slot": "BE",
       "points": 0
      },
      {
       "playerId": 4259545,
       "name": "D'Andre Swift",
       "pos": "RB",
-      "slot": "BE",
+      "slot": "FLEX",
       "points": 0
      },
      {
@@ -854,19 +861,19 @@
       "playerId": 4682648,
       "name": "Malachi Fields",
       "pos": "WR",
-      "slot": "WR",
+      "slot": "BE",
       "points": 0
      },
      {
       "playerId": 4568490,
       "name": "RJ Harvey",
       "pos": "RB",
-      "slot": "FLEX",
+      "slot": "RB",
       "points": 0
      },
      {
-      "playerId": -16013,
-      "name": "Raiders D/ST",
+      "playerId": -16028,
+      "name": "Commanders D/ST",
       "pos": "D/ST",
       "slot": "D/ST",
       "points": 0
