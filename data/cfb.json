@@ -2,7 +2,7 @@
  "season": 2026,
  "week": 1,
  "poll": "AP Top 25",
- "fetchedAt": "2026-12-16T00:00:48.542Z",
+ "fetchedAt": "2026-12-16T01:49:11.773Z",
  "rankings": [
   {
    "rank": 1,
@@ -312,7 +312,7 @@
    "name": "KENN VS TLSA",
    "state": "in",
    "completed": false,
-   "detail": "Halftime",
+   "detail": "0:57 - 4th",
    "venue": "Cramton Bowl",
    "broadcast": "ESPN",
    "spread": null,
@@ -325,7 +325,7 @@
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/202.png",
     "color": "003595",
     "rank": null,
-    "score": 14,
+    "score": 21,
     "record": "7-5",
     "conferenceId": "151",
     "winner": false
@@ -337,7 +337,7 @@
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/338.png",
     "color": "fdbb30",
     "rank": null,
-    "score": 17,
+    "score": 23,
     "record": "6-6",
     "conferenceId": "12",
     "winner": false
@@ -353,7 +353,7 @@
    "venue": "Ford Center At The Star",
    "broadcast": "ESPN",
    "spread": "UNT -13.5",
-   "overUnder": 55.5,
+   "overUnder": 56.5,
    "headline": null,
    "home": {
     "abbr": "UNT",
@@ -612,7 +612,7 @@
    "venue": "Hard Rock Stadium",
    "broadcast": "TNT",
    "spread": "MIA -7.5",
-   "overUnder": 61.5,
+   "overUnder": 62.5,
    "headline": null,
    "home": {
     "abbr": "MIA",
@@ -1536,7 +1536,7 @@
    "detail": "12/31 - 12:00 PM EST",
    "venue": "Raymond James Stadium",
    "broadcast": "ESPN",
-   "spread": "FLA -3",
+   "spread": "FLA -2.5",
    "overUnder": 46.5,
    "headline": null,
    "home": {

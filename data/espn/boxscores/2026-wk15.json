@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "scoringPeriodId": 15,
- "archivedAt": "2026-12-16T00:00:53.092Z",
+ "archivedAt": "2026-12-16T01:49:16.849Z",
  "matchups": [
   {
    "id": 72,
@@ -148,28 +148,28 @@
       "playerId": 4890973,
       "name": "Ashton Jeanty",
       "pos": "RB",
-      "slot": "FLEX",
+      "slot": "BE",
       "points": 0
      },
      {
       "playerId": 4258173,
       "name": "Nico Collins",
       "pos": "WR",
-      "slot": "BE",
+      "slot": "WR",
       "points": 0
      },
      {
       "playerId": 4361579,
       "name": "Javonte Williams",
       "pos": "RB",
-      "slot": "BE",
+      "slot": "FLEX",
       "points": 0
      },
      {
       "playerId": 4429615,
       "name": "Zay Flowers",
       "pos": "WR",
-      "slot": "WR",
+      "slot": "BE",
       "points": 0
      },
      {
