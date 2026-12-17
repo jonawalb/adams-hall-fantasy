@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "scoringPeriodId": 15,
- "archivedAt": "2026-12-17T12:14:19.517Z",
+ "archivedAt": "2026-12-17T18:52:01.611Z",
  "matchups": [
   {
    "id": 72,
@@ -44,7 +44,7 @@
       "playerId": 4612826,
       "name": "Ladd McConkey",
       "pos": "WR",
-      "slot": "FLEX",
+      "slot": "WR",
       "points": 0
      },
      {
@@ -58,7 +58,7 @@
       "playerId": 4248528,
       "name": "Christian Watson",
       "pos": "WR",
-      "slot": "WR",
+      "slot": "FLEX",
       "points": 0
      },
      {

@@ -2,7 +2,7 @@
  "season": 2026,
  "week": 1,
  "poll": "AP Top 25",
- "fetchedAt": "2026-12-17T12:14:16.930Z",
+ "fetchedAt": "2026-12-17T18:51:56.734Z",
  "rankings": [
   {
    "rank": 1,
@@ -648,8 +648,8 @@
    "detail": "12/21 - 11:00 AM EST",
    "venue": "Brooks Stadium (SC)",
    "broadcast": "ESPN",
-   "spread": "APP -6",
-   "overUnder": 52.5,
+   "spread": "APP -6.5",
+   "overUnder": 51.5,
    "headline": null,
    "home": {
     "abbr": "MTSU",
