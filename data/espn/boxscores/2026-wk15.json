@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "scoringPeriodId": 15,
- "archivedAt": "2026-12-16T20:45:00.847Z",
+ "archivedAt": "2026-12-17T12:14:19.517Z",
  "matchups": [
   {
    "id": 72,
@@ -148,7 +148,7 @@
       "playerId": 4890973,
       "name": "Ashton Jeanty",
       "pos": "RB",
-      "slot": "BE",
+      "slot": "FLEX",
       "points": 0
      },
      {
@@ -162,7 +162,7 @@
       "playerId": 4361579,
       "name": "Javonte Williams",
       "pos": "RB",
-      "slot": "FLEX",
+      "slot": "BE",
       "points": 0
      },
      {
@@ -464,13 +464,6 @@
       "points": 0
      },
      {
-      "playerId": 4887558,
-      "name": "Emanuel Wilson",
-      "pos": "RB",
-      "slot": "BE",
-      "points": 0
-     },
-     {
       "playerId": -16008,
       "name": "Lions D/ST",
       "pos": "D/ST",
@@ -495,6 +488,13 @@
       "playerId": 4373678,
       "name": "Khalil Shakir",
       "pos": "WR",
+      "slot": "BE",
+      "points": 0
+     },
+     {
+      "playerId": 4361529,
+      "name": "Isiah Pacheco",
+      "pos": "RB",
       "slot": "BE",
       "points": 0
      }
