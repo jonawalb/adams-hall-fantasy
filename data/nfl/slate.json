@@ -6902,7 +6902,7 @@
       "overUnder": 48.5,
       "moneyline": {
        "home": "-101",
-       "away": "-116"
+       "away": "-117"
       }
      }
     },
@@ -6933,8 +6933,8 @@
       "details": "NYG -3",
       "overUnder": 41.5,
       "moneyline": {
-       "home": "-154",
-       "away": "+130"
+       "home": "-151",
+       "away": "+128"
       }
      }
     },
@@ -7125,7 +7125,7 @@
       "details": "NYJ -5.5",
       "overUnder": 43.5,
       "moneyline": {
-       "home": "+193",
+       "home": "+194",
        "away": "-233"
       }
      }
@@ -7157,8 +7157,8 @@
       "details": "DEN -7",
       "overUnder": 45.5,
       "moneyline": {
-       "home": "+248",
-       "away": "-305"
+       "home": "+247",
+       "away": "-304"
       }
      }
     },
@@ -7189,8 +7189,8 @@
       "details": "LAR -3.5",
       "overUnder": 51.5,
       "moneyline": {
-       "home": "-211",
-       "away": "+176"
+       "home": "-212",
+       "away": "+177"
       }
      }
     },
@@ -7253,7 +7253,7 @@
       "details": "KC -10.5",
       "overUnder": 37.5,
       "moneyline": {
-       "home": "-597",
+       "home": "-598",
        "away": "+445"
       }
      }
@@ -7261,5 +7261,5 @@
    ]
   }
  },
- "fetchedAt": "2026-12-18T10:11:07.517Z"
+ "fetchedAt": "2026-12-18T11:52:53.506Z"
 }
