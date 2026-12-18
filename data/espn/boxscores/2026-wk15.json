@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "scoringPeriodId": 15,
- "archivedAt": "2026-12-17T18:52:01.611Z",
+ "archivedAt": "2026-12-18T10:11:11.428Z",
  "matchups": [
   {
    "id": 72,
@@ -24,7 +24,7 @@
       "name": "Omarion Hampton",
       "pos": "RB",
       "slot": "BE",
-      "points": 0
+      "points": 8.600000000000001
      },
      {
       "playerId": 4432665,
@@ -45,7 +45,7 @@
       "name": "Ladd McConkey",
       "pos": "WR",
       "slot": "WR",
-      "points": 0
+      "points": 4.300000000000001
      },
      {
       "playerId": 4432710,
@@ -129,7 +129,7 @@
       "name": "Kaelon Black",
       "pos": "RB",
       "slot": "BE",
-      "points": 0
+      "points": 9.1
      }
     ]
    },
@@ -205,7 +205,7 @@
       "name": "George Kittle",
       "pos": "TE",
       "slot": "TE",
-      "points": 0
+      "points": 13.8
      },
      {
       "playerId": 4385690,
@@ -219,7 +219,7 @@
       "name": "Brock Purdy",
       "pos": "QB",
       "slot": "QB",
-      "points": 0
+      "points": 22.58
      },
      {
       "playerId": 4702555,
@@ -254,7 +254,7 @@
       "name": "Chargers D/ST",
       "pos": "D/ST",
       "slot": "BE",
-      "points": 0
+      "points": 10
      }
     ]
    }
@@ -273,7 +273,7 @@
       "name": "Christian McCaffrey",
       "pos": "RB",
       "slot": "RB",
-      "points": 0
+      "points": 28.2
      },
      {
       "playerId": 3043078,
@@ -682,7 +682,7 @@
       "name": "Mike Evans",
       "pos": "WR",
       "slot": "WR",
-      "points": 0
+      "points": 15.600000000000001
      },
      {
       "playerId": 4686361,
@@ -952,7 +952,7 @@
       "name": "Deebo Samuel Sr.",
       "pos": "WR",
       "slot": "FLEX",
-      "points": 0
+      "points": 9.5
      },
      {
       "playerId": 4567104,

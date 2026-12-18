@@ -2,7 +2,7 @@
  "season": 2026,
  "week": 1,
  "poll": "AP Top 25",
- "fetchedAt": "2026-12-17T18:51:56.734Z",
+ "fetchedAt": "2026-12-18T10:11:07.706Z",
  "rankings": [
   {
    "rank": 1,
@@ -426,7 +426,7 @@
    "detail": "12/18 - 11:00 AM EST",
    "venue": "Flagler Credit Union Stadium",
    "broadcast": "ESPN",
-   "spread": "CONN -2.5",
+   "spread": "CONN -1.5",
    "overUnder": 68.5,
    "headline": null,
    "home": {
@@ -501,7 +501,7 @@
    "venue": "LaVell Edwards Stadium",
    "broadcast": "ESPN",
    "spread": "IU -1.5",
-   "overUnder": 43.5,
+   "overUnder": 44.5,
    "headline": null,
    "home": {
     "abbr": "BYU",
@@ -537,7 +537,7 @@
    "detail": "12/19 - 12:00 PM EST",
    "venue": "Neyland Stadium",
    "broadcast": "ABC",
-   "spread": "TENN -4.5",
+   "spread": "TENN -4",
    "overUnder": 36.5,
    "headline": null,
    "home": {
@@ -574,7 +574,7 @@
    "detail": "12/19 - 3:30 PM EST",
    "venue": "DKR-Texas Memorial Stadium",
    "broadcast": "TNT",
-   "spread": "TEX -18.5",
+   "spread": "TEX -17.5",
    "overUnder": 51.5,
    "headline": null,
    "home": {
@@ -611,8 +611,8 @@
    "detail": "12/19 - 7:30 PM EST",
    "venue": "Hard Rock Stadium",
    "broadcast": "TNT",
-   "spread": "MIA -8.5",
-   "overUnder": 62.5,
+   "spread": "MIA -7",
+   "overUnder": 64.5,
    "headline": null,
    "home": {
     "abbr": "MIA",
@@ -760,7 +760,7 @@
    "venue": "Acrisure Bounce House",
    "broadcast": "ESPN",
    "spread": "GASO -10.5",
-   "overUnder": 52.5,
+   "overUnder": 53.5,
    "headline": null,
    "home": {
     "abbr": "GASO",
@@ -796,8 +796,8 @@
    "detail": "12/22 - 8:30 PM EST",
    "venue": "Independence Stadium",
    "broadcast": "ESPN",
-   "spread": "WASH -6",
-   "overUnder": 50.5,
+   "spread": "WASH -8.5",
+   "overUnder": 49.5,
    "headline": null,
    "home": {
     "abbr": "WASH",
@@ -833,8 +833,8 @@
    "detail": "12/23 - 2:00 PM EST",
    "venue": "Caesars Superdome",
    "broadcast": "ESPN",
-   "spread": "UL -3",
-   "overUnder": 50.5,
+   "spread": "UL -2.5",
+   "overUnder": 49.5,
    "headline": null,
    "home": {
     "abbr": "JXST",
@@ -870,8 +870,8 @@
    "detail": "12/23 - 5:30 PM EST",
    "venue": "Amon G. Carter Stadium",
    "broadcast": "ESPN",
-   "spread": "AF -8.5",
-   "overUnder": 53.5,
+   "spread": "AF -9.5",
+   "overUnder": 54.5,
    "headline": null,
    "home": {
     "abbr": "AFA",
@@ -908,7 +908,7 @@
    "venue": "Snapdragon Stadium",
    "broadcast": "CW",
    "spread": "ORST -2.5",
-   "overUnder": 65.5,
+   "overUnder": 66.5,
    "headline": null,
    "home": {
     "abbr": "ORST",
@@ -945,7 +945,7 @@
    "venue": "Ford Center At The Star",
    "broadcast": "ESPN",
    "spread": "LIB -3",
-   "overUnder": 44.5,
+   "overUnder": 43.5,
    "headline": null,
    "home": {
     "abbr": "UNM",
@@ -1056,7 +1056,7 @@
    "venue": "Yankee Stadium",
    "broadcast": "ABC",
    "spread": "NU -1.5",
-   "overUnder": 42.5,
+   "overUnder": 43.5,
    "headline": null,
    "home": {
     "abbr": "NU",
@@ -1092,7 +1092,7 @@
    "detail": "12/26 - 2:00 PM EST",
    "venue": "Fenway Park",
    "broadcast": "ESPN",
-   "spread": "JMU -3.5",
+   "spread": "JMU -5.5",
    "overUnder": 51.5,
    "headline": null,
    "home": {
@@ -1167,7 +1167,7 @@
    "venue": "Hancock Whitney Stadium",
    "broadcast": "ESPN",
    "spread": "MRSH -3.5",
-   "overUnder": 48.5,
+   "overUnder": 47.5,
    "headline": null,
    "home": {
     "abbr": "CMU",
@@ -1203,7 +1203,7 @@
    "detail": "12/26 - 7:30 PM EST",
    "venue": "Mountain America Stadium",
    "broadcast": "ABC",
-   "spread": "UCF -3.5",
+   "spread": "UCF -3",
    "overUnder": 41.5,
    "headline": null,
    "home": {
@@ -1240,7 +1240,7 @@
    "detail": "12/28 - 2:00 PM EST",
    "venue": "Navy-Marine Corps Memorial Stadium",
    "broadcast": "ESPN",
-   "spread": "VT -3.5",
+   "spread": "VT -2.5",
    "overUnder": 49.5,
    "headline": null,
    "home": {
@@ -1277,7 +1277,7 @@
    "detail": "12/28 - 5:00 PM EST",
    "venue": "Snapdragon Stadium",
    "broadcast": "CW",
-   "spread": "ARIZ -4.5",
+   "spread": "ARIZ -5.5",
    "overUnder": 51.5,
    "headline": null,
    "home": {
@@ -1425,7 +1425,7 @@
    "detail": "12/30 - 11:30 AM EST",
    "venue": "EverBank Stadium",
    "broadcast": "ESPN",
-   "spread": "AUB -7",
+   "spread": "AUB -7.5",
    "overUnder": 49.5,
    "headline": null,
    "home": {
@@ -1463,7 +1463,7 @@
    "venue": "Nissan Stadium",
    "broadcast": "ESPN",
    "spread": "UK -2.5",
-   "overUnder": 46.5,
+   "overUnder": 45.5,
    "headline": null,
    "home": {
     "abbr": "UK",
@@ -1537,7 +1537,7 @@
    "venue": "Raymond James Stadium",
    "broadcast": "ESPN",
    "spread": "FLA -2.5",
-   "overUnder": 46.5,
+   "overUnder": 47.5,
    "headline": null,
    "home": {
     "abbr": "NEB",
@@ -1611,7 +1611,7 @@
    "venue": "Allegiant Stadium",
    "broadcast": "ESPN",
    "spread": "USC -1.5",
-   "overUnder": 60.5,
+   "overUnder": 61.5,
    "headline": null,
    "home": {
     "abbr": "MISS",
@@ -1795,7 +1795,7 @@
    "detail": "1/2 - 12:00 PM EST",
    "venue": "Camping World Stadium",
    "broadcast": "ABC",
-   "spread": "OU -3.5",
+   "spread": "OU -3",
    "overUnder": 37.5,
    "headline": null,
    "home": {
@@ -1906,7 +1906,7 @@
    "detail": "1/2 - 7:30 PM EST",
    "venue": "Simmons Bank Liberty Stadium",
    "broadcast": "ABC",
-   "spread": "LSU -6.5",
+   "spread": "LSU -7",
    "overUnder": 51.5,
    "headline": null,
    "home": {
