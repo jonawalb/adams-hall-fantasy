@@ -969,7 +969,7 @@
   "id": 3123052,
   "name": "Michael Badgley",
   "pos": "K",
-  "proTeamId": 0
+  "proTeamId": 23
  },
  "3123075": {
   "id": 3123075,
@@ -1749,7 +1749,7 @@
   "id": 4036335,
   "name": "Cedrick Wilson Jr.",
   "pos": "WR",
-  "proTeamId": 0
+  "proTeamId": 8
  },
  "4036378": {
   "id": 4036378,
@@ -1827,13 +1827,13 @@
   "id": 4039050,
   "name": "Devin Duvernay",
   "pos": "WR",
-  "proTeamId": 0
+  "proTeamId": 33
  },
  "4039057": {
   "id": 4039057,
   "name": "Lil'Jordan Humphrey",
   "pos": "WR",
-  "proTeamId": 0
+  "proTeamId": 7
  },
  "4039160": {
   "id": 4039160,
@@ -2013,7 +2013,7 @@
   "id": 4212909,
   "name": "David Moore",
   "pos": "WR",
-  "proTeamId": 0
+  "proTeamId": 29
  },
  "4239086": {
   "id": 4239086,
@@ -5103,7 +5103,7 @@
   "id": 4685110,
   "name": "Anthony Smith",
   "pos": "WR",
-  "proTeamId": 0
+  "proTeamId": 6
  },
  "4685116": {
   "id": 4685116,
