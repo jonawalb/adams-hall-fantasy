@@ -2,7 +2,7 @@
  "season": 2026,
  "week": 1,
  "poll": "AP Top 25",
- "fetchedAt": "2026-12-20T11:29:32.036Z",
+ "fetchedAt": "2026-12-20T22:56:52.378Z",
  "rankings": [
   {
    "rank": 1,
@@ -722,7 +722,7 @@
    "detail": "12/22 - 1:30 PM EST",
    "venue": "Juan Ramón Loubriel Stadium",
    "broadcast": "ESPN",
-   "spread": "DEL -3",
+   "spread": "DEL -2.5",
    "overUnder": 55.5,
    "headline": null,
    "home": {
@@ -796,7 +796,7 @@
    "detail": "12/22 - 8:30 PM EST",
    "venue": "Independence Stadium",
    "broadcast": "ESPN",
-   "spread": "WASH -9.5",
+   "spread": "WASH -8.5",
    "overUnder": 49.5,
    "headline": null,
    "home": {
@@ -870,7 +870,7 @@
    "detail": "12/23 - 5:30 PM EST",
    "venue": "Amon G. Carter Stadium",
    "broadcast": "ESPN",
-   "spread": "AF -9.5",
+   "spread": "AF -10",
    "overUnder": 54.5,
    "headline": null,
    "home": {
@@ -945,7 +945,7 @@
    "venue": "Ford Center At The Star",
    "broadcast": "ESPN",
    "spread": "LIB -3",
-   "overUnder": 43.5,
+   "overUnder": 44.5,
    "headline": null,
    "home": {
     "abbr": "UNM",
@@ -981,7 +981,7 @@
    "detail": "12/24 - 2:30 PM EST",
    "venue": "University Stadium (NM)",
    "broadcast": "ESPN",
-   "spread": "WYO -1.5",
+   "spread": "WYO -2.5",
    "overUnder": 45.5,
    "headline": null,
    "home": {
@@ -1426,7 +1426,7 @@
    "venue": "EverBank Stadium",
    "broadcast": "ESPN",
    "spread": "AUB -7.5",
-   "overUnder": 49.5,
+   "overUnder": 50.5,
    "headline": null,
    "home": {
     "abbr": "AUB",
@@ -1462,7 +1462,7 @@
    "detail": "12/30 - 3:00 PM EST",
    "venue": "Nissan Stadium",
    "broadcast": "ESPN",
-   "spread": "UK -2.5",
+   "spread": "UK -3",
    "overUnder": 45.5,
    "headline": null,
    "home": {
@@ -1684,7 +1684,7 @@
    "detail": "1/1 - 12:00 PM EST",
    "venue": "AT&T Stadium",
    "broadcast": "TNT",
-   "spread": "ND -10",
+   "spread": "ND -9.5",
    "overUnder": 43.5,
    "headline": null,
    "home": {
@@ -1758,7 +1758,7 @@
    "detail": "1/1 - 8:00 PM EST",
    "venue": "Rose Bowl",
    "broadcast": "ESPN",
-   "spread": "TEX -3.5",
+   "spread": "TEX -3",
    "overUnder": 51.5,
    "headline": null,
    "home": {

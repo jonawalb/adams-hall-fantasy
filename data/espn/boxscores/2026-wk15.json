@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "scoringPeriodId": 15,
- "archivedAt": "2026-12-20T11:29:35.160Z",
+ "archivedAt": "2026-12-20T22:56:56.128Z",
  "matchups": [
   {
    "id": 72,
@@ -31,14 +31,14 @@
       "name": "Brock Bowers",
       "pos": "TE",
       "slot": "TE",
-      "points": 0
+      "points": 13
      },
      {
       "playerId": 4685472,
       "name": "Tetairoa McMillan",
       "pos": "WR",
       "slot": "WR",
-      "points": 0
+      "points": 34.1
      },
      {
       "playerId": 4612826,
@@ -59,7 +59,7 @@
       "name": "Christian Watson",
       "pos": "WR",
       "slot": "FLEX",
-      "points": 0
+      "points": 17.6
      },
      {
       "playerId": 4426385,
@@ -87,14 +87,14 @@
       "name": "Spencer Shrader",
       "pos": "K",
       "slot": "K",
-      "points": 0
+      "points": 2
      },
      {
       "playerId": 4036378,
       "name": "Jordan Love",
       "pos": "QB",
       "slot": "QB",
-      "points": 0
+      "points": 27.299999999999997
      },
      {
       "playerId": -16012,
@@ -115,7 +115,7 @@
       "name": "Bengals D/ST",
       "pos": "D/ST",
       "slot": "BE",
-      "points": 0
+      "points": -8
      },
      {
       "playerId": 4429086,
@@ -142,42 +142,42 @@
       "name": "Jonathan Taylor",
       "pos": "RB",
       "slot": "RB",
-      "points": 0
+      "points": 9.6
      },
      {
       "playerId": 4890973,
       "name": "Ashton Jeanty",
       "pos": "RB",
-      "slot": "FLEX",
-      "points": 0
+      "slot": "RB",
+      "points": 20.4
      },
      {
       "playerId": 4258173,
       "name": "Nico Collins",
       "pos": "WR",
       "slot": "BE",
-      "points": 0
+      "points": 8.7
      },
      {
       "playerId": 4361579,
       "name": "Javonte Williams",
       "pos": "RB",
       "slot": "BE",
-      "points": 0
+      "points": 6.3999999999999995
      },
      {
       "playerId": 4429615,
       "name": "Zay Flowers",
       "pos": "WR",
       "slot": "WR",
-      "points": 0
+      "points": 10.4
      },
      {
       "playerId": 4239993,
       "name": "Tee Higgins",
       "pos": "WR",
       "slot": "WR",
-      "points": 0
+      "points": 21.6
      },
      {
       "playerId": 4685278,
@@ -191,7 +191,7 @@
       "name": "Parker Washington",
       "pos": "WR",
       "slot": "IR",
-      "points": 0
+      "points": 8.3
      },
      {
       "playerId": 4431611,
@@ -225,29 +225,29 @@
       "playerId": 4702555,
       "name": "Jonah Coleman",
       "pos": "RB",
-      "slot": "RB",
-      "points": 0
+      "slot": "FLEX",
+      "points": 13
      },
      {
       "playerId": 2971573,
       "name": "Ka'imi Fairbairn",
       "pos": "K",
       "slot": "K",
-      "points": 0
+      "points": 6
      },
      {
       "playerId": -16009,
       "name": "Packers D/ST",
       "pos": "D/ST",
       "slot": "D/ST",
-      "points": 0
+      "points": 10
      },
      {
       "playerId": 4430871,
       "name": "Sean Tucker",
       "pos": "RB",
       "slot": "BE",
-      "points": 0
+      "points": 21.3
      },
      {
       "playerId": -16024,
@@ -280,21 +280,21 @@
       "name": "Derrick Henry",
       "pos": "RB",
       "slot": "FLEX",
-      "points": 0
+      "points": 13.4
      },
      {
       "playerId": 4361307,
       "name": "Trey McBride",
       "pos": "TE",
       "slot": "TE",
-      "points": 0
+      "points": 8.2
      },
      {
       "playerId": 4569618,
       "name": "Garrett Wilson",
       "pos": "WR",
       "slot": "WR",
-      "points": 0
+      "points": 8.5
      },
      {
       "playerId": 3915416,
@@ -308,21 +308,21 @@
       "name": "DK Metcalf",
       "pos": "WR",
       "slot": "BE",
-      "points": 0
+      "points": 12.7
      },
      {
       "playerId": 3916148,
       "name": "Tony Pollard",
       "pos": "RB",
       "slot": "RB",
-      "points": 0
+      "points": 17.8
      },
      {
       "playerId": 12483,
       "name": "Matthew Stafford",
       "pos": "QB",
       "slot": "BE",
-      "points": 0
+      "points": 3.14
      },
      {
       "playerId": -16016,
@@ -336,14 +336,14 @@
       "name": "Jacory Croskey-Merritt",
       "pos": "RB",
       "slot": "BE",
-      "points": 0
+      "points": 1.4000000000000004
      },
      {
       "playerId": 4366031,
       "name": "Tank Dell",
       "pos": "WR",
       "slot": "BE",
-      "points": 0
+      "points": 11.8
      },
      {
       "playerId": 4360569,
@@ -364,21 +364,21 @@
       "name": "Bo Nix",
       "pos": "QB",
       "slot": "BE",
-      "points": 0
+      "points": 8.3
      },
      {
       "playerId": 4426348,
       "name": "Jayden Daniels",
       "pos": "QB",
       "slot": "QB",
-      "points": 0
+      "points": 13.78
      },
      {
       "playerId": 4249087,
       "name": "Matt Gay",
       "pos": "K",
       "slot": "K",
-      "points": 0
+      "points": 8
      }
     ]
    },
@@ -405,21 +405,21 @@
       "name": "Bhayshul Tuten",
       "pos": "RB",
       "slot": "FLEX",
-      "points": 0
+      "points": 13.9
      },
      {
       "playerId": 3953687,
       "name": "Brandon Aubrey",
       "pos": "K",
       "slot": "BE",
-      "points": 0
+      "points": 1
      },
      {
       "playerId": 5083076,
       "name": "Harold Fannin Jr.",
       "pos": "TE",
       "slot": "TE",
-      "points": 0
+      "points": 18.4
      },
      {
       "playerId": 4608686,
@@ -433,14 +433,14 @@
       "name": "Chuba Hubbard",
       "pos": "RB",
       "slot": "RB",
-      "points": 0
+      "points": 26
      },
      {
       "playerId": 4429096,
       "name": "Blake Corum",
       "pos": "RB",
       "slot": "RB",
-      "points": 0
+      "points": 14
      },
      {
       "playerId": 3916433,
@@ -461,7 +461,7 @@
       "name": "Baker Mayfield",
       "pos": "QB",
       "slot": "QB",
-      "points": 0
+      "points": 3.88
      },
      {
       "playerId": -16008,
@@ -482,7 +482,7 @@
       "name": "Shedeur Sanders",
       "pos": "QB",
       "slot": "BE",
-      "points": 0
+      "points": 4.5200000000000005
      },
      {
       "playerId": 4373678,
@@ -522,14 +522,14 @@
       "name": "Josh Jacobs",
       "pos": "RB",
       "slot": "RB",
-      "points": 0
+      "points": 17.5
      },
      {
       "playerId": 4361370,
       "name": "Chris Olave",
       "pos": "WR",
       "slot": "FLEX",
-      "points": 0
+      "points": 19.4
      },
      {
       "playerId": 4723086,
@@ -550,14 +550,14 @@
       "name": "Matthew Golden",
       "pos": "WR",
       "slot": "WR",
-      "points": 0
+      "points": 8.4
      },
      {
       "playerId": -16023,
       "name": "Steelers D/ST",
       "pos": "D/ST",
       "slot": "BE",
-      "points": 0
+      "points": 10
      },
      {
       "playerId": 4036133,
@@ -578,56 +578,56 @@
       "name": "Braelon Allen",
       "pos": "RB",
       "slot": "BE",
-      "points": 0
+      "points": 4.7
      },
      {
       "playerId": 4432577,
       "name": "C.J. Stroud",
       "pos": "QB",
       "slot": "BE",
-      "points": 0
+      "points": 8.9
      },
      {
       "playerId": 3124679,
       "name": "Jason Sanders",
       "pos": "K",
       "slot": "K",
-      "points": 0
+      "points": 5
      },
      {
       "playerId": 5081397,
       "name": "Dylan Sampson",
       "pos": "RB",
       "slot": "BE",
-      "points": 0
+      "points": 8.200000000000001
      },
      {
       "playerId": 5081335,
       "name": "Drew Stevens",
       "pos": "K",
       "slot": "BE",
-      "points": 0
+      "points": 2
      },
      {
       "playerId": -16027,
       "name": "Buccaneers D/ST",
       "pos": "D/ST",
       "slot": "D/ST",
-      "points": 0
+      "points": 5
      },
      {
       "playerId": -16005,
       "name": "Browns D/ST",
       "pos": "D/ST",
       "slot": "BE",
-      "points": 0
+      "points": 5
      },
      {
       "playerId": 4600981,
       "name": "Pat Bryant",
       "pos": "WR",
       "slot": "BE",
-      "points": 0
+      "points": 15.9
      }
     ]
    },
@@ -640,7 +640,7 @@
       "name": "Bijan Robinson",
       "pos": "RB",
       "slot": "RB",
-      "points": 0
+      "points": 11.5
      },
      {
       "playerId": 4428331,
@@ -654,21 +654,21 @@
       "name": "Kyren Williams",
       "pos": "RB",
       "slot": "FLEX",
-      "points": 0
+      "points": 3.5999999999999996
      },
      {
       "playerId": 4567750,
       "name": "Emeka Egbuka",
       "pos": "WR",
       "slot": "BE",
-      "points": 0
+      "points": 4.1
      },
      {
       "playerId": 4696981,
       "name": "Cam Skattebo",
       "pos": "RB",
       "slot": "BE",
-      "points": 0
+      "points": 19.200000000000003
      },
      {
       "playerId": 4572680,
@@ -689,28 +689,28 @@
       "name": "Cam Little",
       "pos": "K",
       "slot": "K",
-      "points": 0
+      "points": 12
      },
      {
       "playerId": 4685720,
       "name": "Bryce Young",
       "pos": "QB",
       "slot": "QB",
-      "points": 0
+      "points": 30.5
      },
      {
       "playerId": 4362238,
       "name": "Chase Brown",
       "pos": "RB",
       "slot": "RB",
-      "points": 0
+      "points": 11.100000000000001
      },
      {
       "playerId": 4361050,
       "name": "Isaiah Likely",
       "pos": "TE",
       "slot": "TE",
-      "points": 0
+      "points": 4
      },
      {
       "playerId": 4426388,
@@ -724,14 +724,14 @@
       "name": "Rams D/ST",
       "pos": "D/ST",
       "slot": "BE",
-      "points": 0
+      "points": 7
      },
      {
       "playerId": -16007,
       "name": "Broncos D/ST",
       "pos": "D/ST",
       "slot": "D/ST",
-      "points": 0
+      "points": 3
      },
      {
       "playerId": 4360438,
@@ -745,7 +745,7 @@
       "name": "Jalen Coker",
       "pos": "WR",
       "slot": "BE",
-      "points": 0
+      "points": 4.8
      }
     ]
    }
@@ -771,21 +771,21 @@
       "name": "Breece Hall",
       "pos": "RB",
       "slot": "RB",
-      "points": 0
+      "points": 7.300000000000001
      },
      {
       "playerId": 4426354,
       "name": "George Pickens",
       "pos": "WR",
       "slot": "WR",
-      "points": 0
+      "points": 4.9
      },
      {
       "playerId": 4239996,
       "name": "Travis Etienne Jr.",
       "pos": "RB",
       "slot": "BE",
-      "points": 0
+      "points": 14.400000000000002
      },
      {
       "playerId": 4259545,
@@ -799,14 +799,14 @@
       "name": "Stefon Diggs",
       "pos": "WR",
       "slot": "WR",
-      "points": 0
+      "points": 12.4
      },
      {
       "playerId": 4430539,
       "name": "Brenton Strange",
       "pos": "TE",
       "slot": "BE",
-      "points": 0
+      "points": 4
      },
      {
       "playerId": 14880,
@@ -827,7 +827,7 @@
       "name": "Rico Dowdle",
       "pos": "RB",
       "slot": "BE",
-      "points": 0
+      "points": 6.800000000000001
      },
      {
       "playerId": 3046439,
@@ -841,42 +841,42 @@
       "name": "Denzel Boston",
       "pos": "WR",
       "slot": "BE",
-      "points": 0
+      "points": 2.6
      },
      {
       "playerId": 4686422,
       "name": "Xavier Hutchinson",
       "pos": "WR",
       "slot": "BE",
-      "points": 0
+      "points": 6.4
      },
      {
       "playerId": 4688380,
       "name": "Cam Ward",
       "pos": "QB",
       "slot": "QB",
-      "points": 0
+      "points": 18.76
      },
      {
       "playerId": 4682648,
       "name": "Malachi Fields",
       "pos": "WR",
       "slot": "BE",
-      "points": 0
+      "points": 1.5
      },
      {
       "playerId": 4568490,
       "name": "RJ Harvey",
       "pos": "RB",
       "slot": "RB",
-      "points": 0
+      "points": 4.4
      },
      {
       "playerId": -16028,
       "name": "Commanders D/ST",
       "pos": "D/ST",
       "slot": "D/ST",
-      "points": 0
+      "points": 9
      }
     ]
    },
@@ -938,7 +938,7 @@
       "name": "Texans D/ST",
       "pos": "D/ST",
       "slot": "D/ST",
-      "points": 0
+      "points": 6
      },
      {
       "playerId": 15847,
@@ -966,14 +966,14 @@
       "name": "Germie Bernard",
       "pos": "WR",
       "slot": "BE",
-      "points": 0
+      "points": 10.600000000000001
      },
      {
       "playerId": 4373626,
       "name": "Tyler Allgeier",
       "pos": "RB",
       "slot": "BE",
-      "points": 0
+      "points": 5.5
      },
      {
       "playerId": 4429205,
@@ -994,14 +994,14 @@
       "name": "J.J. McCarthy",
       "pos": "QB",
       "slot": "BE",
-      "points": 0
+      "points": 8.52
      },
      {
       "playerId": 5083754,
       "name": "Ryan Flournoy",
       "pos": "WR",
       "slot": "BE",
-      "points": 0
+      "points": 8.2
      }
     ]
    }
