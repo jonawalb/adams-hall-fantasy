@@ -2,7 +2,7 @@
  "season": 2026,
  "week": 1,
  "poll": "AP Top 25",
- "fetchedAt": "2026-12-20T22:56:52.378Z",
+ "fetchedAt": "2026-12-21T01:44:31.148Z",
  "rankings": [
   {
    "rank": 1,
@@ -796,7 +796,7 @@
    "detail": "12/22 - 8:30 PM EST",
    "venue": "Independence Stadium",
    "broadcast": "ESPN",
-   "spread": "WASH -8.5",
+   "spread": "WASH -9.5",
    "overUnder": 49.5,
    "headline": null,
    "home": {

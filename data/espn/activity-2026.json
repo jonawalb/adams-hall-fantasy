@@ -34441,17 +34441,54 @@
    "source": "{3AEDC062-A4DB-4A7D-9F19-C255055B2C61}"
   },
   "date": 1792503987030,
-  "dateEdited": 1797741929616,
+  "dateEdited": 1797808688300,
   "id": "92126f89-9c7a-3f0d-95ed-236e5e89cb88",
   "isDeleted": false,
   "isEdited": true,
   "lastUpdateInfo": {
    "clientAddress": null,
-   "date": 1797741929616,
+   "date": 1797808688300,
    "platform": "espn-fantasy-app-ios",
-   "source": "{3AEDC062-A4DB-4A7D-9F19-C255055B2C61}"
+   "source": "{3C8B8C86-A5CE-4EDE-8B8C-86A5CE5EDE7F}"
   },
   "messages": [
+   {
+    "author": "{3C8B8C86-A5CE-4EDE-8B8C-86A5CE5EDE7F}",
+    "content": "https://g.espncdn.com/lm-static/ffl/player-animations/2026/7_4372016_sig_2.mp4?buildNumber=undefined&version=50",
+    "creationInfo": {
+     "clientAddress": null,
+     "date": 1797808688300,
+     "platform": "espn-fantasy-app-ios",
+     "source": "{3C8B8C86-A5CE-4EDE-8B8C-86A5CE5EDE7F}"
+    },
+    "date": 1797808688300,
+    "for": 7,
+    "id": "e05771c7-ad8e-47d5-8995-f2ffa88b1315",
+    "isAlternateFormat": false,
+    "isDeleted": false,
+    "isEdited": false,
+    "messageTypeId": 279,
+    "topicId": "92126f89-9c7a-3f0d-95ed-236e5e89cb88"
+   },
+   {
+    "author": "{3C8B8C86-A5CE-4EDE-8B8C-86A5CE5EDE7F}",
+    "content": "Jaylen Waddle 1 yard touchdown reception",
+    "creationInfo": {
+     "clientAddress": null,
+     "date": 1797808688300,
+     "platform": "espn-fantasy-app-ios",
+     "source": "{3C8B8C86-A5CE-4EDE-8B8C-86A5CE5EDE7F}"
+    },
+    "date": 1797808688300,
+    "for": 7,
+    "id": "39212881-90d6-4e52-9dd2-ad295bec6cde",
+    "isAlternateFormat": false,
+    "isDeleted": false,
+    "isEdited": false,
+    "messageTypeId": 278,
+    "subject": "+7.1 Points",
+    "topicId": "92126f89-9c7a-3f0d-95ed-236e5e89cb88"
+   },
    {
     "author": "{3AEDC062-A4DB-4A7D-9F19-C255055B2C61}",
     "content": "DJ Moore 22 yard touchdown reception",
@@ -34689,7 +34726,7 @@
     "topicId": "92126f89-9c7a-3f0d-95ed-236e5e89cb88"
    }
   ],
-  "totalMessageCount": 13,
+  "totalMessageCount": 15,
   "type": "CHAT_DIRECT_MESSAGE",
   "viewableBy": [
    "{3C8B8C86-A5CE-4EDE-8B8C-86A5CE5EDE7F}",
