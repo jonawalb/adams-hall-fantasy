@@ -2,7 +2,7 @@
  "season": 2026,
  "week": 1,
  "poll": "AP Top 25",
- "fetchedAt": "2026-12-21T08:38:19.740Z",
+ "fetchedAt": "2026-12-21T13:58:57.185Z",
  "rankings": [
   {
    "rank": 1,
@@ -649,7 +649,7 @@
    "venue": "Brooks Stadium (SC)",
    "broadcast": "ESPN",
    "spread": "APP -7",
-   "overUnder": 51.5,
+   "overUnder": 50.5,
    "headline": null,
    "home": {
     "abbr": "MTSU",
@@ -685,8 +685,8 @@
    "detail": "12/21 - 2:30 PM EST",
    "venue": "Albertsons Stadium",
    "broadcast": "ESPN",
-   "spread": "TXST -13.5",
-   "overUnder": 57.5,
+   "spread": "TXST -14",
+   "overUnder": 56.5,
    "headline": null,
    "home": {
     "abbr": "TXST",
@@ -1056,7 +1056,7 @@
    "venue": "Yankee Stadium",
    "broadcast": "ABC",
    "spread": "NU -2.5",
-   "overUnder": 43.5,
+   "overUnder": 42.5,
    "headline": null,
    "home": {
     "abbr": "NU",
