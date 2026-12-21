@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "scoringPeriodId": 15,
- "archivedAt": "2026-12-21T01:44:36.175Z",
+ "archivedAt": "2026-12-21T08:38:23.814Z",
  "matchups": [
   {
    "id": 72,
@@ -17,7 +17,7 @@
       "name": "Jahmyr Gibbs",
       "pos": "RB",
       "slot": "RB",
-      "points": 4.4
+      "points": 30.2
      },
      {
       "playerId": 4685382,
@@ -80,7 +80,7 @@
       "name": "Jared Goff",
       "pos": "QB",
       "slot": "BE",
-      "points": 1.4000000000000001
+      "points": 6.58
      },
      {
       "playerId": 4571557,
@@ -329,7 +329,7 @@
       "name": "Vikings D/ST",
       "pos": "D/ST",
       "slot": "D/ST",
-      "points": 9
+      "points": 3
      },
      {
       "playerId": 4575131,
@@ -350,14 +350,14 @@
       "name": "Jordan Mason",
       "pos": "RB",
       "slot": "BE",
-      "points": 1.1
+      "points": 3.8000000000000003
      },
      {
       "playerId": 4689936,
       "name": "Jake Bates",
       "pos": "K",
       "slot": "BE",
-      "points": 3
+      "points": 11
      },
      {
       "playerId": 4426338,
@@ -468,7 +468,7 @@
       "name": "Lions D/ST",
       "pos": "D/ST",
       "slot": "D/ST",
-      "points": 8
+      "points": 19
      },
      {
       "playerId": 15683,
@@ -515,7 +515,7 @@
       "name": "Justin Jefferson",
       "pos": "WR",
       "slot": "WR",
-      "points": 3.1
+      "points": 19.4
      },
      {
       "playerId": 4047365,
@@ -564,7 +564,7 @@
       "name": "T.J. Hockenson",
       "pos": "TE",
       "slot": "TE",
-      "points": 0
+      "points": 15.2
      },
      {
       "playerId": 3139477,
@@ -717,7 +717,7 @@
       "name": "Jameson Williams",
       "pos": "WR",
       "slot": "WR",
-      "points": 1
+      "points": 13.8
      },
      {
       "playerId": -16014,
@@ -813,7 +813,7 @@
       "name": "Kirk Cousins",
       "pos": "QB",
       "slot": "BE",
-      "points": 5.8
+      "points": 18.78
      },
      {
       "playerId": 3917232,
@@ -889,7 +889,7 @@
       "name": "Amon-Ra St. Brown",
       "pos": "WR",
       "slot": "WR",
-      "points": 2.7
+      "points": 6.4
      },
      {
       "playerId": 3929630,
@@ -924,14 +924,14 @@
       "name": "Sam LaPorta",
       "pos": "TE",
       "slot": "BE",
-      "points": 1.4
+      "points": 6.3
      },
      {
       "playerId": 3042519,
       "name": "Aaron Jones Sr.",
       "pos": "RB",
       "slot": "RB",
-      "points": 0.9
+      "points": 9.3
      },
      {
       "playerId": -16034,
@@ -959,7 +959,7 @@
       "name": "Will Reichard",
       "pos": "K",
       "slot": "K",
-      "points": 1
+      "points": 7
      },
      {
       "playerId": 4685261,
@@ -980,7 +980,7 @@
       "name": "Jordan Addison",
       "pos": "WR",
       "slot": "WR",
-      "points": 9.8
+      "points": 23.6
      },
      {
       "playerId": 4427095,

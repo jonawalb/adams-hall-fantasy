@@ -2,7 +2,7 @@
  "season": 2026,
  "week": 1,
  "poll": "AP Top 25",
- "fetchedAt": "2026-12-21T01:44:31.148Z",
+ "fetchedAt": "2026-12-21T08:38:19.740Z",
  "rankings": [
   {
    "rank": 1,
@@ -686,7 +686,7 @@
    "venue": "Albertsons Stadium",
    "broadcast": "ESPN",
    "spread": "TXST -13.5",
-   "overUnder": 56.5,
+   "overUnder": 57.5,
    "headline": null,
    "home": {
     "abbr": "TXST",
@@ -981,7 +981,7 @@
    "detail": "12/24 - 2:30 PM EST",
    "venue": "University Stadium (NM)",
    "broadcast": "ESPN",
-   "spread": "WYO -2.5",
+   "spread": "WYO -1.5",
    "overUnder": 45.5,
    "headline": null,
    "home": {

@@ -7198,23 +7198,23 @@
      "id": "401873138",
      "date": "2026-12-21T01:20Z",
      "name": "DET @ MIN",
-     "state": "in",
-     "completed": false,
-     "winner": null,
-     "detail": "3:27 - 1st",
+     "state": "post",
+     "completed": true,
+     "winner": "away",
+     "detail": "Final",
      "home": {
       "abbr": "MIN",
       "name": "Minnesota Vikings",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/min.png",
       "color": "4f2683",
-      "score": 7
+      "score": 24
      },
      "away": {
       "abbr": "DET",
       "name": "Detroit Lions",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/det.png",
       "color": "0076b6",
-      "score": 3
+      "score": 27
      },
      "odds": {
       "provider": "DraftKings",
@@ -7253,13 +7253,13 @@
       "details": "KC -10.5",
       "overUnder": 37.5,
       "moneyline": {
-       "home": "-590",
-       "away": "+440"
+       "home": "-610",
+       "away": "+450"
       }
      }
     }
    ]
   }
  },
- "fetchedAt": "2026-12-21T01:44:30.733Z"
+ "fetchedAt": "2026-12-21T08:38:19.407Z"
 }
