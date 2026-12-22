@@ -105,6 +105,11 @@ export function weekFinal(ws: WeekSlate | undefined): boolean {
   return Boolean(ws?.games.length) && ws!.games.every((g) => g.completed);
 }
 
+/** Ties count for nobody: they come out of every total. */
+export function counted(g: Game): boolean {
+  return !(g.completed && !g.winner);
+}
+
 /** Correct picks for one member across the given games. */
 export function scoreMember(games: Game[], picks: PickRow[], memberId: string): number {
   const mine = new Map(picks.filter((p) => p.member_id === memberId).map((p) => [p.game_id, p.pick]));

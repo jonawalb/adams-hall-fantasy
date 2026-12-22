@@ -1,6 +1,6 @@
 "use client";
 
-import { LeaderRow, Member, PickRow, Slate, leaderboard, weekFinal } from "@/lib/pickem";
+import { LeaderRow, Member, PickRow, Slate, counted, leaderboard, weekFinal } from "@/lib/pickem";
 
 interface Props {
   slate: Slate;
@@ -39,9 +39,9 @@ function Table({ title, rows, total, myId }: { title: string; rows: LeaderRow[];
 }
 
 export default function PickemLeaderboard({ slate, week, picks, members, myId }: Props) {
-  const weekGames = slate.weeks[week]?.games ?? [];
+  const weekGames = (slate.weeks[week]?.games ?? []).filter(counted);
   // The season race moves only when a week is finished, Monday night included.
-  const allGames = Object.values(slate.weeks).filter(weekFinal).flatMap((w) => w.games);
+  const allGames = Object.values(slate.weeks).filter(weekFinal).flatMap((w) => w.games).filter(counted);
   const done = weekFinal(slate.weeks[week]);
   const started = weekGames.some((g) => g.state !== "pre");
   const multiWeek = Object.keys(slate.weeks).length > 1;

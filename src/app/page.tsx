@@ -7,6 +7,7 @@ import { TurkeyBanner } from "@/components/TurkeyBowl";
 import { TURKEY } from "@/lib/turkey";
 import PlayoffBracket from "@/components/PlayoffBracket";
 import { BRACKET, buildBracket } from "@/lib/bracket";
+import TeamLogo from "@/components/TeamLogo";
 import PlayoffLive from "@/components/PlayoffLive";
 import { scoutBracket } from "@/lib/bracketScouting";
 
@@ -25,11 +26,22 @@ export default function BrethrenPage() {
   const bracket = built ? scoutBracket(built, seasons) : null;
   const owners = bracketSeason ? bracketSeason.teams.map((t) => ({ ownerId: t.ownerId, name: t.ownerName })) : [];
 
+  const champId = built?.games.find((g) => g.slot === "champ")?.winner;
+  const champ = built?.teams.find((t) => t.id === champId);
+
   const turkeyLive = Boolean(current && current.currentMatchupPeriod <= TURKEY.week + 1);
 
   return (
     <div className="space-y-12">
-      {bracketSeason && bracketSeason.currentMatchupPeriod > bracketSeason.regSeasonWeeks && (
+      {champ && (
+        <section className="rise panel panel-gold flex flex-col items-center gap-3 px-6 py-12 text-center">
+          <p className="kicker">{BRACKET.season} Champion</p>
+          <TeamLogo src={champ.logo} owner={champ.owner} className="h-24 w-24" />
+          <h2 className="font-display text-4xl leading-tight text-gold-bright sm:text-6xl">{champ.owner}</h2>
+          <p className="font-head text-lg text-cream">🏆 {champ.name} · {champ.seed} seed · {champ.record}</p>
+        </section>
+      )}
+      {bracketSeason && !champ && bracketSeason.currentMatchupPeriod > bracketSeason.regSeasonWeeks && (
         <PlayoffLive
           season={bracketSeason.year}
           regSeasonWeeks={bracketSeason.regSeasonWeeks}

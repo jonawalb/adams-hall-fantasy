@@ -216,7 +216,22 @@ export function loadSeason(year: number): Season | null {
   const settings = raw.settings ?? {};
   const status = raw.status ?? {};
   const regSeasonWeeks = settings.scheduleSettings?.matchupPeriodCount ?? 14;
-  const finalWeek = Math.max(regSeasonWeeks, ...games.map((g) => g.week));
+  // ESPN adds each playoff round only when it starts, so the last scheduled
+  // game isn't always the last week of the season.
+  const finalWeek = Math.max(regSeasonWeeks, status.finalScoringPeriod ?? 0, ...games.map((g) => g.week));
+  const last = games.filter((g) => g.week === finalWeek);
+  const isCompleted =
+    last.length > 0 && last.every((g) => g.winner !== "UNDECIDED") && (status.currentMatchupPeriod ?? 1) >= finalWeek;
+
+  // Crown the winner of the title game even if ESPN hasn't posted final ranks.
+  const final = last.find((g) => g.tier === "WINNERS_BRACKET" && g.winner !== "TIE");
+  if (isCompleted && final && !teams.some((t) => t.finalRank === 1)) {
+    const champId = final.winner === "HOME" ? final.homeId : final.awayId;
+    for (const t of teams) {
+      if (t.id === champId) t.finalRank = 1;
+      else if (t.id === final.homeId || t.id === final.awayId) t.finalRank = 2;
+    }
+  }
 
   return {
     year,
@@ -224,10 +239,7 @@ export function loadSeason(year: number): Season | null {
     regSeasonWeeks,
     playoffTeamCount: settings.scheduleSettings?.playoffTeamCount ?? 6,
     currentMatchupPeriod: status.currentMatchupPeriod ?? 1,
-    isCompleted:
-      games.length > 0 &&
-      games.filter((g) => g.week === finalWeek).every((g) => g.winner !== "UNDECIDED") &&
-      (status.currentMatchupPeriod ?? 1) >= finalWeek,
+    isCompleted,
     teams,
     games,
   };
