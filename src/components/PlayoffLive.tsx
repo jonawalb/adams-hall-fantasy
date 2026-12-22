@@ -28,7 +28,7 @@ interface LiveGame {
 }
 
 /** This week's playoff games with live points and ESPN's projections, refreshed every minute. */
-export default function PlayoffLive({ season, regSeasonWeeks, teams }: { season: number; regSeasonWeeks: number; teams: LiveTeam[] }) {
+export default function PlayoffLive({ season, regSeasonWeeks, teams, winnersOnly = false }: { season: number; regSeasonWeeks: number; teams: LiveTeam[]; winnersOnly?: boolean }) {
   const [state, setState] = useState<{ week: number; games: LiveGame[] } | null>(null);
 
   useEffect(() => {
@@ -47,7 +47,7 @@ export default function PlayoffLive({ season, regSeasonWeeks, teams }: { season:
             winPct: typeof s.winProbability === "number" ? s.winProbability : null,
           });
           const games: LiveGame[] = raw.schedule
-            .filter((g: any) => g.matchupPeriodId === week && g.home?.teamId != null && g.away?.teamId != null)
+            .filter((g: any) => g.matchupPeriodId === week && (!winnersOnly || g.playoffTierType === "WINNERS_BRACKET") && g.home?.teamId != null && g.away?.teamId != null)
             .map((g: any) => {
               const decided = Boolean(g.winner) && g.winner !== "UNDECIDED";
               return {
@@ -69,7 +69,7 @@ export default function PlayoffLive({ season, regSeasonWeeks, teams }: { season:
       stop = true;
       clearInterval(t);
     };
-  }, [season]);
+  }, [season, winnersOnly]);
 
   if (!state || state.week <= regSeasonWeeks || !state.games.length) return null;
   const byId = new Map(teams.map((t) => [t.id, t]));

@@ -33,3 +33,19 @@ test("leaderboard counts late-season picks", () => {
   const [row] = leaderboard([game("mon", true)], picks, [{ id: "a", display_name: "A" }]);
   assert.deepEqual([row.correct, row.made], [1, 1]);
 });
+
+test("ties come out of the total", async () => {
+  const { counted } = await import("../src/lib/pickem.ts");
+  assert.equal(counted({ completed: true, winner: null }), false);
+  assert.equal(counted({ completed: true, winner: "home" }), true);
+  assert.equal(counted({ completed: false, winner: null }), true);
+});
+
+test("finals props grade from the box score", async () => {
+  const { gradeProps, scoreProps } = await import("../src/lib/props.ts");
+  const win = { seed: 4, points: 131, optimal: 150, starters: [31, 12, 1.5] };
+  const lose = { seed: 1, points: 121, optimal: 135, starters: [20, 14] };
+  const r = gradeProps(lose, win);
+  assert.deepEqual(r, { seed: false, close: true, over: true, both110: true, star: true, dud: true, bench: true });
+  assert.equal(scoreProps({ seed: false, close: false }, r), 1);
+});

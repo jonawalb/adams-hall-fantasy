@@ -1,4 +1,4 @@
--- NOT RUN. Turning this on sends phone notifications to league members.
+-- Approved and run 2026-12-22. Sends phone notifications to league members.
 -- The pick-deadline-check and reminder-cleanup cron jobs have called these two
 -- functions since Sept 8, but they were never created, so no reminder ever went out.
 create table if not exists nfl_weeks (

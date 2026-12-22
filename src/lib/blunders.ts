@@ -91,6 +91,19 @@ function optimalLineup(lineup: LineupEntry[]): { optimal: number; worstCall: Ben
   return { optimal: Math.round(optimal * 10) / 10, worstCall };
 }
 
+/** Each team's points, best possible lineup and starter scores for one finished week. */
+export function weekLines(season: Season, week: number): Map<number, { points: number; optimal: number; starters: number[] }> {
+  const file = path.join(DATA, "boxscores", `${season.year}-wk${String(week).padStart(2, "0")}.json`);
+  const out = new Map<number, { points: number; optimal: number; starters: number[] }>();
+  if (!nflWeekFinal(season.year, week) || !fs.existsSync(file)) return out;
+  const box: BoxFile = JSON.parse(fs.readFileSync(file, "utf8"));
+  for (const s of box.matchups.flatMap((m) => [m.home, m.away])) {
+    const starters = s.lineup.filter((e) => !BENCH.has(e.slot)).map((e) => e.points);
+    out.set(s.teamId, { points: s.points, optimal: optimalLineup(s.lineup).optimal, starters });
+  }
+  return out;
+}
+
 export function seasonBlunders(season: Season): WeekBlunders[] {
   const dir = path.join(DATA, "boxscores");
   if (!fs.existsSync(dir)) return [];

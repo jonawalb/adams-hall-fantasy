@@ -38,12 +38,14 @@ const GROUPS: Group[] = [
         items: [
           { href: "/pickem", label: "NFL Pick'Em" },
           { href: "/season/matchup-pickem", label: "Matchup Pick'Em" },
+          { href: "/season/awards", label: "Pick'Em Awards" },
           { href: "/season/thanksgiving", label: "🦃 Turkey Bowl" },
         ],
       },
       {
         title: "Current Season",
         items: [
+          { href: "/season/championship", label: "Championship" },
           { href: "/standings", label: "Standings" },
           { href: "/matchups", label: "Matchups" },
           { href: "/clubhouse", label: "Dashboard" },

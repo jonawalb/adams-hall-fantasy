@@ -241,7 +241,7 @@ export default function PickemBoard({ slate: baseSlate, owners }: { slate: Slate
                 </span>
                 {locked && (
                   <span className={g.state === "in" ? "live-dot text-gold" : ""}>
-                    {g.completed ? "Final" : g.state === "in" ? "Live" : "Locked"}
+                    {g.completed ? (g.winner ? "Final" : "Tie · doesn't count") : g.state === "in" ? "Live" : "Locked"}
                   </span>
                 )}
               </div>
@@ -283,8 +283,8 @@ export default function PickemBoard({ slate: baseSlate, owners }: { slate: Slate
                         )}
                         {selected && !locked && <span className="ml-auto text-gold-bright">✓</span>}
                         {selected && locked && (
-                          <span className={`ml-2 text-xs ${g.completed ? (won ? "text-gold-bright" : "text-blood") : ""}`}>
-                            {g.completed ? (won ? "✓" : "✗") : "you"}
+                          <span className={`ml-2 text-xs ${g.completed && g.winner ? (won ? "text-gold-bright" : "text-blood") : ""}`}>
+                            {!g.completed ? "you" : !g.winner ? "tie" : won ? "✓" : "✗"}
                           </span>
                         )}
                       </span>
