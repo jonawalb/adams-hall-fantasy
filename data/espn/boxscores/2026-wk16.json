@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "scoringPeriodId": 16,
- "archivedAt": "2026-12-22T14:57:43.130Z",
+ "archivedAt": "2026-12-22T20:52:27.633Z",
  "final": false,
  "matchups": [
   {
@@ -550,7 +550,7 @@
       "playerId": 4429615,
       "name": "Zay Flowers",
       "pos": "WR",
-      "slot": "WR",
+      "slot": "BE",
       "points": 0
      },
      {
@@ -564,7 +564,7 @@
       "playerId": 4685278,
       "name": "Luther Burden III",
       "pos": "WR",
-      "slot": "BE",
+      "slot": "WR",
       "points": 0
      },
      {
@@ -620,7 +620,7 @@
       "playerId": -16009,
       "name": "Packers D/ST",
       "pos": "D/ST",
-      "slot": "D/ST",
+      "slot": "BE",
       "points": 0
      },
      {
@@ -634,7 +634,7 @@
       "playerId": -16024,
       "name": "Chargers D/ST",
       "pos": "D/ST",
-      "slot": "BE",
+      "slot": "D/ST",
       "points": 0
      }
     ]
