@@ -2,7 +2,7 @@
  "season": 2026,
  "week": 1,
  "poll": "AP Top 25",
- "fetchedAt": "2026-12-22T10:59:38.562Z",
+ "fetchedAt": "2026-12-22T13:20:06.024Z",
  "rankings": [
   {
    "rank": 1,
@@ -723,7 +723,7 @@
    "venue": "Juan Ramón Loubriel Stadium",
    "broadcast": "ESPN",
    "spread": "DEL -2.5",
-   "overUnder": 56.5,
+   "overUnder": 57.5,
    "headline": null,
    "home": {
     "abbr": "M-OH",
@@ -760,7 +760,7 @@
    "venue": "Acrisure Bounce House",
    "broadcast": "ESPN",
    "spread": "GASO -10.5",
-   "overUnder": 52.5,
+   "overUnder": 51.5,
    "headline": null,
    "home": {
     "abbr": "GASO",
@@ -797,7 +797,7 @@
    "venue": "Independence Stadium",
    "broadcast": "ESPN",
    "spread": "WASH -9.5",
-   "overUnder": 49.5,
+   "overUnder": 48.5,
    "headline": null,
    "home": {
     "abbr": "WASH",
@@ -834,7 +834,7 @@
    "venue": "Caesars Superdome",
    "broadcast": "ESPN",
    "spread": "UL -3",
-   "overUnder": 49.5,
+   "overUnder": 48.5,
    "headline": null,
    "home": {
     "abbr": "JXST",
@@ -945,7 +945,7 @@
    "venue": "Ford Center At The Star",
    "broadcast": "ESPN",
    "spread": "LIB -3.5",
-   "overUnder": 44.5,
+   "overUnder": 43.5,
    "headline": null,
    "home": {
     "abbr": "UNM",
@@ -1388,7 +1388,7 @@
    "detail": "12/29 - 9:00 PM EST",
    "venue": "Alamodome",
    "broadcast": "ESPN",
-   "spread": "ORE -3.5",
+   "spread": "ORE -3",
    "overUnder": 56.5,
    "headline": null,
    "home": {
@@ -1536,8 +1536,8 @@
    "detail": "12/31 - 12:00 PM EST",
    "venue": "Raymond James Stadium",
    "broadcast": "ESPN",
-   "spread": "FLA -3",
-   "overUnder": 46.5,
+   "spread": "FLA -2.5",
+   "overUnder": 47.5,
    "headline": null,
    "home": {
     "abbr": "NEB",
@@ -1648,7 +1648,7 @@
    "venue": "Reliant Stadium",
    "broadcast": "ESPN",
    "spread": "MIZ -3",
-   "overUnder": 41.5,
+   "overUnder": 42.5,
    "headline": null,
    "home": {
     "abbr": "MIZ",
