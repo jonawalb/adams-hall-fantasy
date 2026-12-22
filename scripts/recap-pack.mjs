@@ -26,6 +26,10 @@ const owner = (t) => OVERRIDES[t.owners?.[0]] ?? memberName.get(t.owners?.[0]) ?
 const box = read(path.join(DATA, "boxscores", `${year}-wk${String(week).padStart(2, "0")}.json`), null);
 const players = read(path.join(DATA, `players-${year}.json`), {});
 const tx = read(path.join(DATA, `transactions-${year}.json`), []);
+if (year >= 2026 && box && !box.final && !process.argv.includes("--force")) {
+  console.error(`Week ${week} isn't final in the archive: Monday night is missing. Run "node scripts/fetch-espn.mjs ${year}" and "node scripts/archive-espn.mjs" after the game ends, or pass --force.`);
+  process.exit(1);
+}
 const f1 = (n) => Number(n).toFixed(1);
 
 const out = [];

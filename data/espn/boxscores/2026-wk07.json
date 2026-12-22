@@ -1,16 +1,17 @@
 {
  "season": 2026,
  "scoringPeriodId": 7,
- "archivedAt": "2026-10-26T15:00:45.155Z",
+ "archivedAt": "2026-12-22T14:57:40.347Z",
+ "final": true,
  "matchups": [
   {
    "id": 31,
    "matchupPeriodId": 7,
    "tier": "NONE",
-   "winner": "UNDECIDED",
+   "winner": "AWAY",
    "home": {
     "teamId": 13,
-    "points": 0,
+    "points": 100.6,
     "lineup": [
      {
       "playerId": 4426515,
@@ -31,7 +32,7 @@
       "name": "George Pickens",
       "pos": "WR",
       "slot": "WR",
-      "points": 0
+      "points": 15.7
      },
      {
       "playerId": 4239996,
@@ -135,7 +136,7 @@
    },
    "away": {
     "teamId": 8,
-    "points": 0,
+    "points": 128.32,
     "lineup": [
      {
       "playerId": 4242335,
@@ -163,7 +164,7 @@
       "name": "Javonte Williams",
       "pos": "RB",
       "slot": "FLEX",
-      "points": 0
+      "points": 21.5
      },
      {
       "playerId": 4429615,
@@ -263,17 +264,17 @@
    "id": 32,
    "matchupPeriodId": 7,
    "tier": "NONE",
-   "winner": "UNDECIDED",
+   "winner": "HOME",
    "home": {
     "teamId": 1,
-    "points": 0,
+    "points": 105.68,
     "lineup": [
      {
       "playerId": 4241389,
       "name": "CeeDee Lamb",
       "pos": "WR",
       "slot": "WR",
-      "points": 0
+      "points": 24.4
      },
      {
       "playerId": 4379399,
@@ -336,7 +337,7 @@
       "name": "Dallas Goedert",
       "pos": "TE",
       "slot": "TE",
-      "points": 0
+      "points": 9.8
      },
      {
       "playerId": 4697815,
@@ -391,7 +392,7 @@
    },
    "away": {
     "teamId": 2,
-    "points": 0,
+    "points": 100.68,
     "lineup": [
      {
       "playerId": 4374302,
@@ -405,7 +406,7 @@
       "name": "Saquon Barkley",
       "pos": "RB",
       "slot": "RB",
-      "points": 0
+      "points": 15.1
      },
      {
       "playerId": 4870808,
@@ -512,10 +513,10 @@
    "id": 33,
    "matchupPeriodId": 7,
    "tier": "NONE",
-   "winner": "UNDECIDED",
+   "winner": "HOME",
    "home": {
     "teamId": 12,
-    "points": 0,
+    "points": 136.34,
     "lineup": [
      {
       "playerId": 4430878,
@@ -557,7 +558,7 @@
       "name": "Brandon Aubrey",
       "pos": "K",
       "slot": "K",
-      "points": 0
+      "points": 14
      },
      {
       "playerId": 5083076,
@@ -640,7 +641,7 @@
    },
    "away": {
     "teamId": 10,
-    "points": 0,
+    "points": 106.32,
     "lineup": [
      {
       "playerId": 4429795,
@@ -703,7 +704,7 @@
       "name": "Makai Lemon",
       "pos": "WR",
       "slot": "FLEX",
-      "points": 0
+      "points": 19.7
      },
      {
       "playerId": 3046779,
@@ -738,7 +739,7 @@
       "name": "Dameon Pierce",
       "pos": "RB",
       "slot": "BE",
-      "points": 0
+      "points": 11.799999999999999
      },
      {
       "playerId": -16012,
@@ -761,10 +762,10 @@
    "id": 34,
    "matchupPeriodId": 7,
    "tier": "NONE",
-   "winner": "UNDECIDED",
+   "winner": "AWAY",
    "home": {
     "teamId": 9,
-    "points": 0,
+    "points": 82.72,
     "lineup": [
      {
       "playerId": 4430807,
@@ -889,7 +890,7 @@
    },
    "away": {
     "teamId": 4,
-    "points": 0,
+    "points": 132.18,
     "lineup": [
      {
       "playerId": 4362628,
@@ -994,7 +995,7 @@
       "name": "Dak Prescott",
       "pos": "QB",
       "slot": "QB",
-      "points": 0
+      "points": 23.28
      },
      {
       "playerId": 3116365,
@@ -1017,10 +1018,10 @@
    "id": 35,
    "matchupPeriodId": 7,
    "tier": "NONE",
-   "winner": "UNDECIDED",
+   "winner": "HOME",
    "home": {
     "teamId": 7,
-    "points": 0,
+    "points": 107.8,
     "lineup": [
      {
       "playerId": 3117251,
@@ -1138,7 +1139,7 @@
    },
    "away": {
     "teamId": 6,
-    "points": 0,
+    "points": 95.82,
     "lineup": [
      {
       "playerId": 4262921,

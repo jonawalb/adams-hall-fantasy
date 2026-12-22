@@ -1,6 +1,6 @@
 "use client";
 
-import { LeaderRow, Member, PickRow, Slate, leaderboard } from "@/lib/pickem";
+import { LeaderRow, Member, PickRow, Slate, leaderboard, weekFinal } from "@/lib/pickem";
 
 interface Props {
   slate: Slate;
@@ -40,14 +40,17 @@ function Table({ title, rows, total, myId }: { title: string; rows: LeaderRow[];
 
 export default function PickemLeaderboard({ slate, week, picks, members, myId }: Props) {
   const weekGames = slate.weeks[week]?.games ?? [];
-  const allGames = Object.values(slate.weeks).flatMap((w) => w.games);
+  // The season race moves only when a week is finished, Monday night included.
+  const allGames = Object.values(slate.weeks).filter(weekFinal).flatMap((w) => w.games);
+  const done = weekFinal(slate.weeks[week]);
+  const started = weekGames.some((g) => g.state !== "pre");
   const multiWeek = Object.keys(slate.weeks).length > 1;
 
   return (
     <section className={`grid gap-4 ${multiWeek ? "lg:grid-cols-2" : ""}`}>
-      <Table title={`Week ${week} leaderboard`} rows={leaderboard(weekGames, picks, members)} total={weekGames.length} myId={myId} />
+      <Table title={`Week ${week} leaderboard${done ? " · final" : started ? " · provisional until the last game ends" : ""}`} rows={leaderboard(weekGames, picks, members)} total={weekGames.length} myId={myId} />
       {multiWeek && (
-        <Table title={`${slate.season} season`} rows={leaderboard(allGames, picks, members)} total={allGames.length} myId={myId} />
+        <Table title={`${slate.season} season · finished weeks only`} rows={leaderboard(allGames, picks, members)} total={allGames.length} myId={myId} />
       )}
     </section>
   );

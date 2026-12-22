@@ -2,6 +2,7 @@
 
 import { FormEvent, useEffect, useState } from "react";
 import { getSupabase } from "@/lib/supabase";
+import { fetchAll } from "@/lib/fetchAll";
 import { useUser } from "@/lib/useUser";
 import PostThread from "@/components/PostThread";
 import { parseBetInput } from "@/lib/parlayParser";
@@ -101,11 +102,6 @@ function calcPayout(stake: number, odds: number): number {
   if (odds > 0) return stake * (odds / 100);
   if (odds < 0) return stake * (100 / Math.abs(odds));
   return 0;
-}
-
-function fmtMoney(n: number): string {
-  const sign = n >= 0 ? "+" : "";
-  return `${sign}$${Math.abs(n).toFixed(2)}`;
 }
 
 function isParlay(desc: string): boolean {
@@ -490,8 +486,8 @@ export default function BetBook({ bettor, tag, pltr, nflSlate, cfbData, rosters 
         if (err) setError(err.message);
         setBets((data as Bet[]) ?? []);
       });
-    supabase.from("bet_legs").select("*").order("leg_order")
-      .then(({ data }) => setLegs((data as Leg[]) ?? []));
+    fetchAll<Leg>((from, to) => supabase.from("bet_legs").select("*").order("leg_order").order("id").range(from, to))
+      .then(({ data }) => setLegs(data));
   }, [supabase, version, tag]);
 
   useEffect(() => {
@@ -534,7 +530,7 @@ export default function BetBook({ bettor, tag, pltr, nflSlate, cfbData, rosters 
     };
 
     if (!supabase) {
-      const newId = Date.now();
+      const newId = Math.max(0, ...bets.map((b) => b.id)) + 1;
       setBets((bs) => [{ id: newId, created_at: new Date().toISOString(), ...betRow }, ...bs]);
       setLegs((ls) => [
         ...ls,

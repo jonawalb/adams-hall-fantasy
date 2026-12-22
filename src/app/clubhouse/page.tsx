@@ -10,6 +10,11 @@ export default function ClubhousePage() {
   const s2025 = loadSeason(2025)!;
   const champ = champion(s2025);
   const lines2026 = standings(s2026);
+  const wk = s2026.currentMatchupPeriod;
+  const round = wk - s2026.regSeasonWeeks;
+  const weekLabel = s2026.isCompleted
+    ? "Season complete"
+    : `Week ${wk}${round === 1 ? " · Wildcard round" : round === 2 ? " · Playoff semifinals" : round >= 3 ? " · Championship week" : ""}`;
   const hasGames = lines2026.some((l) => l.wins + l.losses + l.ties > 0);
 
   return (
@@ -26,7 +31,7 @@ export default function ClubhousePage() {
         <div className="rule-gold mx-auto mt-6 w-48" />
         <p className="mt-6 text-sm text-cream-dim">
           <span className="live-dot mr-2 inline-block h-2 w-2 rounded-full bg-live align-middle" />
-          2026 season · Week 1 kicks off Sept 10
+          2026 season · {weekLabel}
         </p>
       </section>
 
@@ -89,7 +94,7 @@ export default function ClubhousePage() {
           >
             <h2 className="kicker">NFL Pick&rsquo;Em</h2>
             <p className="mt-2 text-sm text-cream-dim">
-              All 16 NFL games · lock at kickoff · don&rsquo;t be the guy who forgets
+              Every NFL game · lock at kickoff · don&rsquo;t be the guy who forgets
             </p>
             <p className="font-head mt-3 text-sm uppercase tracking-wider text-gold">Make your picks →</p>
           </Link>

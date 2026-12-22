@@ -10,6 +10,7 @@ const ESPN_SCOREBOARD =
 
 interface EspnGame {
   id: string;
+  date: string;
   completed: boolean;
   homeAbbr: string;
   awayAbbr: string;
@@ -21,8 +22,13 @@ interface EspnGame {
 }
 
 async function fetchScoreboard(): Promise<EspnGame[]> {
-  const res = await fetch(ESPN_SCOREBOARD);
-  if (!res.ok) return [];
+  const res = await fetch(ESPN_SCOREBOARD, {
+    headers: { "User-Agent": "Mozilla/5.0", Accept: "application/json" },
+  });
+  if (!res.ok) {
+    console.error(`ESPN scoreboard HTTP ${res.status}`);
+    return [];
+  }
   const data = await res.json();
   return (data.events ?? []).map((e: any) => {
     const c = e.competitions[0];
@@ -30,6 +36,7 @@ async function fetchScoreboard(): Promise<EspnGame[]> {
     const away = c.competitors.find((x: any) => x.homeAway === "away");
     return {
       id: e.id,
+      date: e.date,
       completed: Boolean(c.status?.type?.completed),
       homeAbbr: home?.team?.abbreviation ?? "",
       awayAbbr: away?.team?.abbreviation ?? "",
@@ -42,7 +49,10 @@ async function fetchScoreboard(): Promise<EspnGame[]> {
   });
 }
 
-function findGame(games: EspnGame[], leg: any): EspnGame | null {
+/** The game must end after the bet was placed, or last week's score grades it. */
+function findGame(allGames: EspnGame[], leg: any): EspnGame | null {
+  const placed = new Date(leg.bets.created_at).getTime();
+  const games = allGames.filter((g) => new Date(g.date).getTime() + 3 * 3600_000 > placed);
   if (leg.event_id) return games.find((g) => g.id === leg.event_id) ?? null;
   if (leg.team_abbr) {
     const abbr = leg.team_abbr.toUpperCase();
@@ -101,8 +111,10 @@ Deno.serve(async (req) => {
   // Load pending legs with their parent bet info.
   const { data: pendingLegs } = await admin
     .from("bet_legs")
-    .select("*, bets!inner(id, posted_by, bettor_tag)")
-    .or("result.is.null,result.eq.pending");
+    .select("*, bets!inner(id, posted_by, bettor_tag, created_at, result)")
+    .or("result.is.null,result.eq.pending")
+    // Bets settled by hand stay as they were graded.
+    .or("result.is.null,result.eq.pending", { referencedTable: "bets" });
 
   if (!pendingLegs || pendingLegs.length === 0) {
     return Response.json({ message: "no pending legs", resolved: 0 });
@@ -127,7 +139,7 @@ Deno.serve(async (req) => {
         .update({ result, resolved_at: new Date().toISOString() })
         .eq("id", leg.id);
       resolved++;
-    } else {
+    } else if (!leg.verify_notified_at) {
       needsVerification.push(leg);
     }
   }
@@ -150,7 +162,7 @@ Deno.serve(async (req) => {
       )?.display_name ?? "Someone";
       const tag = bet.bettor_tag ?? "jorge";
 
-      await fetch(`${supabaseUrl}/functions/v1/send-notification`, {
+      const pushed = await fetch(`${supabaseUrl}/functions/v1/send-notification`, {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
@@ -163,6 +175,12 @@ Deno.serve(async (req) => {
           member_ids: verifiers,
         }),
       });
+      if (!pushed.ok) continue; // try again next run
+      // Ask once per leg, not every 15 minutes.
+      await admin
+        .from("bet_legs")
+        .update({ verify_notified_at: new Date().toISOString() })
+        .eq("id", leg.id);
     }
   }
 

@@ -13,10 +13,13 @@ import {
   hasKickedOff,
   lockTime,
   recordsBefore,
+  weekFinal,
 } from "@/lib/pickem";
 import PickemLeaderboard from "@/components/PickemLeaderboard";
 import GambleYouWuss, { Owner } from "@/components/StillToPick";
 import { useLiveSlate } from "@/lib/nflLive";
+import { fetchAll } from "@/lib/fetchAll";
+import { PICKS_SAVED, useDraft } from "@/lib/useDraft";
 
 const PREVIEW_ID = "preview";
 const PREVIEW_MEMBERS: Member[] = [{ id: PREVIEW_ID, display_name: "You (preview)" }];
@@ -42,7 +45,8 @@ export default function PickemBoard({ slate: baseSlate, owners }: { slate: Slate
   const [picks, setPicks] = useState<PickRow[]>([]);
   const [serverCounts, setServerCounts] = useState<Map<string, number> | null>(null);
   const [countsVersion, setCountsVersion] = useState(0);
-  const [draft, setDraft] = useState<Record<string, Side>>({});
+  const [draft, setDraft] = useDraft<Side>(`ahfl-nfl-${slate.season}-${slate.currentWeek}-${myId ?? "anon"}`);
+  const [receipt, setReceipt] = useState<string | null>(null);
   const [saving, setSaving] = useState(false);
   const [members, setMembers] = useState<Member[]>(() => (supabase ? [] : PREVIEW_MEMBERS));
   const [loaded, setLoaded] = useState(!supabase);
@@ -67,78 +71,106 @@ export default function PickemBoard({ slate: baseSlate, owners }: { slate: Slate
       });
   }, [supabase, slate.season, slate.currentWeek, countsVersion]);
 
+  // Everyone's picks on a game go public at kickoff, so reload when one starts.
+  const startedCount = now ? (slate.weeks[slate.currentWeek]?.games ?? []).filter((g) => hasKickedOff(g, now)).length : 0;
   useEffect(() => {
     if (!supabase) return;
+    let alive = true;
     Promise.all([
       supabase.from("members").select("id, display_name, espn_owner_id").order("display_name"),
-      supabase
-        .from("picks")
-        .select("member_id, season, week, game_id, pick")
-        .eq("season", slate.season),
+      fetchAll<PickRow>((from, to) =>
+        supabase
+          .from("picks")
+          .select("member_id, season, week, game_id, pick")
+          .eq("season", slate.season)
+          .order("id")
+          .range(from, to),
+      ),
     ]).then(([m, p]) => {
-      if (m.error || p.error) setError((m.error ?? p.error)?.message ?? "Load failed");
-      setMembers((m.data as Member[]) ?? []);
-      setPicks((p.data as PickRow[]) ?? []);
+      if (!alive) return;
+      // Keep what's on screen if a reload fails.
+      if (m.error || p.error) setError(`Couldn't load picks: ${(m.error ?? p.error)?.message ?? "try again"}`);
+      if (!m.error) setMembers((m.data as Member[]) ?? []);
+      if (!p.error) setPicks(p.data);
       setLoaded(true);
     });
-  }, [supabase, slate.season]);
+    return () => {
+      alive = false;
+    };
+    // countsVersion: reload after a save, so an older response can't undo it.
+  }, [supabase, slate.season, startedCount, countsVersion]);
+
+  // Tapped but never submitted before kickoff.
+  const lateIds = useMemo(() => {
+    const started = new Set((slate.weeks[slate.currentWeek]?.games ?? []).filter((g) => now && hasKickedOff(g, now)).map((g) => g.id));
+    return new Set(Object.keys(draft).filter((gid) => started.has(gid)));
+  }, [draft, slate.weeks, slate.currentWeek, now]);
 
   const myPicks = useMemo(() => {
     const map = new Map<string, Side>();
     for (const p of picks) if (p.member_id === myId && p.week === week) map.set(p.game_id, p.pick);
-    if (week === slate.currentWeek) for (const [gid, side] of Object.entries(draft)) map.set(gid, side);
+    // Only what was submitted counts once a game starts.
+    if (week === slate.currentWeek) for (const [gid, side] of Object.entries(draft)) if (!lateIds.has(gid)) map.set(gid, side);
     return map;
-  }, [picks, myId, week, draft, slate.currentWeek]);
+  }, [picks, myId, week, draft, lateIds, slate.currentWeek]);
 
   function choose(game: Game, side: Side) {
-    if (!myId || !isCurrent || (now && hasKickedOff(game, now))) return;
-    setDraft((d) => ({ ...d, [game.id]: side }));
+    if (!myId || saving || !isCurrent || (now && hasKickedOff(game, now))) return;
+    setReceipt(null);
+    setDraft({ ...draft, [game.id]: side });
   }
 
-  const draftCount = Object.keys(draft).length;
+  const draftCount = Object.keys(draft).length - lateIds.size;
 
   async function submit() {
     if (!myId || !draftCount) return;
-    // Drop picks on games that kicked off while they sat unsaved. Otherwise the
-    // whole batch fails RLS and the stale pick can never be cleared.
-    const stale = Object.keys(draft).filter((gid) => {
-      const g = games.find((x) => x.id === gid);
-      return !g || hasKickedOff(g);
+    // Leave out games that kicked off while the pick sat unsaved: one of them
+    // would make the database reject the whole batch.
+    const open = Object.entries(draft).flatMap(([game_id, pick]) => {
+      const game = games.find((x) => x.id === game_id);
+      return game && !hasKickedOff(game) ? [{ game, pick }] : [];
     });
-    if (stale.length) {
-      setDraft((d) => Object.fromEntries(Object.entries(d).filter(([gid]) => !stale.includes(gid))));
-      setError(
-        `${stale.length} pick${stale.length === 1 ? " was" : "s were"} on a game that already kicked off and ${stale.length === 1 ? "was" : "were"} dropped. Hit Submit again to save the rest.`,
-      );
+    const missed = Object.keys(draft).length - open.length;
+    const missedNote = missed ? `${missed} pick${missed === 1 ? "" : "s"} missed kickoff and didn't count.` : null;
+    if (!open.length) {
+      setDraft({});
+      setError(missedNote);
       return;
     }
-    const rows = Object.entries(draft).map(([game_id, pick]) => ({
+    const rows = open.map(({ game, pick }) => ({
       member_id: myId,
       season: slate.season,
       week,
-      game_id,
+      game_id: game.id,
       pick,
-      kickoff: (() => {
-        const g = games.find((x) => x.id === game_id);
-        return g ? lockTime(g) : new Date().toISOString();
-      })(),
+      kickoff: lockTime(game),
     }));
-    const merged: PickRow[] = rows.map(({ member_id, season, week: w, game_id, pick }) => ({ member_id, season, week: w, game_id, pick }));
-    const apply = () => {
-      setPicks((all) => [...all.filter((p) => !(p.member_id === myId && p.week === week && draft[p.game_id])), ...merged]);
-      setDraft({});
-      setError(null);
-      setCountsVersion((v) => v + 1);
-    };
-    if (!supabase) return apply();
-    setSaving(true);
-    const { error: err } = await supabase.from("picks").upsert(rows, { onConflict: "member_id,season,week,game_id" });
-    setSaving(false);
-    if (err) {
-      setError(err.message.includes("policy") ? "One of those games has already kicked off. Change that pick and resubmit." : err.message);
-      return;
+    let saved: PickRow[] = rows.map(({ member_id, season, week: w, game_id, pick }) => ({ member_id, season, week: w, game_id, pick }));
+    if (supabase) {
+      setSaving(true);
+      // Read the rows back so "saved" means the database has them.
+      const { data, error: err } = await supabase
+        .from("picks")
+        .upsert(rows, { onConflict: "member_id,season,week,game_id" })
+        .select("member_id, season, week, game_id, pick");
+      setSaving(false);
+      if (err || (data?.length ?? 0) !== rows.length) {
+        setError(
+          err?.message.includes("policy")
+            ? "One of those games has already kicked off. Change that pick and resubmit."
+            : `Not saved: ${err?.message ?? "the database didn't confirm every pick"}. Your picks are still on this device, so hit Submit again.`,
+        );
+        return;
+      }
+      saved = data as PickRow[];
     }
-    apply();
+    const ids = new Set(saved.map((p) => p.game_id));
+    setPicks((all) => [...all.filter((p) => !(p.member_id === myId && p.week === week && ids.has(p.game_id))), ...saved]);
+    setDraft({});
+    setError(missedNote);
+    setReceipt(`${saved.length} pick${saved.length === 1 ? "" : "s"} saved at ${new Date().toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit" })}`);
+    setCountsVersion((v) => v + 1);
+    window.dispatchEvent(new Event(PICKS_SAVED));
   }
 
   const nameOf = (id: string) => members.find((m) => m.id === id)?.display_name ?? "?";
@@ -172,7 +204,7 @@ export default function PickemBoard({ slate: baseSlate, owners }: { slate: Slate
 
       <div className="panel sticky top-16 z-30 flex items-center justify-between px-4 py-2.5 backdrop-blur">
         <span className="font-head text-sm uppercase tracking-wider text-cream-dim">
-          {isCurrent ? "Your picks" : `Week ${week} · final`}
+          {isCurrent ? `Your Week ${week} picks` : `Week ${week} · ${weekFinal(slate.weeks[week]) ? "final" : "in progress"}`}
         </span>
         <span className="font-mono-num text-lg">
           <span className={made === games.length ? "text-gold-bright" : ""}>{made}</span>
@@ -185,6 +217,10 @@ export default function PickemBoard({ slate: baseSlate, owners }: { slate: Slate
       </div>
 
       {error && <p className="rounded-sm border border-blood/60 bg-blood/10 px-3 py-2 text-sm">{error}</p>}
+      {receipt && <p role="status" className="rounded-sm border border-gold/60 bg-gold/10 px-3 py-2 text-sm text-gold-bright">✓ {receipt}</p>}
+      {isCurrent && lateIds.size > 0 && (
+        <p className="text-xs text-blood">{lateIds.size} tapped pick{lateIds.size === 1 ? " was" : "s were"} never submitted before kickoff and {lateIds.size === 1 ? "doesn't" : "don't"} count.</p>
+      )}
       {!loaded && <p className="kicker live-dot">Loading picks…</p>}
       {loaded && (
         <GambleYouWuss owners={owners} members={members} counts={weekCounts} locked={openGames === 0} />
@@ -228,7 +264,7 @@ export default function PickemBoard({ slate: baseSlate, owners }: { slate: Slate
                   return (
                     <button
                       key={side}
-                      disabled={locked || !myId}
+                      disabled={locked || saving || !myId}
                       onClick={() => choose(g, side)}
                       className={`flex flex-col rounded-sm border px-3 py-2.5 text-left transition-all disabled:cursor-default ${
                         selected

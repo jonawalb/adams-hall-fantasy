@@ -83,12 +83,28 @@ interface BoxFile {
   matchups: { id: number; matchupPeriodId: number; home: BoxSide; away: BoxSide }[];
 }
 
+let slateCache: { season: number; weeks: Record<string, { games: { completed: boolean }[] }> } | null | undefined;
+
+/**
+ * True once every NFL game that week is over, Monday night included. Only the
+ * season in data/nfl/slate.json can still be open; older seasons are done.
+ */
+export function nflWeekFinal(year: number, week: number): boolean {
+  if (slateCache === undefined) {
+    const file = path.join(process.cwd(), "data", "nfl", "slate.json");
+    slateCache = fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, "utf8")) : null;
+  }
+  if (!slateCache || slateCache.season !== year) return true;
+  const games = slateCache.weeks[String(week)]?.games ?? [];
+  return games.length > 0 && games.every((g) => g.completed);
+}
+
 function starterPoints(lineup: BoxLineup[]): number {
   return Math.round(lineup.filter((e) => !BENCH_SLOTS.has(e.slot)).reduce((s, e) => s + e.points, 0) * 10) / 10;
 }
 
 function patchFromBoxscores(year: number, games: Game[], teams: Team[]): void {
-  const undecided = games.filter((g) => g.winner === "UNDECIDED" && g.homePts === 0 && g.awayPts === 0);
+  const undecided = games.filter((g) => g.winner === "UNDECIDED" && g.homePts === 0 && g.awayPts === 0 && nflWeekFinal(year, g.week));
   if (!undecided.length) return;
 
   const boxDir = path.join(DATA_DIR, "boxscores");
@@ -190,7 +206,8 @@ export function loadSeason(year: number): Season | null {
       awayId: g.away.teamId,
       homePts: g.home.totalPoints ?? 0,
       awayPts: g.away.totalPoints ?? 0,
-      winner: g.winner ?? "UNDECIDED",
+      // No winners until Monday night is over, whatever ESPN or the archive says.
+      winner: nflWeekFinal(year, g.matchupPeriodId) ? g.winner ?? "UNDECIDED" : "UNDECIDED",
     }));
 
   // Patch UNDECIDED games with scores computed from boxscore lineups

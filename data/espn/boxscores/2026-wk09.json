@@ -1,16 +1,17 @@
 {
  "season": 2026,
  "scoringPeriodId": 9,
- "archivedAt": "2026-11-09T14:54:30.153Z",
+ "archivedAt": "2026-12-22T14:57:40.974Z",
+ "final": true,
  "matchups": [
   {
    "id": 41,
    "matchupPeriodId": 9,
    "tier": "NONE",
-   "winner": "UNDECIDED",
+   "winner": "AWAY",
    "home": {
     "teamId": 12,
-    "points": 0,
+    "points": 109.3,
     "lineup": [
      {
       "playerId": 4430878,
@@ -135,7 +136,7 @@
    },
    "away": {
     "teamId": 8,
-    "points": 0,
+    "points": 144.38,
     "lineup": [
      {
       "playerId": 4242335,
@@ -219,7 +220,7 @@
       "name": "Dalton Kincaid",
       "pos": "TE",
       "slot": "BE",
-      "points": 0
+      "points": 5.800000000000001
      },
      {
       "playerId": 4361741,
@@ -256,10 +257,10 @@
    "id": 42,
    "matchupPeriodId": 9,
    "tier": "NONE",
-   "winner": "UNDECIDED",
+   "winner": "AWAY",
    "home": {
     "teamId": 9,
-    "points": 0,
+    "points": 128.84,
     "lineup": [
      {
       "playerId": 4430807,
@@ -384,7 +385,7 @@
    },
    "away": {
     "teamId": 1,
-    "points": 0,
+    "points": 134.48,
     "lineup": [
      {
       "playerId": 4241389,
@@ -398,7 +399,7 @@
       "name": "James Cook III",
       "pos": "RB",
       "slot": "RB",
-      "points": 0
+      "points": 16.700000000000003
      },
      {
       "playerId": 4595348,
@@ -512,10 +513,10 @@
    "id": 43,
    "matchupPeriodId": 9,
    "tier": "NONE",
-   "winner": "UNDECIDED",
+   "winner": "AWAY",
    "home": {
     "teamId": 2,
-    "points": 0,
+    "points": 91.06,
     "lineup": [
      {
       "playerId": 4374302,
@@ -543,7 +544,7 @@
       "name": "Josh Allen",
       "pos": "QB",
       "slot": "QB",
-      "points": 0
+      "points": 12.86
      },
      {
       "playerId": 16800,
@@ -578,7 +579,7 @@
       "name": "Aaron Jones Sr.",
       "pos": "RB",
       "slot": "RB",
-      "points": 0
+      "points": 3.1
      },
      {
       "playerId": -16034,
@@ -606,7 +607,7 @@
       "name": "Will Reichard",
       "pos": "K",
       "slot": "K",
-      "points": 0
+      "points": 9
      },
      {
       "playerId": 4685261,
@@ -634,20 +635,20 @@
       "name": "Jordan Addison",
       "pos": "WR",
       "slot": "WR",
-      "points": 0
+      "points": 4.800000000000001
      }
     ]
    },
    "away": {
     "teamId": 6,
-    "points": 0,
+    "points": 122.18,
     "lineup": [
      {
       "playerId": 4262921,
       "name": "Justin Jefferson",
       "pos": "WR",
       "slot": "WR",
-      "points": 0
+      "points": 8.8
      },
      {
       "playerId": 4047365,
@@ -710,7 +711,7 @@
       "name": "T.J. Hockenson",
       "pos": "TE",
       "slot": "BE",
-      "points": 0
+      "points": 7.300000000000001
      },
      {
       "playerId": 3139477,
@@ -768,10 +769,10 @@
    "id": 44,
    "matchupPeriodId": 9,
    "tier": "NONE",
-   "winner": "UNDECIDED",
+   "winner": "AWAY",
    "home": {
     "teamId": 7,
-    "points": 0,
+    "points": 78.1,
     "lineup": [
      {
       "playerId": 3117251,
@@ -806,7 +807,7 @@
       "name": "DJ Moore",
       "pos": "WR",
       "slot": "WR",
-      "points": 0
+      "points": 6.6
      },
      {
       "playerId": 4047650,
@@ -848,7 +849,7 @@
       "name": "Vikings D/ST",
       "pos": "D/ST",
       "slot": "D/ST",
-      "points": 0
+      "points": 6
      },
      {
       "playerId": 15818,
@@ -896,7 +897,7 @@
    },
    "away": {
     "teamId": 13,
-    "points": 0,
+    "points": 113.54,
     "lineup": [
      {
       "playerId": 4426515,
@@ -987,7 +988,7 @@
       "name": "Tyler Bass",
       "pos": "K",
       "slot": "K",
-      "points": 0
+      "points": 13
      },
      {
       "playerId": 4038815,
@@ -1024,10 +1025,10 @@
    "id": 45,
    "matchupPeriodId": 9,
    "tier": "NONE",
-   "winner": "UNDECIDED",
+   "winner": "AWAY",
    "home": {
     "teamId": 10,
-    "points": 0,
+    "points": 134.2,
     "lineup": [
      {
       "playerId": 4429795,
@@ -1152,7 +1153,7 @@
    },
    "away": {
     "teamId": 4,
-    "points": 0,
+    "points": 141.88,
     "lineup": [
      {
       "playerId": 4362628,
@@ -1222,7 +1223,7 @@
       "name": "Jordan Mason",
       "pos": "RB",
       "slot": "BE",
-      "points": 0
+      "points": 6.2
      },
      {
       "playerId": 2473037,
@@ -1264,7 +1265,7 @@
       "name": "Khalil Shakir",
       "pos": "WR",
       "slot": "BE",
-      "points": 0
+      "points": 9.8
      }
     ]
    }

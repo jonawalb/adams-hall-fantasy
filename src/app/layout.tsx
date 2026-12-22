@@ -3,8 +3,10 @@ import Script from "next/script";
 import { Graduate, Barlow, Barlow_Condensed, IBM_Plex_Mono } from "next/font/google";
 import Nav from "@/components/Nav";
 import TurkeyStrip from "@/components/TurkeyStrip";
+import PickStrip from "@/components/PickStrip";
 import AuthGate from "@/components/AuthGate";
 import NotificationPrompt from "@/components/NotificationPrompt";
+import { availableSeasons, loadSeason } from "@/lib/espn";
 import "./globals.css";
 
 const graduate = Graduate({ weight: "400", subsets: ["latin"], variable: "--font-graduate" });
@@ -52,6 +54,9 @@ export const metadata: Metadata = {
 const BASE = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 const AUTH_REDIRECT = `(function(){var h=location.hash;if(!h||location.pathname.indexOf("/welcome")!==-1)return;if(/type=(invite|recovery|magiclink|signup)|error=/.test(h))location.replace("${BASE}/welcome/"+h);})();`;
 
+const years = availableSeasons();
+const matchupWeek = loadSeason(years[years.length - 1])?.currentMatchupPeriod ?? 0;
+
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en">
@@ -68,6 +73,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <AuthGate>
           <Nav />
           <TurkeyStrip />
+          <PickStrip matchupWeek={matchupWeek} />
           <main className="mx-auto w-full max-w-6xl px-4 pb-24 pt-8 sm:px-6">{children}</main>
           <NotificationPrompt />
         </AuthGate>
@@ -77,7 +83,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <footer className="border-t border-line py-8 text-center">
           <p className="kicker">Adams Hall Fantasy League · Est. 2021 · Members Only</p>
           <p className="mt-2 text-xs text-cream-dim">
-            Static build for GitHub Pages · league data locks behind Supabase
+            League data from ESPN · weeks go final after Monday night
           </p>
         </footer>
       </body>

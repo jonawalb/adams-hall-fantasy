@@ -21,8 +21,6 @@ export default function AuthGate({ children }: { children: React.ReactNode }) {
   useEffect(() => {
     if (!supabase) return;
 
-    let timer: ReturnType<typeof setTimeout>;
-
     supabase.auth.getSession().then(({ data, error }) => {
       if (error) {
         setState("error");
@@ -38,7 +36,7 @@ export default function AuthGate({ children }: { children: React.ReactNode }) {
     });
 
     // Safety: don't let "checking" hang forever — bounce to login after 5s.
-    timer = setTimeout(() => {
+    const timer = setTimeout(() => {
       setState((s) => (s === "checking" ? "out" : s));
     }, 5000);
 

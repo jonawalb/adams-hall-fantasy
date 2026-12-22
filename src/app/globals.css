@@ -86,6 +86,10 @@ body::after {
   border-radius: 4px;
   position: relative;
 }
+/* .panel would otherwise override Tailwind's sticky and push the bar down over the next box. */
+.panel.sticky {
+  position: sticky;
+}
 .panel-gold {
   border-color: rgba(216, 161, 63, 0.35);
   box-shadow: inset 0 1px 0 rgba(240, 188, 94, 0.15);

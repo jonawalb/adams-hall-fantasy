@@ -10,7 +10,10 @@ export function useUser(): User | null {
   const [user, setUser] = useState<User | null>(null);
   useEffect(() => {
     if (!supabase) return;
-    supabase.auth.getUser().then(({ data }) => setUser(data.user ?? null));
+    supabase.auth.getUser().then(({ data, error }) => {
+      // A dropped request is not a sign-out; the session listener below covers that.
+      if (!error) setUser(data.user ?? null);
+    });
     const { data: sub } = supabase.auth.onAuthStateChange((_e, session) =>
       setUser(session?.user ?? null),
     );

@@ -64,6 +64,19 @@ function slimPlayer(p) {
   };
 }
 
+/** Every NFL game that week is over, Monday night included. */
+async function nflWeekFinal(year, week) {
+  const url = `https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?seasontype=2&dates=${year}&week=${week}`;
+  try {
+    const res = await fetch(url);
+    if (!res.ok) return false;
+    const events = (await res.json()).events ?? [];
+    return events.length > 0 && events.every((e) => e.competitions[0].status?.type?.completed);
+  } catch {
+    return false; // unknown counts as not final, so the week is fetched again next run
+  }
+}
+
 async function archiveSeason(year) {
   console.log(`== ${year}`);
   const status = await get(year, "view=mStatus");
@@ -97,10 +110,12 @@ async function archiveSeason(year) {
     console.warn(`  player index skipped: ${err.message}`);
   }
 
-  // Per-week lineups with points. Past weeks are frozen once archived.
+  // Per-week lineups with points. A week freezes only after a copy taken once
+  // Monday night ended, and the latest finished week keeps refreshing so
+  // Thursday's stat corrections land too.
   for (let week = 1; week <= lastPeriod; week++) {
     const file = path.join(OUT, "boxscores", `${year}-wk${String(week).padStart(2, "0")}.json`);
-    if (week < currentPeriod && fs.existsSync(file)) continue;
+    if (week < currentPeriod - 1 && readJson(file, null)?.final) continue;
     let box;
     try {
       box = await get(year, `view=mBoxscore&view=mMatchupScore&scoringPeriodId=${week}`);
@@ -135,7 +150,13 @@ async function archiveSeason(year) {
         away: side(g.away),
       }));
     if (!matchups.length) continue;
-    writeJson(file, { season: year, scoringPeriodId: week, archivedAt: new Date().toISOString(), matchups });
+    if (!matchups.some((m) => m.home.lineup.length)) continue; // never replace lineups with nothing
+    // Playoff bye teams have no opponent but still set lineups.
+    const byes = (box.schedule ?? [])
+      .filter((g) => g.matchupPeriodId === week && g.home?.teamId != null && g.away?.teamId == null)
+      .map((g) => side(g.home));
+    const final = week < currentPeriod && (await nflWeekFinal(year, week));
+    writeJson(file, { season: year, scoringPeriodId: week, archivedAt: new Date().toISOString(), final, matchups, ...(byes.length ? { byes } : {}) });
   }
 
   writeJson(playersFile, players);
