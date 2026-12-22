@@ -7,6 +7,7 @@ import { TurkeyBanner } from "@/components/TurkeyBowl";
 import { TURKEY } from "@/lib/turkey";
 import PlayoffBracket from "@/components/PlayoffBracket";
 import { BRACKET, buildBracket } from "@/lib/bracket";
+import PlayoffLive from "@/components/PlayoffLive";
 import { scoutBracket } from "@/lib/bracketScouting";
 
 const f1 = (n: number) => n.toFixed(1);
@@ -28,6 +29,13 @@ export default function BrethrenPage() {
 
   return (
     <div className="space-y-12">
+      {bracketSeason && bracketSeason.currentMatchupPeriod > bracketSeason.regSeasonWeeks && (
+        <PlayoffLive
+          season={bracketSeason.year}
+          regSeasonWeeks={bracketSeason.regSeasonWeeks}
+          teams={bracketSeason.teams.map((t) => ({ id: t.id, name: t.name, owner: t.ownerFirst, logo: t.logo }))}
+        />
+      )}
       {bracket && <PlayoffBracket data={bracket} owners={owners} />}
       {turkeyLive && <TurkeyBanner />}
       <div className="grid gap-8 lg:grid-cols-2">

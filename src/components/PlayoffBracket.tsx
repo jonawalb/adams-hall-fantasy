@@ -6,9 +6,10 @@ import { useUser } from "@/lib/useUser";
 import type { Member } from "@/lib/pickem";
 import GambleYouWuss, { Owner } from "@/components/StillToPick";
 import {
-  BracketData, BracketGame, BracketTeam, MAX_POINTS, Picks, POINTS, Slot, applyResults, moneyline, prune, scoreBracket, sidesFor, winProb,
+  BracketData, BracketGame, BracketTeam, MAX_POINTS, Picks, POINTS, Slot, applyResults, moneyline, prune, scoreBracket, sidesFor, winProb, knockedOut,
 } from "@/lib/bracket";
 import type { Game } from "@/lib/espn";
+import TeamLogo from "@/components/TeamLogo";
 
 const ESPN_LEAGUE = "https://lm-api-reads.fantasy.espn.com/apis/v3/games/ffl/seasons/{season}/segments/0/leagues/833808174?view=mMatchupScore";
 
@@ -185,17 +186,19 @@ export default function PlayoffBracket({ data: baked, owners }: Props) {
       <div className="flex flex-wrap items-baseline justify-between gap-2">
         <div>
           <p className="kicker">{data.season} Playoffs · Bracket Challenge</p>
-          <h2 className="font-display text-2xl text-gold-bright sm:text-3xl">FILL OUT YOUR BRACKET</h2>
+          <h2 className="font-display text-2xl text-gold-bright sm:text-3xl">{locked ? "THE BRACKET" : "FILL OUT YOUR BRACKET"}</h2>
         </div>
         <span className="text-xs text-cream-dim">
           {locked ? "Locked. Brackets are public." : `Locks ${fmt(data.lockAt)} ET`}
         </span>
       </div>
       <p className="max-w-3xl text-sm text-cream-dim">
-        Six teams, three weeks, one idiot holding the trophy. Pick every game before the first kickoff of
-        Week {data.games[0].week}. Wildcard picks are worth {POINTS.q1}, semis {POINTS.s1}, the title {POINTS.champ}{" "}
-        ({MAX_POINTS} max). Tiebreaker: combined points in the championship. Everyone fills one out.
-        Brackets stay hidden until lock, then the whole league sees how stupid yours was.
+        Six teams, three weeks, one idiot holding the trophy.{" "}
+        {locked ? "Brackets are in. " : `Pick every game before the first kickoff of Week ${data.games[0].week}. `}Wildcard picks are worth {POINTS.q1}, semis {POINTS.s1}, the title {POINTS.champ}{" "}
+        ({MAX_POINTS} max). Tiebreaker: combined points in the championship.{" "}
+        {locked
+          ? "Results land once Monday night is over."
+          : "Everyone fills one out. Brackets stay hidden until lock, then the whole league sees how stupid yours was."}
       </p>
 
       {missing && <p className="text-sm text-cream-dim">The bracket opens once the site admin runs tonight&rsquo;s setup.</p>}
@@ -235,7 +238,7 @@ export default function PlayoffBracket({ data: baked, owners }: Props) {
         <Champion team={boardPicks.champ != null ? teamById.get(boardPicks.champ) ?? null : null} actual={gameOf(data, "champ").winner} />
       </div>
 
-      <ScoutingReport teams={data.teams} />
+      <ScoutingReport teams={data.teams} out={knockedOut(data)} />
 
       {editable && !shown && (
         <div className="flex flex-wrap items-center gap-3 border-t border-line pt-4">
@@ -348,28 +351,11 @@ function gameOf(data: BracketData, slot: Slot): BracketGame {
   return data.games.find((g) => g.slot === slot)!;
 }
 
-function Logo({ team }: { team: BracketTeam }) {
-  const [broken, setBroken] = useState(false);
-  return team.logo && !broken ? (
-    // eslint-disable-next-line @next/next/no-img-element
-    <img src={team.logo} alt="" className="h-7 w-7 shrink-0 rounded-sm object-cover" onError={() => setBroken(true)}
-      ref={(el) => {
-        // The error can fire before hydration attaches onError.
-        if (el?.complete && el.naturalWidth === 0) setBroken(true);
-      }}
-    />
-  ) : (
-    <span className="font-display flex h-7 w-7 shrink-0 items-center justify-center rounded-sm border border-gold-deep bg-felt-deep text-xs text-gold">
-      {team.owner.charAt(0)}
-    </span>
-  );
-}
-
 function TeamLine({ team, sub }: { team: BracketTeam; sub?: string }) {
   return (
     <span className="flex min-w-0 items-center gap-2">
       <span className="font-mono-num w-4 shrink-0 text-xs text-cream-dim">{team.seed}</span>
-      <Logo team={team} />
+      <TeamLogo src={team.logo} owner={team.owner} className="h-7 w-7" />
       <span className="min-w-0 text-left">
         <span className="font-head block truncate text-sm font-semibold leading-tight">{team.owner}</span>
         <span className="block truncate text-[11px] leading-tight text-cream-dim">{sub ?? `${team.name} · ${team.record}`}</span>
@@ -454,7 +440,7 @@ function Champion({ team, actual }: { team: BracketTeam | null; actual: number |
       <p className="kicker">Champion</p>
       {team ? (
         <>
-          <Logo team={team} />
+          <TeamLogo src={team.logo} owner={team.owner} className="h-7 w-7" />
           <p className="font-display text-lg leading-tight text-gold-bright">{team.owner}</p>
           <p className="text-[11px] text-cream-dim">{team.name}</p>
           {actual != null && <p className={`text-xs ${actual === team.id ? "text-gold-bright" : "text-blood"}`}>{actual === team.id ? "Called it." : "Wrong."}</p>}
@@ -466,7 +452,7 @@ function Champion({ team, actual }: { team: BracketTeam | null; actual: number |
   );
 }
 
-function ScoutingReport({ teams }: { teams: BracketTeam[] }) {
+function ScoutingReport({ teams, out }: { teams: BracketTeam[]; out: Set<number> }) {
   if (!teams.some((t) => t.scout)) return null;
   const byOdds = [...teams].sort((a, b) => (b.scout?.titlePct ?? 0) - (a.scout?.titlePct ?? 0));
   return (
@@ -474,24 +460,26 @@ function ScoutingReport({ teams }: { teams: BracketTeam[] }) {
       <div className="flex flex-wrap items-baseline justify-between gap-2">
         <p className="kicker">Scouting report · implied odds</p>
         <p className="text-[11px] text-cream-dim">
-          20,000 simulated playoffs from each team&rsquo;s 2026 weekly scoring (season blended with the last five weeks).
+          20,000 simulated playoffs from each team&rsquo;s 2026 regular-season scoring, with finished playoff games locked in.
         </p>
       </div>
       <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
         {byOdds.map((t) => (
-          <div key={t.id} className="rounded-sm border border-line bg-felt-deep/40 p-3">
+          <div key={t.id} className={`rounded-sm border border-line bg-felt-deep/40 p-3 ${out.has(t.id) ? "opacity-60" : ""}`}>
             <div className="flex items-start justify-between gap-2">
               <TeamLine team={t} />
               <div className="shrink-0 text-right">
-                <p className="font-display text-xl leading-none text-gold-bright">{Math.round((t.scout?.titlePct ?? 0) * 100)}%</p>
-                <p className="text-[10px] uppercase tracking-widest text-cream-dim">title</p>
+                <p className={`font-display text-xl leading-none ${out.has(t.id) ? "text-blood" : "text-gold-bright"}`}>
+                  {out.has(t.id) ? "OUT" : `${Math.round((t.scout?.titlePct ?? 0) * 100)}%`}
+                </p>
+                {!out.has(t.id) && <p className="text-[10px] uppercase tracking-widest text-cream-dim">title</p>}
               </div>
             </div>
             {t.scout && (
               <>
                 <p className="font-mono-num mt-2 text-[11px] text-cream-dim">
-                  {t.scout.mean.toFixed(1)} pts/wk ± {t.scout.sd.toFixed(1)} · {Math.round(t.scout.finalPct * 100)}% to make the final ·{" "}
-                  {moneyline(t.scout.titlePct)}
+                  {t.scout.mean.toFixed(1)} pts/wk ± {t.scout.sd.toFixed(1)}
+                  {!out.has(t.id) && ` · ${Math.round(t.scout.finalPct * 100)}% to make the final · ${moneyline(t.scout.titlePct)}`}
                 </p>
                 <p className="mt-1 text-xs">
                   <span className="text-cream-dim">Playoff history: </span>

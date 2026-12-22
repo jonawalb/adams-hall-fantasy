@@ -139,7 +139,8 @@ export interface Score {
   champAlive: boolean;
 }
 
-export function scoreBracket(data: BracketData, picks: Picks): Score {
+/** Teams that have lost a playoff game. */
+export function knockedOut(data: BracketData): Set<number> {
   const eliminated = new Set<number>();
   for (const g of data.games) {
     if (g.winner == null) continue;
@@ -147,6 +148,11 @@ export function scoreBracket(data: BracketData, picks: Picks): Score {
     if (a != null && a !== g.winner) eliminated.add(a);
     if (b != null && b !== g.winner) eliminated.add(b);
   }
+  return eliminated;
+}
+
+export function scoreBracket(data: BracketData, picks: Picks): Score {
+  const eliminated = knockedOut(data);
   let points = 0, possible = 0, correct = 0, decided = 0;
   for (const g of data.games) {
     const pick = picks[g.slot];

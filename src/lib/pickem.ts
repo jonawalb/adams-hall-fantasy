@@ -100,6 +100,11 @@ export function hasKickedOff(game: Game, now: Date = new Date()): boolean {
   return new Date(lockTime(game)).getTime() <= now.getTime();
 }
 
+/** A week counts only once its last game (usually Monday night) is over. */
+export function weekFinal(ws: WeekSlate | undefined): boolean {
+  return Boolean(ws?.games.length) && ws!.games.every((g) => g.completed);
+}
+
 /** Correct picks for one member across the given games. */
 export function scoreMember(games: Game[], picks: PickRow[], memberId: string): number {
   const mine = new Map(picks.filter((p) => p.member_id === memberId).map((p) => [p.game_id, p.pick]));

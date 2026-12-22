@@ -75,7 +75,14 @@ async function fetchWeek(season, week) {
     : BASE;
   const res = await fetch(url);
   if (!res.ok) throw new Error(`${url}: HTTP ${res.status}`);
-  return normalize(await res.json());
+  const json = await res.json();
+  // ESPN numbers the postseason from week 1 again; saving it would overwrite
+  // the real Week 1 and every pick made on it.
+  if (json.season?.type !== 2) {
+    console.log("not the regular season: slate left as is");
+    process.exit(0);
+  }
+  return normalize(json);
 }
 
 // ESPN drops the line once a game is final; keep the last one we saw.
@@ -91,7 +98,16 @@ function keepOdds(slate, week) {
 }
 
 const slate = loadExisting();
-const current = keepOdds(slate, await fetchWeek());
+let current = keepOdds(slate, await fetchWeek());
+// ESPN shows the finished week until Wednesday. Once its last game is over,
+// save it and open the next week.
+if (current.week < 18 && current.games.length && current.games.every((g) => g.completed)) {
+  const next = await fetchWeek(current.season, current.week + 1);
+  if (next.games.length) {
+    slate.weeks[current.week] = current;
+    current = keepOdds(slate, next);
+  }
+}
 slate.season = current.season;
 slate.currentWeek = current.week;
 slate.fetchedAt = new Date().toISOString();

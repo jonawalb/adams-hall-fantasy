@@ -2,6 +2,7 @@
 
 import { FormEvent, useEffect, useState } from "react";
 import { getSupabase } from "@/lib/supabase";
+import { fetchAll } from "@/lib/fetchAll";
 import { useUser } from "@/lib/useUser";
 
 const EMOJIS = ["😂", "🔥", "💀", "🗑️", "👑"];
@@ -139,11 +140,13 @@ export default function CommentThread({ board }: { board: "recap-comments" | "ta
         .select("id, body, parent_id, author, created_at, member:members(display_name)")
         .eq("board", board)
         .order("created_at", { ascending: true }),
-      supabase.from("comment_reactions").select("id, comment_id, emoji, reactor"),
+      fetchAll<Reaction & { comment_id: number }>((from, to) =>
+        supabase.from("comment_reactions").select("id, comment_id, emoji, reactor").order("id").range(from, to),
+      ),
     ]).then(([{ data: cData }, { data: rData }]) => {
       const flat = ((cData as unknown as Comment[]) ?? []).map((c) => ({
         ...c,
-        reactions: ((rData as unknown as (Reaction & { comment_id: number })[]) ?? []).filter((r) => r.comment_id === c.id),
+        reactions: rData.filter((r) => r.comment_id === c.id),
         replies: [],
       }));
       const map = new Map<number, Comment>();

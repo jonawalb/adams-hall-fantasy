@@ -8,6 +8,9 @@ import type { Member } from "@/lib/pickem";
 import GambleYouWuss, { Owner } from "@/components/StillToPick";
 import { ahflLine, isBitchBoy } from "@/lib/ahfl-odds";
 import { useWeekFirstKickoff } from "@/lib/nflLive";
+import { fetchAll } from "@/lib/fetchAll";
+import { PICKS_SAVED, useDraft } from "@/lib/useDraft";
+import TeamLogo from "@/components/TeamLogo";
 
 const PREVIEW_ID = "preview";
 const PREVIEW_MEMBERS: Member[] = [{ id: PREVIEW_ID, display_name: "You (preview)" }];
@@ -38,7 +41,8 @@ export default function MatchupPickem({ season, weeks, currentWeek, owners }: Pr
 
   const [week, setWeek] = useState(currentWeek);
   const [picks, setPicks] = useState<Row[]>([]);
-  const [draft, setDraft] = useState<Record<string, number>>({});
+  const [draft, setDraft] = useDraft<number>(`ahfl-matchup-${season}-${week}-${myId ?? "anon"}`);
+  const [receipt, setReceipt] = useState<string | null>(null);
   const [saving, setSaving] = useState(false);
   const [members, setMembers] = useState<Member[]>(() => (supabase ? [] : PREVIEW_MEMBERS));
   const [error, setError] = useState<string | null>(null);
@@ -50,17 +54,26 @@ export default function MatchupPickem({ season, weeks, currentWeek, owners }: Pr
   }, []);
   const now = hydrated ? clock : null;
 
+  const [version, setVersion] = useState(0);
   useEffect(() => {
     if (!supabase) return;
+    let alive = true;
     Promise.all([
       supabase.from("members").select("id, display_name, espn_owner_id").order("display_name"),
-      supabase.from("matchup_picks").select("member_id, season, week, matchup_id, pick_team_id").eq("season", season),
+      fetchAll<Row>((from, to) =>
+        supabase.from("matchup_picks").select("member_id, season, week, matchup_id, pick_team_id").eq("season", season).order("id").range(from, to),
+      ),
     ]).then(([m, p]) => {
-      if (m.error || p.error) setError((m.error ?? p.error)?.message ?? "Load failed");
-      setMembers((m.data as Member[]) ?? []);
-      setPicks((p.data as Row[]) ?? []);
+      if (!alive) return;
+      if (m.error || p.error) setError(`Couldn't load picks: ${(m.error ?? p.error)?.message ?? "try again"}`);
+      if (!m.error) setMembers((m.data as Member[]) ?? []);
+      if (!p.error) setPicks(p.data);
     });
-  }, [supabase, season]);
+    return () => {
+      alive = false;
+    };
+    // version: reload after a save, so an older response can't undo it.
+  }, [supabase, season, version]);
 
   const wk = weeks.find((w) => w.week === week) ?? weeks[0];
   const weekCounts = useMemo(() => {
@@ -76,11 +89,13 @@ export default function MatchupPickem({ season, weeks, currentWeek, owners }: Pr
   const first = (id: string) => nameOf(id).split(" ")[0];
 
   function choose(m: PickemMatchup, teamId: number) {
-    if (!myId || locked) return;
-    setDraft((d) => ({ ...d, [m.id]: teamId }));
+    if (!myId || locked || saving) return;
+    setReceipt(null);
+    setDraft({ ...draft, [m.id]: teamId });
   }
 
-  const draftCount = Object.keys(draft).length;
+  const unsent = Object.keys(draft).length;
+  const draftCount = locked ? 0 : unsent; // only submitted picks count after lock
 
   async function submit() {
     if (!myId || !draftCount) return;
@@ -92,16 +107,25 @@ export default function MatchupPickem({ season, weeks, currentWeek, owners }: Pr
     const apply = () => {
       setPicks((all) => [...all.filter((p) => !(p.member_id === myId && draft[p.matchup_id])), ...rows]);
       setDraft({});
+      setVersion((v) => v + 1);
+      window.dispatchEvent(new Event(PICKS_SAVED));
       setError(null);
+      setReceipt(`${rows.length} pick${rows.length === 1 ? "" : "s"} saved at ${new Date().toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit" })}`);
     };
     if (!supabase) return apply();
     setSaving(true);
-    const { error: err } = await supabase
+    // Read the rows back so "saved" means the database has them.
+    const { data, error: err } = await supabase
       .from("matchup_picks")
-      .upsert(rows.map((r) => ({ ...r, lock_at: lockAt })), { onConflict: "member_id,season,week,matchup_id" });
+      .upsert(rows.map((r) => ({ ...r, lock_at: lockAt })), { onConflict: "member_id,season,week,matchup_id" })
+      .select("matchup_id");
     setSaving(false);
-    if (err) {
-      setError(err.message.includes("policy") ? "This week has locked." : err.message);
+    if (err || (data?.length ?? 0) !== rows.length) {
+      setError(
+        err?.message.includes("policy")
+          ? "This week has locked."
+          : `Not saved: ${err?.message ?? "the database didn't confirm every pick"}. Your picks are still on this device, so hit Submit again.`,
+      );
       return;
     }
     apply();
@@ -175,12 +199,14 @@ export default function MatchupPickem({ season, weeks, currentWeek, owners }: Pr
         </span>
       </div>
       {error && <p className="rounded-sm border border-blood/60 bg-blood/10 px-3 py-2 text-sm">{error}</p>}
+      {receipt && <p role="status" className="rounded-sm border border-gold/60 bg-gold/10 px-3 py-2 text-sm text-gold-bright">✓ {receipt}</p>}
+      {locked && unsent > 0 && <p className="text-xs text-blood">{unsent} tapped pick{unsent === 1 ? "" : "s"} never submitted before lock. Not counted.</p>}
       <GambleYouWuss owners={owners} members={members} counts={weekCounts} locked={locked} />
 
       <div className="space-y-3">
         {wk.matchups.map((m, i) => {
           const votes = picks.filter((p) => p.matchup_id === m.id);
-          const mine = draft[m.id] ?? votes.find((p) => p.member_id === myId)?.pick_team_id;
+          const mine = (locked ? undefined : draft[m.id]) ?? votes.find((p) => p.member_id === myId)?.pick_team_id;
           return (
             <div key={m.id} className="panel rise p-4" style={{ animationDelay: `${i * 50}ms` }}>
               <div className="grid grid-cols-2 gap-3">
@@ -191,16 +217,13 @@ export default function MatchupPickem({ season, weeks, currentWeek, owners }: Pr
                   return (
                     <div key={side.teamId} className="min-w-0">
                       <button
-                        disabled={locked || !myId}
+                        disabled={locked || saving || !myId}
                         onClick={() => choose(m, side.teamId)}
                         className={`flex w-full items-center gap-2 rounded-sm border px-3 py-2.5 text-left transition-all disabled:cursor-default ${
                           selected ? "border-gold bg-gold/15 text-gold-bright" : "border-line bg-felt-deep/40 enabled:hover:border-line-strong"
                         } ${won ? "ring-1 ring-gold-bright" : ""}`}
                       >
-                        {side.logo && (
-                          // eslint-disable-next-line @next/next/no-img-element
-                          <img src={side.logo} alt="" className="h-8 w-8 shrink-0 rounded-sm object-cover" />
-                        )}
+                        <TeamLogo src={side.logo} owner={side.owner} />
                         <span className="min-w-0">
                           <span className="font-head block truncate text-base font-semibold leading-tight">{side.name}</span>
                           <span className="block text-[0.65rem] uppercase tracking-wider text-cream-dim">
@@ -259,7 +282,7 @@ export default function MatchupPickem({ season, weeks, currentWeek, owners }: Pr
           onClick={submit}
           className="font-head w-full rounded-sm bg-gold py-3 text-base font-bold uppercase tracking-widest text-felt-deep transition-opacity disabled:cursor-not-allowed disabled:opacity-30"
         >
-          {saving ? "Saving…" : draftCount ? `Submit ${draftCount} pick${draftCount === 1 ? "" : "s"}` : "Picks submitted"}
+          {saving ? "Saving…" : draftCount ? `Submit ${draftCount} pick${draftCount === 1 ? "" : "s"}` : wk.matchups.every((m) => picks.some((p) => p.matchup_id === m.id && p.member_id === myId)) ? "Picks submitted" : "Tap a winner in each matchup"}
         </button>
       )}
 

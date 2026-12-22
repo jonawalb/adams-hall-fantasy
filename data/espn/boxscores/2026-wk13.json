@@ -1,23 +1,24 @@
 {
  "season": 2026,
  "scoringPeriodId": 13,
- "archivedAt": "2026-12-07T18:08:31.730Z",
+ "archivedAt": "2026-12-22T14:57:42.453Z",
+ "final": true,
  "matchups": [
   {
    "id": 61,
    "matchupPeriodId": 13,
    "tier": "NONE",
-   "winner": "UNDECIDED",
+   "winner": "AWAY",
    "home": {
     "teamId": 1,
-    "points": 0,
+    "points": 105.94,
     "lineup": [
      {
       "playerId": 4241389,
       "name": "CeeDee Lamb",
       "pos": "WR",
       "slot": "WR",
-      "points": 0
+      "points": 20.9
      },
      {
       "playerId": 4379399,
@@ -135,7 +136,7 @@
    },
    "away": {
     "teamId": 6,
-    "points": 0,
+    "points": 138.32,
     "lineup": [
      {
       "playerId": 4262921,
@@ -263,10 +264,10 @@
    "id": 62,
    "matchupPeriodId": 13,
    "tier": "NONE",
-   "winner": "UNDECIDED",
+   "winner": "HOME",
    "home": {
     "teamId": 13,
-    "points": 0,
+    "points": 83,
     "lineup": [
      {
       "playerId": 4426515,
@@ -287,7 +288,7 @@
       "name": "George Pickens",
       "pos": "WR",
       "slot": "WR",
-      "points": 0
+      "points": 5.300000000000001
      },
      {
       "playerId": 4239996,
@@ -385,20 +386,20 @@
       "name": "Cardinals D/ST",
       "pos": "D/ST",
       "slot": "D/ST",
-      "points": 8
+      "points": 6
      }
     ]
    },
    "away": {
     "teamId": 12,
-    "points": 0,
+    "points": 74.7,
     "lineup": [
      {
       "playerId": 4430878,
       "name": "Jaxon Smith-Njigba",
       "pos": "WR",
       "slot": "WR",
-      "points": 0
+      "points": 5.2
      },
      {
       "playerId": 4372016,
@@ -419,7 +420,7 @@
       "name": "Brandon Aubrey",
       "pos": "K",
       "slot": "K",
-      "points": 0
+      "points": 4
      },
      {
       "playerId": 5083076,
@@ -503,7 +504,7 @@
       "name": "Emanuel Wilson",
       "pos": "RB",
       "slot": "BE",
-      "points": 0
+      "points": 11.200000000000001
      }
     ]
    }
@@ -512,10 +513,10 @@
    "id": 63,
    "matchupPeriodId": 13,
    "tier": "NONE",
-   "winner": "UNDECIDED",
+   "winner": "AWAY",
    "home": {
     "teamId": 8,
-    "points": 0,
+    "points": 114.02,
     "lineup": [
      {
       "playerId": 4242335,
@@ -543,7 +544,7 @@
       "name": "Javonte Williams",
       "pos": "RB",
       "slot": "RB",
-      "points": 0
+      "points": 7.6000000000000005
      },
      {
       "playerId": 4429615,
@@ -640,7 +641,7 @@
    },
    "away": {
     "teamId": 4,
-    "points": 0,
+    "points": 144.82,
     "lineup": [
      {
       "playerId": 4362628,
@@ -710,7 +711,7 @@
       "name": "Seahawks D/ST",
       "pos": "D/ST",
       "slot": "BE",
-      "points": 0
+      "points": 13
      },
      {
       "playerId": 4870653,
@@ -724,7 +725,7 @@
       "name": "Dak Prescott",
       "pos": "QB",
       "slot": "QB",
-      "points": 0
+      "points": 7.82
      },
      {
       "playerId": 3150744,
@@ -761,10 +762,10 @@
    "id": 64,
    "matchupPeriodId": 13,
    "tier": "NONE",
-   "winner": "UNDECIDED",
+   "winner": "HOME",
    "home": {
     "teamId": 7,
-    "points": 0,
+    "points": 98.48,
     "lineup": [
      {
       "playerId": 3117251,
@@ -876,13 +877,13 @@
       "name": "Sam Darnold",
       "pos": "QB",
       "slot": "QB",
-      "points": 0
+      "points": 6.28
      }
     ]
    },
    "away": {
     "teamId": 9,
-    "points": 0,
+    "points": 92.7,
     "lineup": [
      {
       "playerId": 4430807,
@@ -1003,10 +1004,10 @@
    "id": 65,
    "matchupPeriodId": 13,
    "tier": "NONE",
-   "winner": "UNDECIDED",
+   "winner": "AWAY",
    "home": {
     "teamId": 2,
-    "points": 0,
+    "points": 105.08,
     "lineup": [
      {
       "playerId": 4374302,
@@ -1125,13 +1126,13 @@
       "name": "Ryan Flournoy",
       "pos": "WR",
       "slot": "FLEX",
-      "points": 0
+      "points": 7.300000000000001
      }
     ]
    },
    "away": {
     "teamId": 10,
-    "points": 0,
+    "points": 142.22,
     "lineup": [
      {
       "playerId": 4429795,
@@ -1187,7 +1188,7 @@
       "name": "Zach Charbonnet",
       "pos": "RB",
       "slot": "FLEX",
-      "points": 0
+      "points": 26.5
      },
      {
       "playerId": 4870795,
@@ -1250,7 +1251,7 @@
       "name": "AJ Barner",
       "pos": "TE",
       "slot": "TE",
-      "points": 0
+      "points": 16.6
      }
     ]
    }

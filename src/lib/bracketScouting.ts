@@ -2,7 +2,7 @@
 // Carlo of each team's 2026 weekly scoring, each owner's playoff résumé, and
 // one data-backed fun fact per team.
 import type { Season } from "./espn";
-import type { BracketData, Scout } from "./bracket";
+import type { BracketData, Scout, Slot } from "./bracket";
 import { standings } from "./stats";
 import { series, currentOwners } from "./rivalry";
 
@@ -91,7 +91,10 @@ export function scoutBracket(data: BracketData, seasons: Season[]): BracketData 
     const v = rand();
     return Math.sqrt(-2 * Math.log(u)) * Math.cos(2 * Math.PI * v);
   };
-  const play = (a: number, b: number) => {
+  const won = new Map(data.games.map((g) => [g.slot, g.winner]));
+  const play = (slot: Slot, a: number, b: number) => {
+    const actual = won.get(slot);
+    if (actual != null) return actual; // already played
     const ma = model.get(a)!, mb = model.get(b)!;
     return ma.mean + ma.sd * normal() >= mb.mean + mb.sd * normal() ? a : b;
   };
@@ -99,13 +102,13 @@ export function scoutBracket(data: BracketData, seasons: Season[]): BracketData 
   const finals = new Map<number, number>();
   const titles = new Map<number, number>();
   for (let i = 0; i < SIMS; i++) {
-    const q1 = play(seed(4), seed(5));
-    const q2 = play(seed(3), seed(6));
-    const s1 = play(seed(1), q1);
-    const s2 = play(seed(2), q2);
+    const q1 = play("q1", seed(4), seed(5));
+    const q2 = play("q2", seed(3), seed(6));
+    const s1 = play("s1", seed(1), q1);
+    const s2 = play("s2", seed(2), q2);
     finals.set(s1, (finals.get(s1) ?? 0) + 1);
     finals.set(s2, (finals.get(s2) ?? 0) + 1);
-    const c = play(s1, s2);
+    const c = play("champ", s1, s2);
     titles.set(c, (titles.get(c) ?? 0) + 1);
   }
 

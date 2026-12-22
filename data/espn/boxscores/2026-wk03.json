@@ -1,16 +1,17 @@
 {
  "season": 2026,
  "scoringPeriodId": 3,
- "archivedAt": "2026-09-28T12:37:24.702Z",
+ "archivedAt": "2026-12-22T14:57:38.905Z",
+ "final": true,
  "matchups": [
   {
    "id": 11,
    "matchupPeriodId": 3,
    "tier": "NONE",
-   "winner": "UNDECIDED",
+   "winner": "AWAY",
    "home": {
     "teamId": 13,
-    "points": 0,
+    "points": 70.66,
     "lineup": [
      {
       "playerId": 4426515,
@@ -52,7 +53,7 @@
       "name": "D'Andre Swift",
       "pos": "RB",
       "slot": "FLEX",
-      "points": 0
+      "points": 10.8
      },
      {
       "playerId": 4360248,
@@ -128,7 +129,7 @@
    },
    "away": {
     "teamId": 10,
-    "points": 0,
+    "points": 146.86,
     "lineup": [
      {
       "playerId": 4429795,
@@ -212,7 +213,7 @@
       "name": "Makai Lemon",
       "pos": "WR",
       "slot": "BE",
-      "points": 0
+      "points": 5.9
      },
      {
       "playerId": 4242355,
@@ -226,7 +227,7 @@
       "name": "Eagles D/ST",
       "pos": "D/ST",
       "slot": "D/ST",
-      "points": 0
+      "points": -1
      },
      {
       "playerId": 3046779,
@@ -256,10 +257,10 @@
    "id": 12,
    "matchupPeriodId": 3,
    "tier": "NONE",
-   "winner": "UNDECIDED",
+   "winner": "HOME",
    "home": {
     "teamId": 7,
-    "points": 0,
+    "points": 164,
     "lineup": [
      {
       "playerId": 3117251,
@@ -384,7 +385,7 @@
    },
    "away": {
     "teamId": 1,
-    "points": 0,
+    "points": 127.44,
     "lineup": [
      {
       "playerId": 4241389,
@@ -412,7 +413,7 @@
       "name": "DeVonta Smith",
       "pos": "WR",
       "slot": "WR",
-      "points": 0
+      "points": 12.5
      },
      {
       "playerId": 4596448,
@@ -512,10 +513,10 @@
    "id": 13,
    "matchupPeriodId": 3,
    "tier": "NONE",
-   "winner": "UNDECIDED",
+   "winner": "AWAY",
    "home": {
     "teamId": 2,
-    "points": 0,
+    "points": 120.56,
     "lineup": [
      {
       "playerId": 4374302,
@@ -529,7 +530,7 @@
       "name": "Saquon Barkley",
       "pos": "RB",
       "slot": "RB",
-      "points": 0
+      "points": 9.000000000000002
      },
      {
       "playerId": 4870808,
@@ -633,7 +634,7 @@
    },
    "away": {
     "teamId": 4,
-    "points": 0,
+    "points": 151.64,
     "lineup": [
      {
       "playerId": 4362628,
@@ -682,7 +683,7 @@
       "name": "Rome Odunze",
       "pos": "WR",
       "slot": "BE",
-      "points": 0
+      "points": 7.4
      },
      {
       "playerId": 4432708,
@@ -761,10 +762,10 @@
    "id": 14,
    "matchupPeriodId": 3,
    "tier": "NONE",
-   "winner": "UNDECIDED",
+   "winner": "AWAY",
    "home": {
     "teamId": 9,
-    "points": 0,
+    "points": 123.34,
     "lineup": [
      {
       "playerId": 4430807,
@@ -855,7 +856,7 @@
       "name": "Bears D/ST",
       "pos": "D/ST",
       "slot": "BE",
-      "points": 0
+      "points": 13
      },
      {
       "playerId": 4695883,
@@ -882,7 +883,7 @@
    },
    "away": {
     "teamId": 12,
-    "points": 0,
+    "points": 124.46,
     "lineup": [
      {
       "playerId": 4430878,
@@ -945,7 +946,7 @@
       "name": "Kyle Monangai",
       "pos": "RB",
       "slot": "BE",
-      "points": 0
+      "points": 3.1
      },
      {
       "playerId": 4688813,
@@ -1001,7 +1002,7 @@
       "name": "Tank Bigsby",
       "pos": "RB",
       "slot": "BE",
-      "points": 0
+      "points": -0.5
      }
     ]
    }
@@ -1010,10 +1011,10 @@
    "id": 15,
    "matchupPeriodId": 3,
    "tier": "NONE",
-   "winner": "UNDECIDED",
+   "winner": "HOME",
    "home": {
     "teamId": 8,
-    "points": 0,
+    "points": 109.28,
     "lineup": [
      {
       "playerId": 4242335,
@@ -1062,7 +1063,7 @@
       "name": "Luther Burden III",
       "pos": "WR",
       "slot": "BE",
-      "points": 0
+      "points": 19.8
      },
      {
       "playerId": 4685512,
@@ -1138,7 +1139,7 @@
    },
    "away": {
     "teamId": 6,
-    "points": 0,
+    "points": 90.44,
     "lineup": [
      {
       "playerId": 4429160,
@@ -1173,14 +1174,14 @@
       "name": "Colston Loveland",
       "pos": "TE",
       "slot": "TE",
-      "points": 0
+      "points": 7.1
      },
      {
       "playerId": 4040715,
       "name": "Jalen Hurts",
       "pos": "QB",
       "slot": "BE",
-      "points": 0
+      "points": 12.620000000000001
      },
      {
       "playerId": 4360078,
@@ -1257,7 +1258,7 @@
       "name": "Dontayvion Wicks",
       "pos": "WR",
       "slot": "BE",
-      "points": 0
+      "points": 5.2
      }
     ]
    }

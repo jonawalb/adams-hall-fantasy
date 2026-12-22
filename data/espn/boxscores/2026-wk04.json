@@ -1,16 +1,17 @@
 {
  "season": 2026,
  "scoringPeriodId": 4,
- "archivedAt": "2026-10-05T13:18:00.062Z",
+ "archivedAt": "2026-12-22T14:57:39.272Z",
+ "final": true,
  "matchups": [
   {
    "id": 16,
    "matchupPeriodId": 4,
    "tier": "NONE",
-   "winner": "UNDECIDED",
+   "winner": "HOME",
    "home": {
     "teamId": 1,
-    "points": 0,
+    "points": 134.98,
     "lineup": [
      {
       "playerId": 4241389,
@@ -94,7 +95,7 @@
       "name": "Juwan Johnson",
       "pos": "TE",
       "slot": "TE",
-      "points": 0
+      "points": 11.9
      },
      {
       "playerId": 4696044,
@@ -135,7 +136,7 @@
    },
    "away": {
     "teamId": 4,
-    "points": 0,
+    "points": 128.58,
     "lineup": [
      {
       "playerId": 4362628,
@@ -156,7 +157,7 @@
       "name": "Drake London",
       "pos": "WR",
       "slot": "WR",
-      "points": 0
+      "points": 14.600000000000001
      },
      {
       "playerId": 4685702,
@@ -263,10 +264,10 @@
    "id": 17,
    "matchupPeriodId": 4,
    "tier": "NONE",
-   "winner": "UNDECIDED",
+   "winner": "HOME",
    "home": {
     "teamId": 12,
-    "points": 0,
+    "points": 109.34,
     "lineup": [
      {
       "playerId": 4430878,
@@ -336,7 +337,7 @@
       "name": "Tyler Shough",
       "pos": "QB",
       "slot": "QB",
-      "points": 0
+      "points": 15.94
      },
      {
       "playerId": 3917792,
@@ -357,14 +358,14 @@
       "name": "Devaughn Vele",
       "pos": "WR",
       "slot": "BE",
-      "points": 0
+      "points": 17.4
      },
      {
       "playerId": 4599739,
       "name": "Kendre Miller",
       "pos": "RB",
       "slot": "BE",
-      "points": 0
+      "points": 1.9
      },
      {
       "playerId": -16014,
@@ -391,7 +392,7 @@
    },
    "away": {
     "teamId": 13,
-    "points": 0,
+    "points": 108.72,
     "lineup": [
      {
       "playerId": 4426515,
@@ -433,7 +434,7 @@
       "name": "Kyle Pitts Sr.",
       "pos": "TE",
       "slot": "BE",
-      "points": 0
+      "points": 7.7
      },
      {
       "playerId": 4035687,
@@ -489,7 +490,7 @@
       "name": "Brian Robinson Jr.",
       "pos": "RB",
       "slot": "BE",
-      "points": 0
+      "points": 25.7
      },
      {
       "playerId": 3912547,
@@ -519,10 +520,10 @@
    "id": 18,
    "matchupPeriodId": 4,
    "tier": "NONE",
-   "winner": "UNDECIDED",
+   "winner": "AWAY",
    "home": {
     "teamId": 6,
-    "points": 0,
+    "points": 122.1,
     "lineup": [
      {
       "playerId": 4262921,
@@ -543,7 +544,7 @@
       "name": "Chris Olave",
       "pos": "WR",
       "slot": "WR",
-      "points": 0
+      "points": 19.6
      },
      {
       "playerId": 4723086,
@@ -647,7 +648,7 @@
    },
    "away": {
     "teamId": 10,
-    "points": 0,
+    "points": 150.98,
     "lineup": [
      {
       "playerId": 4429795,
@@ -775,17 +776,17 @@
    "id": 19,
    "matchupPeriodId": 4,
    "tier": "NONE",
-   "winner": "UNDECIDED",
+   "winner": "HOME",
    "home": {
     "teamId": 9,
-    "points": 0,
+    "points": 101.06,
     "lineup": [
      {
       "playerId": 4430807,
       "name": "Bijan Robinson",
       "pos": "RB",
       "slot": "RB",
-      "points": 0
+      "points": 27.7
      },
      {
       "playerId": 4428331,
@@ -903,7 +904,7 @@
    },
    "away": {
     "teamId": 7,
-    "points": 0,
+    "points": 76.08,
     "lineup": [
      {
       "playerId": 3117251,
@@ -987,7 +988,7 @@
       "name": "Alvin Kamara",
       "pos": "RB",
       "slot": "BE",
-      "points": 0
+      "points": 22.8
      },
      {
       "playerId": 3055899,
@@ -1031,10 +1032,10 @@
    "id": 20,
    "matchupPeriodId": 4,
    "tier": "NONE",
-   "winner": "UNDECIDED",
+   "winner": "HOME",
    "home": {
     "teamId": 8,
-    "points": 0,
+    "points": 145.52,
     "lineup": [
      {
       "playerId": 4242335,
@@ -1159,7 +1160,7 @@
    },
    "away": {
     "teamId": 2,
-    "points": 0,
+    "points": 82.02,
     "lineup": [
      {
       "playerId": 4374302,

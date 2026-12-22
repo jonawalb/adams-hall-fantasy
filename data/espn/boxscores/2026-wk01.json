@@ -1,16 +1,17 @@
 {
  "season": 2026,
  "scoringPeriodId": 1,
- "archivedAt": "2026-09-15T03:34:59.244Z",
+ "archivedAt": "2026-12-22T14:57:38.390Z",
+ "final": true,
  "matchups": [
   {
    "id": 1,
    "matchupPeriodId": 1,
    "tier": "NONE",
-   "winner": "UNDECIDED",
+   "winner": "AWAY",
    "home": {
     "teamId": 9,
-    "points": 0,
+    "points": 132.2,
     "lineup": [
      {
       "playerId": 4430807,
@@ -135,7 +136,7 @@
    },
    "away": {
     "teamId": 8,
-    "points": 0,
+    "points": 191.66,
     "lineup": [
      {
       "playerId": 4242335,
@@ -256,10 +257,10 @@
    "id": 2,
    "matchupPeriodId": 1,
    "tier": "NONE",
-   "winner": "UNDECIDED",
+   "winner": "AWAY",
    "home": {
     "teamId": 12,
-    "points": 0,
+    "points": 105.44,
     "lineup": [
      {
       "playerId": 4430878,
@@ -377,7 +378,7 @@
    },
    "away": {
     "teamId": 7,
-    "points": 0,
+    "points": 106.4,
     "lineup": [
      {
       "playerId": 3117251,
@@ -498,10 +499,10 @@
    "id": 3,
    "matchupPeriodId": 1,
    "tier": "NONE",
-   "winner": "UNDECIDED",
+   "winner": "HOME",
    "home": {
     "teamId": 6,
-    "points": 0,
+    "points": 145.72,
     "lineup": [
      {
       "playerId": 4429160,
@@ -626,7 +627,7 @@
    },
    "away": {
     "teamId": 2,
-    "points": 0,
+    "points": 129.76,
     "lineup": [
      {
       "playerId": 4374302,
@@ -747,10 +748,10 @@
    "id": 4,
    "matchupPeriodId": 1,
    "tier": "NONE",
-   "winner": "UNDECIDED",
+   "winner": "HOME",
    "home": {
     "teamId": 1,
-    "points": 0,
+    "points": 139.46,
     "lineup": [
      {
       "playerId": 4241389,
@@ -875,7 +876,7 @@
    },
    "away": {
     "teamId": 13,
-    "points": 0,
+    "points": 109.46,
     "lineup": [
      {
       "playerId": 4426515,
@@ -996,10 +997,10 @@
    "id": 5,
    "matchupPeriodId": 1,
    "tier": "NONE",
-   "winner": "UNDECIDED",
+   "winner": "AWAY",
    "home": {
     "teamId": 4,
-    "points": 0,
+    "points": 117.5,
     "lineup": [
      {
       "playerId": 4362628,
@@ -1117,7 +1118,7 @@
    },
    "away": {
     "teamId": 10,
-    "points": 0,
+    "points": 118.34,
     "lineup": [
      {
       "playerId": 4429795,

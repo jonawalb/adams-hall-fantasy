@@ -2,7 +2,7 @@
 // (data/espn/boxscores/*.json + transactions-YYYY.json + players-YYYY.json).
 import fs from "fs";
 import path from "path";
-import { Season } from "./espn";
+import { Season, nflWeekFinal } from "./espn";
 
 const DATA = path.join(process.cwd(), "data", "espn");
 
@@ -106,6 +106,7 @@ export function seasonBlunders(season: Season): WeekBlunders[] {
   const out: WeekBlunders[] = [];
   for (const f of files) {
     const box: BoxFile = JSON.parse(fs.readFileSync(path.join(dir, f), "utf8"));
+    if (!nflWeekFinal(season.year, box.scoringPeriodId)) continue; // wait for Monday night
     const sides = box.matchups.flatMap((m) => [m.home, m.away]);
     const hasLineupPts = sides.some((s) => s.lineup?.some((e) => e.points > 0));
     if (!sides.length || (!hasLineupPts && sides.every((s) => s.points === 0))) continue;

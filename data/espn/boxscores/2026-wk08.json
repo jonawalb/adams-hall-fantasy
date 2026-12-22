@@ -1,16 +1,17 @@
 {
  "season": 2026,
  "scoringPeriodId": 8,
- "archivedAt": "2026-11-02T14:30:28.282Z",
+ "archivedAt": "2026-12-22T14:57:40.672Z",
+ "final": true,
  "matchups": [
   {
    "id": 36,
    "matchupPeriodId": 8,
    "tier": "NONE",
-   "winner": "UNDECIDED",
+   "winner": "AWAY",
    "home": {
     "teamId": 8,
-    "points": 0,
+    "points": 105.78,
     "lineup": [
      {
       "playerId": 4242335,
@@ -59,14 +60,14 @@
       "name": "Luther Burden III",
       "pos": "WR",
       "slot": "BE",
-      "points": 0
+      "points": 18.6
      },
      {
       "playerId": 4685512,
       "name": "Jadarian Price",
       "pos": "RB",
       "slot": "IR",
-      "points": 0
+      "points": 5.7
      },
      {
       "playerId": 4432620,
@@ -80,7 +81,7 @@
       "name": "Caleb Williams",
       "pos": "QB",
       "slot": "QB",
-      "points": 0
+      "points": 13.98
      },
      {
       "playerId": 3040151,
@@ -135,7 +136,7 @@
    },
    "away": {
     "teamId": 1,
-    "points": 0,
+    "points": 118.7,
     "lineup": [
      {
       "playerId": 4241389,
@@ -263,10 +264,10 @@
    "id": 37,
    "matchupPeriodId": 8,
    "tier": "NONE",
-   "winner": "UNDECIDED",
+   "winner": "AWAY",
    "home": {
     "teamId": 2,
-    "points": 0,
+    "points": 88.36,
     "lineup": [
      {
       "playerId": 4374302,
@@ -391,14 +392,14 @@
    },
    "away": {
     "teamId": 12,
-    "points": 0,
+    "points": 164.36,
     "lineup": [
      {
       "playerId": 4430878,
       "name": "Jaxon Smith-Njigba",
       "pos": "WR",
       "slot": "WR",
-      "points": 0
+      "points": 23.8
      },
      {
       "playerId": 4047646,
@@ -512,10 +513,10 @@
    "id": 38,
    "matchupPeriodId": 8,
    "tier": "NONE",
-   "winner": "UNDECIDED",
+   "winner": "HOME",
    "home": {
     "teamId": 10,
-    "points": 0,
+    "points": 112.74,
     "lineup": [
      {
       "playerId": 4429795,
@@ -571,7 +572,7 @@
       "name": "Zach Charbonnet",
       "pos": "RB",
       "slot": "IR",
-      "points": 0
+      "points": 5.9
      },
      {
       "playerId": 4870795,
@@ -640,7 +641,7 @@
    },
    "away": {
     "teamId": 9,
-    "points": 0,
+    "points": 109.16,
     "lineup": [
      {
       "playerId": 4430807,
@@ -761,10 +762,10 @@
    "id": 39,
    "matchupPeriodId": 8,
    "tier": "NONE",
-   "winner": "UNDECIDED",
+   "winner": "AWAY",
    "home": {
     "teamId": 4,
-    "points": 0,
+    "points": 97.28,
     "lineup": [
      {
       "playerId": 4362628,
@@ -813,7 +814,7 @@
       "name": "Rome Odunze",
       "pos": "WR",
       "slot": "BE",
-      "points": 0
+      "points": 12.700000000000001
      },
      {
       "playerId": 4569987,
@@ -841,14 +842,14 @@
       "name": "Jason Myers",
       "pos": "K",
       "slot": "K",
-      "points": 0
+      "points": 2
      },
      {
       "playerId": -16026,
       "name": "Seahawks D/ST",
       "pos": "D/ST",
       "slot": "D/ST",
-      "points": 0
+      "points": 1
      },
      {
       "playerId": 4870653,
@@ -882,7 +883,7 @@
    },
    "away": {
     "teamId": 7,
-    "points": 0,
+    "points": 101.88,
     "lineup": [
      {
       "playerId": 3117251,
@@ -1010,10 +1011,10 @@
    "id": 40,
    "matchupPeriodId": 8,
    "tier": "NONE",
-   "winner": "UNDECIDED",
+   "winner": "HOME",
    "home": {
     "teamId": 6,
-    "points": 0,
+    "points": 153.1,
     "lineup": [
      {
       "playerId": 4262921,
@@ -1041,7 +1042,7 @@
       "name": "Colston Loveland",
       "pos": "TE",
       "slot": "TE",
-      "points": 0
+      "points": 11.5
      },
      {
       "playerId": 4360078,
@@ -1138,7 +1139,7 @@
    },
    "away": {
     "teamId": 13,
-    "points": 0,
+    "points": 123.48,
     "lineup": [
      {
       "playerId": 4426515,
@@ -1173,7 +1174,7 @@
       "name": "D'Andre Swift",
       "pos": "RB",
       "slot": "RB",
-      "points": 0
+      "points": 27.9
      },
      {
       "playerId": 4035687,

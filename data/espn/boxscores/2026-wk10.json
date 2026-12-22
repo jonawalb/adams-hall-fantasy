@@ -1,16 +1,17 @@
 {
  "season": 2026,
  "scoringPeriodId": 10,
- "archivedAt": "2026-11-16T14:30:56.849Z",
+ "archivedAt": "2026-12-22T14:57:41.254Z",
+ "final": true,
  "matchups": [
   {
    "id": 46,
    "matchupPeriodId": 10,
    "tier": "NONE",
-   "winner": "UNDECIDED",
+   "winner": "HOME",
    "home": {
     "teamId": 9,
-    "points": 0,
+    "points": 144.2,
     "lineup": [
      {
       "playerId": 4430807,
@@ -135,7 +136,7 @@
    },
    "away": {
     "teamId": 2,
-    "points": 0,
+    "points": 108.94,
     "lineup": [
      {
       "playerId": 4374302,
@@ -263,10 +264,10 @@
    "id": 47,
    "matchupPeriodId": 10,
    "tier": "NONE",
-   "winner": "UNDECIDED",
+   "winner": "HOME",
    "home": {
     "teamId": 7,
-    "points": 0,
+    "points": 181.46,
     "lineup": [
      {
       "playerId": 3117251,
@@ -280,7 +281,7 @@
       "name": "Derrick Henry",
       "pos": "RB",
       "slot": "RB",
-      "points": 0
+      "points": 19
      },
      {
       "playerId": 4361307,
@@ -391,7 +392,7 @@
    },
    "away": {
     "teamId": 12,
-    "points": 0,
+    "points": 173.48,
     "lineup": [
      {
       "playerId": 4430878,
@@ -519,10 +520,10 @@
    "id": 48,
    "matchupPeriodId": 10,
    "tier": "NONE",
-   "winner": "UNDECIDED",
+   "winner": "HOME",
    "home": {
     "teamId": 8,
-    "points": 0,
+    "points": 137.26,
     "lineup": [
      {
       "playerId": 4242335,
@@ -557,7 +558,7 @@
       "name": "Zay Flowers",
       "pos": "WR",
       "slot": "FLEX",
-      "points": 0
+      "points": 11.4
      },
      {
       "playerId": 4239993,
@@ -640,7 +641,7 @@
    },
    "away": {
     "teamId": 10,
-    "points": 0,
+    "points": 123.52,
     "lineup": [
      {
       "playerId": 4429795,
@@ -654,7 +655,7 @@
       "name": "Omarion Hampton",
       "pos": "RB",
       "slot": "BE",
-      "points": 0
+      "points": 17.5
      },
      {
       "playerId": 4432665,
@@ -768,10 +769,10 @@
    "id": 49,
    "matchupPeriodId": 10,
    "tier": "NONE",
-   "winner": "UNDECIDED",
+   "winner": "AWAY",
    "home": {
     "teamId": 13,
-    "points": 0,
+    "points": 117.18,
     "lineup": [
      {
       "playerId": 4426515,
@@ -896,7 +897,7 @@
    },
    "away": {
     "teamId": 1,
-    "points": 0,
+    "points": 118.96,
     "lineup": [
      {
       "playerId": 4241389,
@@ -1024,10 +1025,10 @@
    "id": 50,
    "matchupPeriodId": 10,
    "tier": "NONE",
-   "winner": "UNDECIDED",
+   "winner": "AWAY",
    "home": {
     "teamId": 6,
-    "points": 0,
+    "points": 86.24,
     "lineup": [
      {
       "playerId": 4262921,
@@ -1132,7 +1133,7 @@
       "name": "Ravens D/ST",
       "pos": "D/ST",
       "slot": "D/ST",
-      "points": 0
+      "points": 4
      },
      {
       "playerId": 4569682,
@@ -1152,7 +1153,7 @@
    },
    "away": {
     "teamId": 4,
-    "points": 0,
+    "points": 131.08,
     "lineup": [
      {
       "playerId": 4362628,
@@ -1257,7 +1258,7 @@
       "name": "Mark Andrews",
       "pos": "TE",
       "slot": "BE",
-      "points": 0
+      "points": 16.200000000000003
      },
      {
       "playerId": 4373678,

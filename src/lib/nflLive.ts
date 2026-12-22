@@ -4,7 +4,7 @@
 // pick'em never waits on a GitHub Actions cron to learn the new week or a
 // final score. The build-time data/nfl/slate.json stays as the fallback.
 import { useEffect, useState } from "react";
-import type { Game, GameOdds, Slate, WeekSlate } from "./pickem";
+import { weekFinal, type Game, type GameOdds, type Slate, type WeekSlate } from "./pickem";
 
 const BASE = "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard";
 
@@ -65,6 +65,19 @@ async function fetchWeek(season?: number, week?: number): Promise<WeekSlate | nu
   return normalize(await res.json());
 }
 
+const LAST_WEEK = 18;
+
+/**
+ * The week members should be picking. ESPN keeps showing the finished week
+ * until Wednesday; once its last game ends, open the next one right away.
+ */
+export async function fetchOpenWeek(): Promise<WeekSlate | null> {
+  const cur = await fetchWeek();
+  if (!cur || !weekFinal(cur) || cur.week >= LAST_WEEK) return cur;
+  const next = await fetchWeek(cur.season, cur.week + 1);
+  return next?.games.length ? next : cur;
+}
+
 /** Overlay a fresh week onto the slate, keeping odds ESPN drops after the final. */
 function merge(slate: Slate, fresh: WeekSlate): Slate {
   const prior = slate.weeks[fresh.week]?.games ?? [];
@@ -87,7 +100,7 @@ export function useLiveSlate(base: Slate): Slate {
     let alive = true;
     (async () => {
       try {
-        const cur = await fetchWeek();
+        const cur = await fetchOpenWeek();
         if (!alive || !cur || cur.season !== base.season) return;
         const prev = cur.week > 1 ? await fetchWeek(cur.season, cur.week - 1) : null;
         if (!alive) return;

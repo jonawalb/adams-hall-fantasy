@@ -1,16 +1,17 @@
 {
  "season": 2026,
  "scoringPeriodId": 6,
- "archivedAt": "2026-10-19T15:24:49.576Z",
+ "archivedAt": "2026-12-22T14:57:39.905Z",
+ "final": true,
  "matchups": [
   {
    "id": 26,
    "matchupPeriodId": 6,
    "tier": "NONE",
-   "winner": "UNDECIDED",
+   "winner": "AWAY",
    "home": {
     "teamId": 8,
-    "points": 0,
+    "points": 114.46,
     "lineup": [
      {
       "playerId": 4242335,
@@ -87,7 +88,7 @@
       "name": "George Kittle",
       "pos": "TE",
       "slot": "TE",
-      "points": 0
+      "points": 17.9
      },
      {
       "playerId": 4575131,
@@ -108,7 +109,7 @@
       "name": "Brock Purdy",
       "pos": "QB",
       "slot": "QB",
-      "points": 0
+      "points": 17.36
      },
      {
       "playerId": 4832800,
@@ -135,14 +136,14 @@
    },
    "away": {
     "teamId": 7,
-    "points": 0,
+    "points": 118.18,
     "lineup": [
      {
       "playerId": 3117251,
       "name": "Christian McCaffrey",
       "pos": "RB",
       "slot": "RB",
-      "points": 0
+      "points": 30.7
      },
      {
       "playerId": 3043078,
@@ -170,7 +171,7 @@
       "name": "Terry McLaurin",
       "pos": "WR",
       "slot": "BE",
-      "points": 0
+      "points": 3.7
      },
      {
       "playerId": 3915416,
@@ -247,7 +248,7 @@
       "name": "49ers D/ST",
       "pos": "D/ST",
       "slot": "D/ST",
-      "points": 0
+      "points": 5
      },
      {
       "playerId": 4249087,
@@ -263,10 +264,10 @@
    "id": 27,
    "matchupPeriodId": 6,
    "tier": "NONE",
-   "winner": "UNDECIDED",
+   "winner": "AWAY",
    "home": {
     "teamId": 2,
-    "points": 0,
+    "points": 83.8,
     "lineup": [
      {
       "playerId": 4374302,
@@ -391,7 +392,7 @@
    },
    "away": {
     "teamId": 13,
-    "points": 0,
+    "points": 99.42,
     "lineup": [
      {
       "playerId": 4426515,
@@ -440,7 +441,7 @@
       "name": "Stefon Diggs",
       "pos": "WR",
       "slot": "BE",
-      "points": 0
+      "points": 16.4
      },
      {
       "playerId": 2971573,
@@ -519,10 +520,10 @@
    "id": 28,
    "matchupPeriodId": 6,
    "tier": "NONE",
-   "winner": "UNDECIDED",
+   "winner": "AWAY",
    "home": {
     "teamId": 10,
-    "points": 0,
+    "points": 103.84,
     "lineup": [
      {
       "playerId": 4429795,
@@ -647,7 +648,7 @@
    },
    "away": {
     "teamId": 1,
-    "points": 0,
+    "points": 106.38,
     "lineup": [
      {
       "playerId": 4241389,
@@ -724,7 +725,7 @@
       "name": "Rachaad White",
       "pos": "RB",
       "slot": "BE",
-      "points": 0
+      "points": 15.7
      },
      {
       "playerId": 3929645,
@@ -775,10 +776,10 @@
    "id": 29,
    "matchupPeriodId": 6,
    "tier": "NONE",
-   "winner": "UNDECIDED",
+   "winner": "HOME",
    "home": {
     "teamId": 4,
-    "points": 0,
+    "points": 105.6,
     "lineup": [
      {
       "playerId": 4362628,
@@ -820,7 +821,7 @@
       "name": "Jayden Daniels",
       "pos": "QB",
       "slot": "QB",
-      "points": 0
+      "points": 21
      },
      {
       "playerId": 4431299,
@@ -903,7 +904,7 @@
    },
    "away": {
     "teamId": 12,
-    "points": 0,
+    "points": 90.1,
     "lineup": [
      {
       "playerId": 4430878,
@@ -1024,10 +1025,10 @@
    "id": 30,
    "matchupPeriodId": 6,
    "tier": "NONE",
-   "winner": "UNDECIDED",
+   "winner": "HOME",
    "home": {
     "teamId": 6,
-    "points": 0,
+    "points": 108.78,
     "lineup": [
      {
       "playerId": 4262921,
@@ -1152,7 +1153,7 @@
    },
    "away": {
     "teamId": 9,
-    "points": 0,
+    "points": 101.84,
     "lineup": [
      {
       "playerId": 4430807,
@@ -1201,7 +1202,7 @@
       "name": "Mike Evans",
       "pos": "WR",
       "slot": "WR",
-      "points": 0
+      "points": 12.4
      },
      {
       "playerId": 4686361,
@@ -1271,7 +1272,7 @@
       "name": "Brandin Cooks",
       "pos": "WR",
       "slot": "BE",
-      "points": 0
+      "points": 2.3
      }
     ]
    }

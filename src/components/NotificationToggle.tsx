@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useState, useSyncExternalStore } from "react";
 import { useUser } from "@/lib/useUser";
 import {
   pushSupported,
@@ -10,19 +10,20 @@ import {
   unsubscribeFromPush,
 } from "@/lib/notifications";
 
+const noopSubscribe = () => () => {};
+
 /**
  * Notification on/off toggle for the Account page.
  * Shows the current state and lets the member enable or disable push.
  */
 export default function NotificationToggle() {
   const user = useUser();
-  const [supported, setSupported] = useState(false);
+  const supported = useSyncExternalStore(noopSubscribe, pushSupported, () => false);
   const [subscribed, setSubscribed] = useState(false);
   const [busy, setBusy] = useState(false);
   const [msg, setMsg] = useState<string | null>(null);
 
   useEffect(() => {
-    setSupported(pushSupported());
     isSubscribed().then(setSubscribed);
   }, []);
 

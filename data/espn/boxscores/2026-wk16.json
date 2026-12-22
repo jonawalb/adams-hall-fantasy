@@ -1,7 +1,8 @@
 {
  "season": 2026,
  "scoringPeriodId": 16,
- "archivedAt": "2026-12-22T13:20:09.023Z",
+ "archivedAt": "2026-12-22T14:57:43.130Z",
+ "final": false,
  "matchups": [
   {
    "id": 77,
@@ -30,7 +31,7 @@
       "playerId": 4426502,
       "name": "Drake London",
       "pos": "WR",
-      "slot": "WR",
+      "slot": "FLEX",
       "points": 0
      },
      {
@@ -44,14 +45,14 @@
       "playerId": 4431459,
       "name": "Tyler Warren",
       "pos": "TE",
-      "slot": "BE",
+      "slot": "TE",
       "points": 0
      },
      {
       "playerId": 4431299,
       "name": "Rome Odunze",
       "pos": "WR",
-      "slot": "BE",
+      "slot": "WR",
       "points": 0
      },
      {
@@ -72,21 +73,21 @@
       "playerId": -16026,
       "name": "Seahawks D/ST",
       "pos": "D/ST",
-      "slot": "BE",
+      "slot": "D/ST",
       "points": 0
      },
      {
       "playerId": 4870653,
       "name": "KC Concepcion",
       "pos": "WR",
-      "slot": "FLEX",
+      "slot": "BE",
       "points": 0
      },
      {
       "playerId": 2577417,
       "name": "Dak Prescott",
       "pos": "QB",
-      "slot": "BE",
+      "slot": "QB",
       "points": 0
      },
      {
@@ -114,7 +115,7 @@
       "playerId": 4576297,
       "name": "AJ Barner",
       "pos": "TE",
-      "slot": "TE",
+      "slot": "BE",
       "points": 0
      },
      {
@@ -128,7 +129,7 @@
       "playerId": 4429084,
       "name": "Anthony Richardson Sr.",
       "pos": "QB",
-      "slot": "QB",
+      "slot": "BE",
       "points": 0
      }
     ]
