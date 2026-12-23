@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "scoringPeriodId": 16,
- "archivedAt": "2026-12-23T18:36:53.796Z",
+ "archivedAt": "2026-12-23T23:57:01.152Z",
  "final": false,
  "matchups": [
   {
@@ -87,7 +87,7 @@
       "playerId": 2577417,
       "name": "Dak Prescott",
       "pos": "QB",
-      "slot": "QB",
+      "slot": "BE",
       "points": 0
      },
      {
@@ -119,17 +119,17 @@
       "points": 0
      },
      {
-      "playerId": 4243331,
-      "name": "Cade Otton",
-      "pos": "TE",
-      "slot": "BE",
-      "points": 0
-     },
-     {
       "playerId": 4429084,
       "name": "Anthony Richardson Sr.",
       "pos": "QB",
       "slot": "BE",
+      "points": 0
+     },
+     {
+      "playerId": 4837248,
+      "name": "Fernando Mendoza",
+      "pos": "QB",
+      "slot": "QB",
       "points": 0
      }
     ]
@@ -149,7 +149,7 @@
       "playerId": 4685382,
       "name": "Omarion Hampton",
       "pos": "RB",
-      "slot": "BE",
+      "slot": "RB",
       "points": 0
      },
      {
@@ -191,7 +191,7 @@
       "playerId": 4426385,
       "name": "Zach Charbonnet",
       "pos": "RB",
-      "slot": "RB",
+      "slot": "BE",
       "points": 0
      },
      {

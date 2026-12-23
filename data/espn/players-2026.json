@@ -399,7 +399,7 @@
   "id": 2580216,
   "name": "DeAndre Carter",
   "pos": "WR",
-  "proTeamId": 8
+  "proTeamId": 0
  },
  "2969939": {
   "id": 2969939,
@@ -675,7 +675,7 @@
   "id": 3051738,
   "name": "Marquez Valdes-Scantling",
   "pos": "WR",
-  "proTeamId": 6
+  "proTeamId": 0
  },
  "3051876": {
   "id": 3051876,
@@ -2865,7 +2865,7 @@
   "id": 4361100,
   "name": "Jack Westover",
   "pos": "RB",
-  "proTeamId": 28
+  "proTeamId": 17
  },
  "4361112": {
   "id": 4361112,
@@ -3543,7 +3543,7 @@
   "id": 4421446,
   "name": "Craig Reynolds",
   "pos": "RB",
-  "proTeamId": 0
+  "proTeamId": 27
  },
  "4424106": {
   "id": 4424106,
