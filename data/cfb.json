@@ -2,7 +2,7 @@
  "season": 2026,
  "week": 1,
  "poll": "AP Top 25",
- "fetchedAt": "2026-12-22T20:52:23.683Z",
+ "fetchedAt": "2026-12-23T12:58:45.676Z",
  "rankings": [
   {
    "rank": 1,
@@ -717,14 +717,14 @@
    "id": "401874409",
    "date": "2026-12-22T18:30Z",
    "name": "DEL VS M-OH",
-   "state": "in",
-   "completed": false,
-   "detail": "4:21 - 3rd",
+   "state": "post",
+   "completed": true,
+   "detail": "Final",
    "venue": "Juan Ramón Loubriel Stadium",
    "broadcast": "ESPN",
    "spread": null,
    "overUnder": null,
-   "headline": null,
+   "headline": "Miami of Ohio uses potent running game to win Puerto Rico Bowl, 28-9 over Delaware",
    "home": {
     "abbr": "M-OH",
     "name": "Miami (OH) RedHawks",
@@ -732,10 +732,10 @@
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/193.png",
     "color": "c41230",
     "rank": null,
-    "score": 7,
-    "record": "8-4",
+    "score": 28,
+    "record": "9-4",
     "conferenceId": "15",
-    "winner": false
+    "winner": true
    },
    "away": {
     "abbr": "DEL",
@@ -744,8 +744,8 @@
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/48.png",
     "color": "00539f",
     "rank": null,
-    "score": 3,
-    "record": "6-6",
+    "score": 9,
+    "record": "6-7",
     "conferenceId": "12",
     "winner": false
    }
@@ -754,14 +754,14 @@
    "id": "401874410",
    "date": "2026-12-22T22:00Z",
    "name": "TOL VS GASO",
-   "state": "pre",
-   "completed": false,
-   "detail": "12/22 - 5:00 PM EST",
+   "state": "post",
+   "completed": true,
+   "detail": "Final",
    "venue": "Acrisure Bounce House",
    "broadcast": "ESPN",
-   "spread": "GASO -10.5",
-   "overUnder": 50.5,
-   "headline": null,
+   "spread": null,
+   "overUnder": null,
+   "headline": "Georgia Southern beats Toledo 21-13 at Cure Bowl, reaches 10 wins for first time since 2018",
    "home": {
     "abbr": "GASO",
     "name": "Georgia Southern Eagles",
@@ -769,10 +769,10 @@
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/290.png",
     "color": "041e42",
     "rank": null,
-    "score": 0,
-    "record": "9-4",
+    "score": 21,
+    "record": "10-4",
     "conferenceId": "37",
-    "winner": false
+    "winner": true
    },
    "away": {
     "abbr": "TOL",
@@ -781,24 +781,24 @@
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2649.png",
     "color": "0b2240",
     "rank": null,
-    "score": 0,
-    "record": "11-2",
+    "score": 13,
+    "record": "11-3",
     "conferenceId": "15",
     "winner": false
    }
   },
   {
    "id": "401874411",
-   "date": "2026-12-23T01:30Z",
+   "date": "2026-12-23T01:40Z",
    "name": "ASU VS WASH",
-   "state": "pre",
-   "completed": false,
-   "detail": "12/22 - 8:30 PM EST",
+   "state": "post",
+   "completed": true,
+   "detail": "Final",
    "venue": "Independence Stadium",
    "broadcast": "ESPN",
-   "spread": "WASH -9.5",
-   "overUnder": 47.5,
-   "headline": null,
+   "spread": null,
+   "overUnder": null,
+   "headline": "No. 19 Washington beats former Pac-12 foe Arizona State 41-23 in Independence Bowl",
    "home": {
     "abbr": "WASH",
     "name": "Washington Huskies",
@@ -806,10 +806,10 @@
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/264.png",
     "color": "33006f",
     "rank": 22,
-    "score": 0,
-    "record": "8-4",
+    "score": 41,
+    "record": "9-4",
     "conferenceId": "5",
-    "winner": false
+    "winner": true
    },
    "away": {
     "abbr": "ASU",
@@ -818,8 +818,8 @@
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/9.png",
     "color": "ffc627",
     "rank": null,
-    "score": 0,
-    "record": "6-6",
+    "score": 23,
+    "record": "6-7",
     "conferenceId": "4",
     "winner": false
    }
@@ -833,7 +833,7 @@
    "detail": "12/23 - 2:00 PM EST",
    "venue": "Caesars Superdome",
    "broadcast": "ESPN",
-   "spread": "UL -3",
+   "spread": "UL -3.5",
    "overUnder": 48.5,
    "headline": null,
    "home": {
@@ -1240,7 +1240,7 @@
    "detail": "12/28 - 2:00 PM EST",
    "venue": "Navy-Marine Corps Memorial Stadium",
    "broadcast": "ESPN",
-   "spread": "VT -2.5",
+   "spread": "VT -1.5",
    "overUnder": 49.5,
    "headline": null,
    "home": {
@@ -1388,8 +1388,8 @@
    "detail": "12/29 - 9:00 PM EST",
    "venue": "Alamodome",
    "broadcast": "ESPN",
-   "spread": "ORE -3",
-   "overUnder": 56.5,
+   "spread": "ORE -3.5",
+   "overUnder": 57.5,
    "headline": null,
    "home": {
     "abbr": "ORE",
@@ -1536,7 +1536,7 @@
    "detail": "12/31 - 12:00 PM EST",
    "venue": "Raymond James Stadium",
    "broadcast": "ESPN",
-   "spread": "FLA -2.5",
+   "spread": "FLA -3",
    "overUnder": 47.5,
    "headline": null,
    "home": {
