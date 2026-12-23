@@ -2,7 +2,7 @@
  "season": 2026,
  "week": 1,
  "poll": "AP Top 25",
- "fetchedAt": "2026-12-23T12:58:45.676Z",
+ "fetchedAt": "2026-12-23T18:36:48.802Z",
  "rankings": [
   {
    "rank": 1,
@@ -833,7 +833,7 @@
    "detail": "12/23 - 2:00 PM EST",
    "venue": "Caesars Superdome",
    "broadcast": "ESPN",
-   "spread": "UL -3.5",
+   "spread": "UL -6.5",
    "overUnder": 48.5,
    "headline": null,
    "home": {
@@ -870,8 +870,8 @@
    "detail": "12/23 - 5:30 PM EST",
    "venue": "Amon G. Carter Stadium",
    "broadcast": "ESPN",
-   "spread": "AF -10",
-   "overUnder": 54.5,
+   "spread": "AF -9.5",
+   "overUnder": 53.5,
    "headline": null,
    "home": {
     "abbr": "AFA",
@@ -944,8 +944,8 @@
    "detail": "12/23 - 9:00 PM EST",
    "venue": "Ford Center At The Star",
    "broadcast": "ESPN",
-   "spread": "LIB -3.5",
-   "overUnder": 43.5,
+   "spread": "LIB -3",
+   "overUnder": 45.5,
    "headline": null,
    "home": {
     "abbr": "UNM",
@@ -1018,7 +1018,7 @@
    "detail": "12/24 - 7:00 PM EST",
    "venue": "Clarence T.C. Ching Athletics Complex",
    "broadcast": "ESPN",
-   "spread": "UNLV -2.5",
+   "spread": "UNLV -3",
    "overUnder": 50.5,
    "headline": null,
    "home": {
@@ -1167,7 +1167,7 @@
    "venue": "Hancock Whitney Stadium",
    "broadcast": "ESPN",
    "spread": "MRSH -3.5",
-   "overUnder": 46.5,
+   "overUnder": 45.5,
    "headline": null,
    "home": {
     "abbr": "CMU",
@@ -1389,7 +1389,7 @@
    "venue": "Alamodome",
    "broadcast": "ESPN",
    "spread": "ORE -3.5",
-   "overUnder": 57.5,
+   "overUnder": 56.5,
    "headline": null,
    "home": {
     "abbr": "ORE",
@@ -1832,7 +1832,7 @@
    "detail": "1/2 - 3:30 PM EST",
    "venue": "Gerald J. Ford Stadium",
    "broadcast": "ABC",
-   "spread": "MEM -7.5",
+   "spread": "MEM -8.5",
    "overUnder": 55.5,
    "headline": null,
    "home": {
