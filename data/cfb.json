@@ -2,7 +2,7 @@
  "season": 2026,
  "week": 1,
  "poll": "AP Top 25",
- "fetchedAt": "2026-12-24T13:04:16.407Z",
+ "fetchedAt": "2026-12-24T19:49:10.716Z",
  "rankings": [
   {
    "rank": 1,
@@ -976,13 +976,13 @@
    "id": "401874415",
    "date": "2026-12-24T19:30Z",
    "name": "WYO VS TULN",
-   "state": "pre",
+   "state": "in",
    "completed": false,
-   "detail": "12/24 - 2:30 PM EST",
+   "detail": "10:23 - 1st",
    "venue": "University Stadium (NM)",
    "broadcast": "ESPN",
-   "spread": "WYO -1.5",
-   "overUnder": 45.5,
+   "spread": null,
+   "overUnder": null,
    "headline": null,
    "home": {
     "abbr": "TULN",
@@ -1003,7 +1003,7 @@
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2751.png",
     "color": "492f24",
     "rank": null,
-    "score": 0,
+    "score": 7,
     "record": "7-5",
     "conferenceId": "17",
     "winner": false
@@ -1018,7 +1018,7 @@
    "detail": "12/24 - 7:00 PM EST",
    "venue": "Clarence T.C. Ching Athletics Complex",
    "broadcast": "ESPN",
-   "spread": "UNLV -3",
+   "spread": "UNLV -5.5",
    "overUnder": 50.5,
    "headline": null,
    "home": {
@@ -1056,7 +1056,7 @@
    "venue": "Yankee Stadium",
    "broadcast": "ABC",
    "spread": "NU -2.5",
-   "overUnder": 43.5,
+   "overUnder": 42.5,
    "headline": null,
    "home": {
     "abbr": "NU",
@@ -1092,7 +1092,7 @@
    "detail": "12/26 - 2:00 PM EST",
    "venue": "Fenway Park",
    "broadcast": "ESPN",
-   "spread": "JMU -4.5",
+   "spread": "JMU -5.5",
    "overUnder": 51.5,
    "headline": null,
    "home": {
@@ -1167,7 +1167,7 @@
    "venue": "Hancock Whitney Stadium",
    "broadcast": "ESPN",
    "spread": "MRSH -3.5",
-   "overUnder": 46.5,
+   "overUnder": 45.5,
    "headline": null,
    "home": {
     "abbr": "CMU",
@@ -1241,7 +1241,7 @@
    "venue": "Navy-Marine Corps Memorial Stadium",
    "broadcast": "ESPN",
    "spread": "VT -1.5",
-   "overUnder": 49.5,
+   "overUnder": 48.5,
    "headline": null,
    "home": {
     "abbr": "VT",
@@ -1388,8 +1388,8 @@
    "detail": "12/29 - 9:00 PM EST",
    "venue": "Alamodome",
    "broadcast": "ESPN",
-   "spread": "ORE -3.5",
-   "overUnder": 56.5,
+   "spread": "ORE -3",
+   "overUnder": 57.5,
    "headline": null,
    "home": {
     "abbr": "ORE",
@@ -1611,7 +1611,7 @@
    "venue": "Allegiant Stadium",
    "broadcast": "ESPN",
    "spread": "USC -1.5",
-   "overUnder": 61.5,
+   "overUnder": 62.5,
    "headline": null,
    "home": {
     "abbr": "MISS",
@@ -1684,7 +1684,7 @@
    "detail": "1/1 - 12:00 PM EST",
    "venue": "AT&T Stadium",
    "broadcast": "TNT",
-   "spread": "ND -9.5",
+   "spread": "ND -10",
    "overUnder": 43.5,
    "headline": null,
    "home": {
