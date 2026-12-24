@@ -57,9 +57,9 @@ async function start(...extra) {
 // One database for the file (starting one takes seconds), reset for each test.
 let shared;
 async function league() {
-  shared ??= start("2026-12-24-server-pick-lock");
+  shared ??= start("2026-12-24-server-pick-lock", "2026-12-24-weekly-matchup-lock");
   const db = await shared;
-  await db.exec(`delete from picks; delete from nfl_games where season = 2030;
+  await db.exec(`delete from picks; delete from matchup_picks; delete from matchup_lock_overrides where season = 2030; delete from nfl_games where season = 2030;
     insert into nfl_games (game_id, season, week, kickoff) values
       ('early', 2030, 1, now() + interval '1 hour'),
       ('late', 2030, 1, now() - interval '1 minute')`);
@@ -204,4 +204,101 @@ test("the ESPN sync adds new games, follows flexes, and never moves a started ga
   await db.query("insert into net._http_response values ($1, 200, $2)", [next.request_id, answer(3, [{ id: "playoff", date: at(5) }])]);
   await db.exec("select sync_nfl_games()");
   assert.equal((await db.query("select * from nfl_games where game_id = 'playoff'")).rows.length, 0);
+});
+
+// Matchup Pick'Em: weeks lock at their first NFL kickoff. Week 1 has started
+// ('late' kicked off), week 2 is open, week 3 isn't on file yet.
+async function matchupLeague() {
+  const db = await league();
+  await db.exec(`insert into nfl_games (game_id, season, week, kickoff) values
+    ('wk2-first', 2030, 2, now() + interval '1 hour'),
+    ('wk2-last', 2030, 2, now() + interval '3 days')`);
+  return db;
+}
+const submitMatchup = (db, uid, { week, id = `2030-${week}-1-7`, team = 1, lock = FAR_FUTURE, season = 2030, member = uid }) =>
+  as(db, uid, async () =>
+    (
+      await db.query(
+        `insert into matchup_picks (member_id, season, week, matchup_id, pick_team_id, lock_at) values ($1, $2, $3, $4, $5, $6)
+         on conflict (member_id, season, week, matchup_id) do update set pick_team_id = excluded.pick_team_id, lock_at = excluded.lock_at
+         returning pick_team_id, lock_at`,
+        [member, season, week, id, team, lock],
+      )
+    ).rows[0],
+  );
+
+test("matchups, the hole: before this migration a made-up lock beat the lock", async () => {
+  const db = await start("2026-12-24-server-pick-lock");
+  assert.equal((await submitMatchup(db, ME, { season: 2026, week: 15, id: "2026-15-10-8" })).pick_team_id, 1);
+});
+
+test("matchups: early picks save, can be changed, and store the week's first kickoff", async () => {
+  const db = await matchupLeague();
+  await submitMatchup(db, ME, { week: 2 });
+  const row = await submitMatchup(db, ME, { week: 2, team: 7, lock: null });
+  assert.equal(row.pick_team_id, 7);
+  const real = (await db.query("select kickoff from nfl_games where game_id = 'wk2-first'")).rows[0].kickoff;
+  assert.deepEqual(row.lock_at, real);
+});
+
+test("matchups: late picks are refused, with or without a spoofed lock", async () => {
+  const db = await matchupLeague();
+  await assert.rejects(submitMatchup(db, ME, { week: 1 }), POLICY);
+  await assert.rejects(submitMatchup(db, ME, { week: 1, lock: "2020-01-01T00:00Z" }), POLICY);
+});
+
+test("matchups: a saved pick can't be changed, moved or deleted after the week locks", async () => {
+  const db = await matchupLeague();
+  await submitMatchup(db, ME, { week: 2 });
+  await db.exec("update nfl_games set kickoff = now() - interval '1 minute' where game_id = 'wk2-first'");
+  await assert.rejects(submitMatchup(db, ME, { week: 2, team: 7 }), POLICY);
+  const update = await as(db, ME, () => db.query(`update matchup_picks set pick_team_id = 7, lock_at = '${FAR_FUTURE}'`));
+  assert.equal(update.affectedRows, 0);
+  const del = await as(db, ME, () => db.query("delete from matchup_picks"));
+  assert.equal(del.affectedRows, 0);
+  assert.equal((await db.query("select pick_team_id from matchup_picks")).rows[0].pick_team_id, 1);
+});
+
+test("matchups: a finished week's matchup can't be filed under an open week", async () => {
+  const db = await matchupLeague();
+  await assert.rejects(submitMatchup(db, ME, { week: 2, id: "2030-1-1-7" }), /no lock time on file/);
+  await submitMatchup(db, ME, { week: 2 });
+  await assert.rejects(as(db, ME, () => db.query("update matchup_picks set matchup_id = '2030-1-1-7'")), /no lock time on file/);
+  await assert.rejects(as(db, ME, () => db.query("update matchup_picks set week = 1, matchup_id = '2030-1-1-7'")), POLICY);
+});
+
+test("matchups: a week with no kickoffs on file is refused", async () => {
+  const db = await matchupLeague();
+  await assert.rejects(submitMatchup(db, ME, { week: 3 }), /no lock time on file/);
+});
+
+test("matchups: members can't pick for each other or grant themselves an extension", async () => {
+  const db = await matchupLeague();
+  await assert.rejects(submitMatchup(db, ME, { week: 2, member: RIVAL }), POLICY);
+  await submitMatchup(db, ME, { week: 2 });
+  const { affectedRows } = await as(db, RIVAL, () => db.query("update matchup_picks set pick_team_id = 7"));
+  assert.equal(affectedRows, 0);
+  await assert.rejects(as(db, ME, () => db.query(`insert into matchup_lock_overrides values (2030, 1, '${FAR_FUTURE}')`)), /permission denied/);
+});
+
+test("matchups: a commissioner extension reopens a locked week", async () => {
+  const db = await matchupLeague();
+  await db.exec("insert into matchup_lock_overrides values (2030, 1, now() + interval '1 hour')");
+  assert.equal((await submitMatchup(db, ME, { week: 1 })).pick_team_id, 1);
+});
+
+test("matchups: the migration keeps saved picks as they are and can run twice", async () => {
+  const db = await start("2026-12-24-server-pick-lock");
+  // Saved under the old rules, one with a lock that isn't the real one.
+  await db.exec(`insert into matchup_picks (member_id, season, week, matchup_id, pick_team_id, lock_at) values
+    ('${ME}', 2026, 8, '2026-8-10-9', 10, '2026-10-30T00:15Z'), ('${ME}', 2026, 9, '2026-9-10-4', 4, '2026-11-06T02:00Z')`);
+  const saved = async () => (await db.query("select * from matchup_picks order by id")).rows;
+  const before = await saved();
+  await db.exec(migration("2026-12-24-weekly-matchup-lock"));
+  await db.exec(migration("2026-12-24-weekly-matchup-lock"));
+  assert.deepEqual(await saved(), before);
+  const lock = async (week) => (await db.query(`select matchup_pick_lock(2026, ${week}, '2026-${week}-1-7') as at`)).rows[0].at.toISOString();
+  assert.equal(await lock(8), "2026-10-30T01:00:00.000Z"); // NFL extension
+  assert.equal(await lock(9), "2026-11-06T02:00:00.000Z"); // matchup extension
+  assert.equal(await lock(16), "2026-12-25T01:15:00.000Z");
 });

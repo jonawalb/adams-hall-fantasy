@@ -31,6 +31,7 @@ export interface PickemWeek {
 
 // One-off commissioner extensions for Matchup Pick'Em only ("season-week" -> lock time).
 // NFL Pick'Em locks are unaffected.
+// The database enforces the lock, so add the week to matchup_lock_overrides too.
 // 2026 Week 9: reopened until 9 PM ET Thu Nov 5.
 const MATCHUP_LOCK_OVERRIDES: Record<string, string> = {
   "2026-9": "2026-11-06T02:00Z",
