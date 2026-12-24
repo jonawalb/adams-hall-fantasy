@@ -87,6 +87,7 @@ export function recordsBefore(slate: Slate, week: number): Map<string, string> {
 }
 
 // One-off commissioner extensions: game id -> lock time (overrides kickoff for locking).
+// The database enforces the lock, so set nfl_games.lock_override for the game too.
 // 2026 Week 8: picks reopened until 9 PM ET Thu Oct 29 for Nishok.
 export const LOCK_EXTENSIONS: Record<string, string> = {
   "401873023": "2026-10-30T01:00Z",
