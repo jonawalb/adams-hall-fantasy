@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "scoringPeriodId": 16,
- "archivedAt": "2026-12-23T23:57:01.152Z",
+ "archivedAt": "2026-12-24T13:04:19.469Z",
  "final": false,
  "matchups": [
   {
@@ -170,7 +170,7 @@
       "playerId": 4612826,
       "name": "Ladd McConkey",
       "pos": "WR",
-      "slot": "BE",
+      "slot": "FLEX",
       "points": 0
      },
      {
@@ -205,7 +205,7 @@
       "playerId": 3046779,
       "name": "Jared Goff",
       "pos": "QB",
-      "slot": "QB",
+      "slot": "BE",
       "points": 0
      },
      {
@@ -219,7 +219,7 @@
       "playerId": 4036378,
       "name": "Jordan Love",
       "pos": "QB",
-      "slot": "BE",
+      "slot": "QB",
       "points": 0
      },
      {
