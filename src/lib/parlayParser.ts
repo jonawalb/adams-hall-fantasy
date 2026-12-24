@@ -29,13 +29,6 @@ function parseOddsFromText(text: string): { cleaned: string; odds: string | null
     odds = oddsMatch[1];
     cleaned = cleaned.replace(oddsMatch[0], "");
   }
-  if (!odds) {
-    const shortMatch = cleaned.match(/(?:^|\s)(-\d{2,3})\b/);
-    if (shortMatch) {
-      odds = shortMatch[1];
-      cleaned = cleaned.replace(shortMatch[0], "");
-    }
-  }
   return { cleaned: cleaned.replace(/\s{2,}/g, " ").trim(), odds };
 }
 
@@ -43,7 +36,7 @@ function detectMarketType(desc: string): MarketType {
   const d = desc.toLowerCase();
   if (/\bml\b|moneyline/i.test(d)) return "moneyline";
   if (/\b(over|under|o|u)\s*\d/i.test(d)) return "over_under";
-  if (/[+-]\d{1,2}\.?5?\s/i.test(d) || /spread/i.test(d)) return "spread";
+  if (/(?:^|\s)[+-]\d{1,2}(\.\d)?(?=\s|$)/.test(d) || /spread/i.test(d)) return "spread";
   if (/\b(td|touchdown|yard|passing|rushing|receiving|sack|int|reception)\b/i.test(d)) return "prop";
   const words = desc.replace(/[+-]\d+/g, "").trim().split(/\s+/);
   if (words.length <= 2 && words.some((w) => NFL_ABBRS.has(w.toUpperCase()))) return "moneyline";
