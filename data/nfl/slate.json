@@ -7268,23 +7268,23 @@
      "id": "401873140",
      "date": "2026-12-25T01:15Z",
      "name": "HOU @ PHI",
-     "state": "pre",
-     "completed": false,
-     "winner": null,
-     "detail": "12/24 - 8:15 PM EST",
+     "state": "post",
+     "completed": true,
+     "winner": "away",
+     "detail": "Final",
      "home": {
       "abbr": "PHI",
       "name": "Philadelphia Eagles",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/phi.png",
       "color": "06424d",
-      "score": 0
+      "score": 13
      },
      "away": {
       "abbr": "HOU",
       "name": "Houston Texans",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/hou.png",
       "color": "021018",
-      "score": 0
+      "score": 17
      },
      "odds": {
       "provider": "DraftKings",
@@ -7319,12 +7319,12 @@
       "score": 0
      },
      "odds": {
-      "provider": null,
+      "provider": "DraftKings",
       "details": "CHI -3.5",
-      "overUnder": 48.5,
+      "overUnder": 47.5,
       "moneyline": {
-       "home": "-172",
-       "away": "+145"
+       "home": "-184",
+       "away": "+155"
       }
      }
     },
@@ -7355,8 +7355,8 @@
       "details": "BUF -3",
       "overUnder": 52.5,
       "moneyline": {
-       "home": "+150",
-       "away": "-179"
+       "home": "+149",
+       "away": "-178"
       }
      }
     },
@@ -7388,7 +7388,7 @@
       "overUnder": 38.5,
       "moneyline": {
        "home": "-208",
-       "away": "+174"
+       "away": "+173"
       }
      }
     },
@@ -7419,8 +7419,8 @@
       "details": "CIN -7.5",
       "overUnder": 53.5,
       "moneyline": {
-       "home": "+305",
-       "away": "-384"
+       "home": "+306",
+       "away": "-385"
       }
      }
     },
@@ -7484,7 +7484,7 @@
       "overUnder": 42.5,
       "moneyline": {
        "home": "+129",
-       "away": "-153"
+       "away": "-152"
       }
      }
     },
@@ -7515,8 +7515,8 @@
       "details": "LAC -4.5",
       "overUnder": 42.5,
       "moneyline": {
-       "home": "+175",
-       "away": "-210"
+       "home": "+174",
+       "away": "-209"
       }
      }
     },
@@ -7547,8 +7547,8 @@
       "details": "NO -6.5",
       "overUnder": 44.5,
       "moneyline": {
-       "home": "-276",
-       "away": "+227"
+       "home": "-285",
+       "away": "+233"
       }
      }
     },
@@ -7579,8 +7579,8 @@
       "details": "NYJ -3",
       "overUnder": 41.5,
       "moneyline": {
-       "home": "-147",
-       "away": "+124"
+       "home": "-149",
+       "away": "+126"
       }
      }
     },
@@ -7611,8 +7611,8 @@
       "details": "CAR -3",
       "overUnder": 42.5,
       "moneyline": {
-       "home": "+128",
-       "away": "-151"
+       "home": "+126",
+       "away": "-150"
       }
      }
     },
@@ -7643,8 +7643,8 @@
       "details": "BAL -3",
       "overUnder": 41.5,
       "moneyline": {
-       "home": "-149",
-       "away": "+126"
+       "home": "-160",
+       "away": "+135"
       }
      }
     },
@@ -7707,8 +7707,8 @@
       "details": "SF -3",
       "overUnder": 47.5,
       "moneyline": {
-       "home": "+152",
-       "away": "-182"
+       "home": "+149",
+       "away": "-178"
       }
      }
     },
@@ -7771,13 +7771,13 @@
       "details": "DET -6",
       "overUnder": 50.5,
       "moneyline": {
-       "home": "-277",
-       "away": "+227"
+       "home": "-273",
+       "away": "+224"
       }
      }
     }
    ]
   }
  },
- "fetchedAt": "2026-12-24T19:49:10.381Z"
+ "fetchedAt": "2026-12-25T11:13:54.968Z"
 }
