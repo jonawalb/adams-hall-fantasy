@@ -29,10 +29,10 @@ const saved = (text, created_at = "2026-12-17T18:00:00Z") => {
   const [leg] = parseBetInput(text).legs;
   return { id: 1, description: leg.description, market_type: leg.marketType, team_abbr: leg.teamAbbr, line: null, odds: leg.odds, bets: { created_at } };
 };
-/** "won", "lost", "push", "ask" (needs a manual grade) or "wait". */
-const grade = (leg, games = week) => {
-  const { graded, needsVerification } = gradeLegs([leg], games);
-  return graded[0]?.result ?? (needsVerification.length ? "ask" : "wait");
+/** "won", "lost", "push", "ask" (needs a manual grade), "unmatched" (no game after a week) or "wait". */
+const grade = (leg, games = week, now = Date.parse("2026-12-22T06:00:00Z")) => {
+  const { graded, needsVerification, unmatched } = gradeLegs([leg], games, now);
+  return graded[0]?.result ?? (needsVerification.length ? "ask" : unmatched.length ? "unmatched" : "wait");
 };
 const check = (cases) => {
   for (const [text, want] of cases) assert.equal(grade(saved(text)), want, text);
@@ -105,4 +105,46 @@ test("last week's final never grades a new bet", () => {
 
 test("a team not on the scoreboard waits", () => {
   assert.equal(grade(saved("DAL ML")), "wait");
+});
+
+test("team names work without an abbreviation", () => {
+  check([
+    ["Bills -3 -110", "won"], ["Bills -6.5 -110", "lost"], ["Bears +6 -110", "push"], ["Buffalo Bills ML -150", "won"],
+    ["Bills -150", "won"], ["Bears +130", "lost"], ["Pats ML +120", "won"], ["Bills -3 vs Bears", "won"],
+    ["New England Patriots +3", "won"], ["Ravens ML", "push"],
+  ]);
+});
+
+test("totals work with a slashed matchup or team names", () => {
+  check([
+    ["Over 47.5 CHI/BUF -110", "won"], ["Under 47.5 buf/chi", "lost"], ["Over 47.5 Bears/Bills", "won"],
+    ["Over 43.5 NE @ KC", "lost"], ["o47.5 Bills", "won"],
+  ]);
+});
+
+test("ambiguous names are never guessed", () => {
+  check([
+    ["CHI/BUF -3 -110", "ask"], ["Bears @ Bills -3", "ask"], ["Bills Bears", "ask"], ["Bills team total over 30.5", "ask"],
+    ["Boise State Bears -3", "ask"],
+    // Two different games, a city that may be a college, or lowercase words.
+    ["Bills/Chiefs ML", "wait"], ["Buffalo -3 -110", "wait"], ["no touchdown in the first min", "wait"],
+  ]);
+});
+
+test("rival teams that share a city need the nickname", () => {
+  const la = parseGames({ events: [event("1", "2026-12-20T21:25Z", ["LAC", "Los Angeles Chargers", 17], ["LAR", "Los Angeles Rams", 24])] });
+  assert.equal(grade(saved("Rams -3 -110"), la), "won");
+  assert.equal(grade(saved("Chargers ML"), la), "lost");
+  assert.equal(grade(saved("Los Angeles Rams -3 -110"), la), "won");
+  assert.equal(grade({ ...saved("Los Angeles -3 -110"), event_id: "1" }, la), "ask");
+});
+
+test("a leg that matches no game is raised with the crew once, after a week", () => {
+  const leg = saved("Buffalo -3 -110", "2026-12-17T18:00:00Z");
+  assert.equal(grade(leg, week, Date.parse("2026-12-24T17:00:00Z")), "wait");
+  assert.equal(grade(leg, week, Date.parse("2026-12-24T19:00:00Z")), "unmatched");
+  assert.equal(grade({ ...leg, verify_notified_at: "2026-12-24T19:00:00Z" }, week, Date.parse("2026-12-25T19:00:00Z")), "wait");
+  // A matched game that hasn't finished is not "unmatched", however old the bet.
+  const live = parseGames({ events: [mnfLive] });
+  assert.equal(grade(saved("Chiefs ML", "2026-12-01T18:00:00Z"), live), "wait");
 });
