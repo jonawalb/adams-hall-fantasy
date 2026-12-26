@@ -7416,11 +7416,11 @@
      },
      "odds": {
       "provider": "DraftKings",
-      "details": "CIN -8.5",
+      "details": "CIN -9.5",
       "overUnder": 53.5,
       "moneyline": {
-       "home": "+340",
-       "away": "-434"
+       "home": "+341",
+       "away": "-436"
       }
      }
     },
@@ -7779,5 +7779,5 @@
    ]
   }
  },
- "fetchedAt": "2026-12-26T11:46:54.474Z"
+ "fetchedAt": "2026-12-26T12:15:38.490Z"
 }
