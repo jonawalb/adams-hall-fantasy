@@ -2,7 +2,7 @@
  "season": 2026,
  "week": 1,
  "poll": "AP Top 25",
- "fetchedAt": "2026-12-25T12:55:38.750Z",
+ "fetchedAt": "2026-12-26T11:46:54.751Z",
  "rankings": [
   {
    "rank": 1,
@@ -1055,8 +1055,8 @@
    "detail": "12/26 - 12:00 PM EST",
    "venue": "Yankee Stadium",
    "broadcast": "ABC",
-   "spread": "NU -2.5",
-   "overUnder": 42.5,
+   "spread": "NU -3",
+   "overUnder": 43.5,
    "headline": null,
    "home": {
     "abbr": "NU",
@@ -1092,7 +1092,7 @@
    "detail": "12/26 - 2:00 PM EST",
    "venue": "Fenway Park",
    "broadcast": "ESPN",
-   "spread": "JMU -5.5",
+   "spread": "JMU -7",
    "overUnder": 50.5,
    "headline": null,
    "home": {
@@ -1129,8 +1129,8 @@
    "detail": "12/26 - 3:30 PM EST",
    "venue": "Bank of America Stadium",
    "broadcast": "ABC",
-   "spread": "UNC -7",
-   "overUnder": 47.5,
+   "spread": "UNC -7.5",
+   "overUnder": 46.5,
    "headline": null,
    "home": {
     "abbr": "UNC",
@@ -1166,8 +1166,8 @@
    "detail": "12/26 - 5:30 PM EST",
    "venue": "Hancock Whitney Stadium",
    "broadcast": "ESPN",
-   "spread": "MRSH -3.5",
-   "overUnder": 45.5,
+   "spread": "MRSH -4",
+   "overUnder": 43.5,
    "headline": null,
    "home": {
     "abbr": "CMU",
