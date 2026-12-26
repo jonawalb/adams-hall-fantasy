@@ -1,6 +1,6 @@
 // Supabase Edge Function: auto-resolve pending bet legs using ESPN NFL scores.
 // Called every 15 minutes by pg_cron via pg_net.
-// For legs it can't resolve (props, no team match), sends targeted push
+// For legs it can't resolve (props, no game matched within a week), sends targeted push
 // notifications to the verification crew (everyone except the bettor).
 
 import { createClient } from "npm:@supabase/supabase-js@2";
@@ -47,7 +47,7 @@ Deno.serve(async (req) => {
     return Response.json({ message: "no games on scoreboard", resolved: 0 });
   }
 
-  const { graded, needsVerification } = gradeLegs(pendingLegs, games);
+  const { graded, needsVerification, unmatched } = gradeLegs(pendingLegs, games);
   for (const { leg, result } of graded) {
     await admin
       .from("bet_legs")
@@ -56,12 +56,13 @@ Deno.serve(async (req) => {
   }
 
   // Send targeted notifications for legs needing manual verification.
-  if (needsVerification.length > 0) {
+  const toAsk = [...needsVerification, ...unmatched];
+  if (toAsk.length > 0) {
     const { data: allMembers } = await admin
       .from("members")
       .select("id, display_name");
 
-    for (const leg of needsVerification) {
+    for (const leg of toAsk) {
       const bet = leg.bets;
       const bettorId = bet.posted_by;
       const verifiers = (allMembers ?? [])
@@ -81,7 +82,7 @@ Deno.serve(async (req) => {
         },
         body: JSON.stringify({
           title: "Verify Bet",
-          body: `${bettorName}: ${leg.description} — game over, needs W/L`,
+          body: `${bettorName}: ${leg.description} — ${unmatched.includes(leg) ? "no game matched" : "game over"}, needs W/L`,
           url: `/betting/${tag}s-book/`,
           member_ids: verifiers,
         }),
@@ -95,5 +96,5 @@ Deno.serve(async (req) => {
     }
   }
 
-  return Response.json({ resolved: graded.length, needsVerification: needsVerification.length });
+  return Response.json({ resolved: graded.length, needsVerification: toAsk.length });
 });

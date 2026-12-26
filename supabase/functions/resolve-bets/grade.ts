@@ -37,6 +37,29 @@ export function parseGames(data: any): EspnGame[] {
   });
 }
 
+const words = (s: string) => s.toLowerCase().split(/[\s/(),@]+/).filter(Boolean);
+
+const NICKNAMES: Record<string, string[]> = {
+  JAX: ["jags"], MIA: ["fins"], MIN: ["vikes"], NE: ["pats"], PHI: ["philly"], SF: ["niners", "9ers"], TB: ["bucs"],
+};
+const allNames = (abbr: string, name: string) => [...words(`${abbr} ${name}`), ...(NICKNAMES[abbr] ?? [])];
+
+/**
+ * Does the text name this team? Cities don't count: "Buffalo" or "Miami" may be
+ * a college bet. Abbreviations count only in capitals, since "no" and "min" are words.
+ */
+function names(desc: string, abbr: string, name: string): boolean {
+  const nickname = words(name).slice(-1);
+  if (words(desc).some((w) => nickname.includes(w) || NICKNAMES[abbr]?.includes(w))) return true;
+  return abbr !== "" && desc.split(/[\s/(),@]+/).includes(abbr);
+}
+
+/** "kc/lv" or "lv @ kc", in any case. */
+function namesMatchup(desc: string, g: EspnGame): boolean {
+  const pairs = desc.toUpperCase().replace(/\s*[/@]\s*/g, "/").split(/[\s(),]+/);
+  return pairs.includes(`${g.awayAbbr}/${g.homeAbbr}`) || pairs.includes(`${g.homeAbbr}/${g.awayAbbr}`);
+}
+
 /** The game must end after the bet was placed, or last week's score grades it. */
 export function findGame(allGames: EspnGame[], leg: any): EspnGame | null {
   const placed = new Date(leg.bets.created_at).getTime();
@@ -46,10 +69,13 @@ export function findGame(allGames: EspnGame[], leg: any): EspnGame | null {
     const abbr = leg.team_abbr.toUpperCase();
     return games.find((g) => g.homeAbbr === abbr || g.awayAbbr === abbr) ?? null;
   }
-  return null;
+  // No abbreviation saved: use the typed names, unless they point at two games.
+  const desc = leg.description ?? "";
+  const named = games.filter(
+    (g) => names(desc, g.homeAbbr, g.homeName) || names(desc, g.awayAbbr, g.awayName) || namesMatchup(desc, g),
+  );
+  return named.length === 1 ? named[0] : null;
 }
-
-const words = (s: string) => s.toLowerCase().split(/[\s/(),@]+/).filter(Boolean);
 
 // Words a full-game bet may contain besides team names. Anything else (a player,
 // "1H", "team total") means the final score may not settle it.
@@ -65,8 +91,8 @@ export function resolveLeg(
 ): "won" | "lost" | "push" | null {
   // Sportsbook odds have three or more digits; the rest is the bet itself.
   const text = words(leg.description ?? "").filter((w) => !/^[+-]\d{3,}$/.test(w));
-  const home = words(`${game.homeAbbr} ${game.homeName}`);
-  const away = words(`${game.awayAbbr} ${game.awayName}`);
+  const home = allNames(game.homeAbbr, game.homeName);
+  const away = allNames(game.awayAbbr, game.awayName);
   const plain = (w: string) => PLAIN.has(w) || home.includes(w) || away.includes(w);
   const extras = text.filter((w) => !plain(w));
   const stored = leg.line == null ? null : Number(leg.line);
@@ -81,19 +107,26 @@ export function resolveLeg(
     return game.total > line === side.startsWith("o") ? "won" : "lost";
   }
 
-  if (leg.market_type !== "moneyline" && leg.market_type !== "spread") return null;
+  // A bare team name ("Bills" at -150) is a moneyline the parser didn't recognize.
+  const bareTeam = text.length > 0 && text.every((w) => home.includes(w) || away.includes(w));
+  if (leg.market_type !== "moneyline" && leg.market_type !== "spread" && !bareTeam) return null;
 
-  const abbr = (leg.team_abbr ?? "").toUpperCase();
-  const isHome = game.homeAbbr === abbr;
-  if (!isHome && game.awayAbbr !== abbr) return null;
+  // The bet is on the only team named before the number or "ML". "CHI @ BUF -3"
+  // names both, so the crew decides.
+  const marker = text.findIndex((w) => SIGNED.test(w) || w === "ml" || w === "moneyline");
+  // Words both teams share ("Los Angeles") don't tell them apart.
+  const only = (w: string, mine: string[], theirs: string[]) => mine.includes(w) && !theirs.includes(w);
+  const sides = (ws: string[]) => [ws.some((w) => only(w, home, away)), ws.some((w) => only(w, away, home))];
+  let [onHome, onAway] = sides(text.slice(0, marker + 1));
+  if (!onHome && !onAway) [onHome, onAway] = sides(text);
+  if (!onHome && !onAway) {
+    const abbr = (leg.team_abbr ?? "").toUpperCase();
+    [onHome, onAway] = [game.homeAbbr === abbr, game.awayAbbr === abbr];
+  }
+  if (onHome === onAway) return null;
+  const isHome = onHome;
   const teamScore = isHome ? game.homeScore : game.awayScore;
   const oppScore = isHome ? game.awayScore : game.homeScore;
-
-  // "CHI @ BUF -3" is saved under CHI, but the bet is on BUF.
-  const mine = isHome ? home : away;
-  const theirs = isHome ? away : home;
-  const marker = text.findIndex((w) => SIGNED.test(w) || w === "ml" || w === "moneyline");
-  if (text.slice(0, marker + 1).some((w) => theirs.includes(w) && !mine.includes(w))) return null;
 
   if (extras.length > 1 || extras.some((w) => !SIGNED.test(w))) return null;
   const line = stored ?? (extras.length ? Number(extras[0]) : null);
@@ -110,16 +143,27 @@ export function resolveLeg(
   return adjusted > oppScore ? "won" : "lost";
 }
 
-/** Sort pending legs into graded results and legs whose finished game needs a manual W/L. */
-export function gradeLegs(legs: any[], games: EspnGame[]) {
+const UNMATCHED_AFTER = 7 * 24 * 3600_000;
+
+/**
+ * Sort pending legs into graded results, legs whose finished game needs a manual
+ * W/L, and legs that still match no game a week after the bet. Each leg is asked about once.
+ */
+export function gradeLegs(legs: any[], games: EspnGame[], now = Date.now()) {
   const graded: { leg: any; result: "won" | "lost" | "push" }[] = [];
   const needsVerification: any[] = [];
+  const unmatched: any[] = [];
   for (const leg of legs) {
     const game = findGame(games, leg);
-    if (!game || !game.completed) continue;
+    if (!game) {
+      const age = now - new Date(leg.bets.created_at).getTime();
+      if (age > UNMATCHED_AFTER && !leg.verify_notified_at) unmatched.push(leg);
+      continue;
+    }
+    if (!game.completed) continue;
     const result = resolveLeg(leg, game);
     if (result) graded.push({ leg, result });
     else if (!leg.verify_notified_at) needsVerification.push(leg);
   }
-  return { graded, needsVerification };
+  return { graded, needsVerification, unmatched };
 }
