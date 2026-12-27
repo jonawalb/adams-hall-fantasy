@@ -5489,6 +5489,12 @@
   "pos": "RB",
   "proTeamId": 25
  },
+ "4696062": {
+  "id": 4696062,
+  "name": "Antwane Wells Jr.",
+  "pos": "WR",
+  "proTeamId": 1
+ },
  "4696700": {
   "id": 4696700,
   "name": "Tip Reiman",
@@ -5655,7 +5661,7 @@
   "id": 4722893,
   "name": "Jaleel McLaughlin",
   "pos": "RB",
-  "proTeamId": 0
+  "proTeamId": 24
  },
  "4722908": {
   "id": 4722908,
