@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "scoringPeriodId": 16,
- "archivedAt": "2026-12-26T12:15:42.422Z",
+ "archivedAt": "2026-12-27T11:53:34.831Z",
  "final": false,
  "matchups": [
   {
@@ -18,7 +18,7 @@
       "name": "Ja'Marr Chase",
       "pos": "WR",
       "slot": "WR",
-      "points": 0
+      "points": 14
      },
      {
       "playerId": 4567048,
@@ -46,7 +46,7 @@
       "name": "Tyler Warren",
       "pos": "TE",
       "slot": "TE",
-      "points": 0
+      "points": 21.3
      },
      {
       "playerId": 4431299,
@@ -119,18 +119,18 @@
       "points": 0
      },
      {
-      "playerId": 4241474,
-      "name": "Brian Robinson Jr.",
-      "pos": "RB",
-      "slot": "FLEX",
-      "points": 0
-     },
-     {
       "playerId": 3124084,
       "name": "Joey Slye",
       "pos": "K",
       "slot": "K",
       "points": 0
+     },
+     {
+      "playerId": 3116389,
+      "name": "Samaje Perine",
+      "pos": "RB",
+      "slot": "FLEX",
+      "points": 31.6
      }
     ]
    },
@@ -213,7 +213,7 @@
       "name": "Spencer Shrader",
       "pos": "K",
       "slot": "K",
-      "points": 0
+      "points": 5
      },
      {
       "playerId": 4036378,
@@ -234,7 +234,7 @@
       "name": "Bengals D/ST",
       "pos": "D/ST",
       "slot": "BE",
-      "points": 0
+      "points": 10
      },
      {
       "playerId": 4429086,
@@ -337,7 +337,7 @@
       "name": "Joe Burrow",
       "pos": "QB",
       "slot": "QB",
-      "points": 0
+      "points": 21.48
      },
      {
       "playerId": -16020,
@@ -455,14 +455,14 @@
       "name": "Vikings D/ST",
       "pos": "D/ST",
       "slot": "D/ST",
-      "points": 0
+      "points": 7
      },
      {
       "playerId": 4575131,
       "name": "Jacory Croskey-Merritt",
       "pos": "RB",
       "slot": "BE",
-      "points": 0
+      "points": 21.2
      },
      {
       "playerId": 4366031,
@@ -476,7 +476,7 @@
       "name": "Jordan Mason",
       "pos": "RB",
       "slot": "BE",
-      "points": 0
+      "points": 8.5
      },
      {
       "playerId": 4689936,
@@ -497,7 +497,7 @@
       "name": "Jayden Daniels",
       "pos": "QB",
       "slot": "QB",
-      "points": 0
+      "points": 13.420000000000002
      },
      {
       "playerId": 4249087,
@@ -523,7 +523,7 @@
       "name": "Jonathan Taylor",
       "pos": "RB",
       "slot": "BE",
-      "points": 0
+      "points": 13.5
      },
      {
       "playerId": 4890973,
@@ -558,7 +558,7 @@
       "name": "Tee Higgins",
       "pos": "WR",
       "slot": "WR",
-      "points": 0
+      "points": 7.3
      },
      {
       "playerId": 4685278,
@@ -785,7 +785,7 @@
       "playerId": 4567750,
       "name": "Emeka Egbuka",
       "pos": "WR",
-      "slot": "BE",
+      "slot": "WR",
       "points": 0
      },
      {
@@ -862,7 +862,7 @@
       "playerId": 4695883,
       "name": "Jalen Coker",
       "pos": "WR",
-      "slot": "WR",
+      "slot": "BE",
       "points": 0
      },
      {
@@ -925,7 +925,7 @@
       "name": "Aaron Jones Sr.",
       "pos": "RB",
       "slot": "RB",
-      "points": 0
+      "points": 12.500000000000002
      },
      {
       "playerId": -16034,
@@ -953,7 +953,7 @@
       "name": "Will Reichard",
       "pos": "K",
       "slot": "K",
-      "points": 0
+      "points": 6
      },
      {
       "playerId": 4685261,
@@ -974,7 +974,7 @@
       "name": "Jordan Addison",
       "pos": "WR",
       "slot": "WR",
-      "points": 0
+      "points": 7.2
      },
      {
       "playerId": 4427095,
@@ -1014,7 +1014,7 @@
       "name": "Justin Jefferson",
       "pos": "WR",
       "slot": "WR",
-      "points": 0
+      "points": 11.9
      },
      {
       "playerId": 4047365,
@@ -1063,7 +1063,7 @@
       "name": "T.J. Hockenson",
       "pos": "TE",
       "slot": "TE",
-      "points": 0
+      "points": 9.4
      },
      {
       "playerId": 3139477,
@@ -1145,7 +1145,7 @@
       "playerId": 4427366,
       "name": "Breece Hall",
       "pos": "RB",
-      "slot": "RB",
+      "slot": "BE",
       "points": 0
      },
      {
@@ -1159,7 +1159,7 @@
       "playerId": 4239996,
       "name": "Travis Etienne Jr.",
       "pos": "RB",
-      "slot": "BE",
+      "slot": "RB",
       "points": 0
      },
      {
@@ -1174,7 +1174,7 @@
       "name": "Stefon Diggs",
       "pos": "WR",
       "slot": "WR",
-      "points": 0
+      "points": 1.7000000000000002
      },
      {
       "playerId": 4430539,
@@ -1188,7 +1188,7 @@
       "name": "Kirk Cousins",
       "pos": "QB",
       "slot": "BE",
-      "points": 0
+      "points": 13.34
      },
      {
       "playerId": 3917232,
@@ -1251,7 +1251,7 @@
       "name": "Commanders D/ST",
       "pos": "D/ST",
       "slot": "D/ST",
-      "points": 0
+      "points": 9
      }
     ]
    }

@@ -7396,23 +7396,23 @@
      "id": "401873145",
      "date": "2026-12-26T21:30Z",
      "name": "CIN @ IND",
-     "state": "pre",
-     "completed": false,
-     "winner": null,
-     "detail": "12/26 - 4:30 PM EST",
+     "state": "post",
+     "completed": true,
+     "winner": "away",
+     "detail": "Final",
      "home": {
       "abbr": "IND",
       "name": "Indianapolis Colts",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ind.png",
       "color": "003b75",
-      "score": 0
+      "score": 23
      },
      "away": {
       "abbr": "CIN",
       "name": "Cincinnati Bengals",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cin.png",
       "color": "fb4f14",
-      "score": 0
+      "score": 41
      },
      "odds": {
       "provider": "DraftKings",
@@ -7428,23 +7428,23 @@
      "id": "401873147",
      "date": "2026-12-27T01:00Z",
      "name": "WSH @ MIN",
-     "state": "pre",
-     "completed": false,
-     "winner": null,
-     "detail": "12/26 - 8:00 PM EST",
+     "state": "post",
+     "completed": true,
+     "winner": "away",
+     "detail": "Final",
      "home": {
       "abbr": "MIN",
       "name": "Minnesota Vikings",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/min.png",
       "color": "4f2683",
-      "score": 0
+      "score": 10
      },
      "away": {
       "abbr": "WSH",
       "name": "Washington Commanders",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/wsh.png",
       "color": "5a1414",
-      "score": 0
+      "score": 17
      },
      "odds": {
       "provider": null,
@@ -7479,12 +7479,12 @@
       "score": 0
      },
      "odds": {
-      "provider": null,
-      "details": "TB -3",
-      "overUnder": 41.5,
+      "provider": "DraftKings",
+      "details": "TB -3.5",
+      "overUnder": 40.5,
       "moneyline": {
-       "home": "+144",
-       "away": "-172"
+       "home": "+153",
+       "away": "-182"
       }
      }
     },
@@ -7515,8 +7515,8 @@
       "details": "LAC -4.5",
       "overUnder": 42.5,
       "moneyline": {
-       "home": "+178",
-       "away": "-214"
+       "home": "+175",
+       "away": "-210"
       }
      }
     },
@@ -7544,11 +7544,11 @@
      },
      "odds": {
       "provider": null,
-      "details": "NO -6.5",
-      "overUnder": 45.5,
+      "details": "NO -7",
+      "overUnder": 44.5,
       "moneyline": {
-       "home": "-274",
-       "away": "+225"
+       "home": "-346",
+       "away": "+278"
       }
      }
     },
@@ -7576,11 +7576,11 @@
      },
      "odds": {
       "provider": null,
-      "details": "NYJ -3",
-      "overUnder": 41.5,
+      "details": "NYJ -2.5",
+      "overUnder": 40.5,
       "moneyline": {
-       "home": "-152",
-       "away": "+128"
+       "home": "-139",
+       "away": "+118"
       }
      }
     },
@@ -7608,7 +7608,7 @@
      },
      "odds": {
       "provider": null,
-      "details": "CAR -3",
+      "details": "CAR -2.5",
       "overUnder": 42.5,
       "moneyline": {
        "home": "+127",
@@ -7643,8 +7643,8 @@
       "details": "BAL -3",
       "overUnder": 41.5,
       "moneyline": {
-       "home": "-157",
-       "away": "+133"
+       "home": "-155",
+       "away": "+131"
       }
      }
     },
@@ -7676,7 +7676,7 @@
       "overUnder": 51.5,
       "moneyline": {
        "home": "-157",
-       "away": "+132"
+       "away": "+133"
       }
      }
     },
@@ -7704,11 +7704,11 @@
      },
      "odds": {
       "provider": null,
-      "details": "SF -2.5",
+      "details": "SF -3",
       "overUnder": 46.5,
       "moneyline": {
        "home": "+132",
-       "away": "-157"
+       "away": "-156"
       }
      }
     },
@@ -7737,10 +7737,10 @@
      "odds": {
       "provider": null,
       "details": "JAX -3.5",
-      "overUnder": 55.5,
+      "overUnder": 54.5,
       "moneyline": {
-       "home": "+177",
-       "away": "-212"
+       "home": "+153",
+       "away": "-182"
       }
      }
     },
@@ -7771,13 +7771,13 @@
       "details": "DET -6",
       "overUnder": 50.5,
       "moneyline": {
-       "home": "-272",
-       "away": "+223"
+       "home": "-286",
+       "away": "+234"
       }
      }
     }
    ]
   }
  },
- "fetchedAt": "2026-12-26T12:15:38.490Z"
+ "fetchedAt": "2026-12-27T11:53:31.863Z"
 }
