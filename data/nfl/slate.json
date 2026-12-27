@@ -7479,12 +7479,12 @@
       "score": 0
      },
      "odds": {
-      "provider": "DraftKings",
+      "provider": "Draft Kings",
       "details": "TB -3.5",
       "overUnder": 40.5,
       "moneyline": {
-       "home": "+153",
-       "away": "-182"
+       "home": "+152",
+       "away": "-181"
       }
      }
     },
@@ -7547,8 +7547,8 @@
       "details": "NO -7",
       "overUnder": 44.5,
       "moneyline": {
-       "home": "-346",
-       "away": "+278"
+       "home": "-332",
+       "away": "+268"
       }
      }
     },
@@ -7580,7 +7580,7 @@
       "overUnder": 40.5,
       "moneyline": {
        "home": "-139",
-       "away": "+118"
+       "away": "+117"
       }
      }
     },
@@ -7643,8 +7643,8 @@
       "details": "BAL -3",
       "overUnder": 41.5,
       "moneyline": {
-       "home": "-155",
-       "away": "+131"
+       "home": "-153",
+       "away": "+129"
       }
      }
     },
@@ -7736,11 +7736,11 @@
      },
      "odds": {
       "provider": null,
-      "details": "JAX -3.5",
+      "details": "JAX -3",
       "overUnder": 54.5,
       "moneyline": {
-       "home": "+153",
-       "away": "-182"
+       "home": "+151",
+       "away": "-180"
       }
      }
     },
@@ -7779,5 +7779,5 @@
    ]
   }
  },
- "fetchedAt": "2026-12-27T11:53:31.863Z"
+ "fetchedAt": "2026-12-27T12:30:14.341Z"
 }
