@@ -2,7 +2,7 @@
  "season": 2026,
  "week": 1,
  "poll": "AP Top 25",
- "fetchedAt": "2026-12-27T23:22:42.494Z",
+ "fetchedAt": "2026-12-28T09:32:58.853Z",
  "rankings": [
   {
    "rank": 1,
@@ -1240,8 +1240,8 @@
    "detail": "12/28 - 2:00 PM EST",
    "venue": "Navy-Marine Corps Memorial Stadium",
    "broadcast": "ESPN",
-   "spread": "ARMY -3",
-   "overUnder": 44.5,
+   "spread": "ARMY -3.5",
+   "overUnder": 43.5,
    "headline": null,
    "home": {
     "abbr": "VT",
@@ -1277,7 +1277,7 @@
    "detail": "12/28 - 5:00 PM EST",
    "venue": "Snapdragon Stadium",
    "broadcast": "CW",
-   "spread": "ARIZ -9.5",
+   "spread": "ARIZ -10",
    "overUnder": 50.5,
    "headline": null,
    "home": {
@@ -1352,7 +1352,7 @@
    "venue": "Camping World Stadium",
    "broadcast": "ESPN",
    "spread": "CLEM -2.5",
-   "overUnder": 51.5,
+   "overUnder": 50.5,
    "headline": null,
    "home": {
     "abbr": "CLEM",

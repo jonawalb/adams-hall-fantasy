@@ -7652,10 +7652,10 @@
      "id": "401873152",
      "date": "2026-12-27T21:05Z",
      "name": "TEN @ LV",
-     "state": "in",
-     "completed": false,
-     "winner": null,
-     "detail": "15:00 - 4th",
+     "state": "post",
+     "completed": true,
+     "winner": "home",
+     "detail": "Final",
      "home": {
       "abbr": "LV",
       "name": "Las Vegas Raiders",
@@ -7668,7 +7668,7 @@
       "name": "Tennessee Titans",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ten.png",
       "color": "4495d2",
-      "score": 3
+      "score": 10
      },
      "odds": {
       "provider": null,
@@ -7684,23 +7684,23 @@
      "id": "401873153",
      "date": "2026-12-27T21:25Z",
      "name": "SF @ KC",
-     "state": "in",
-     "completed": false,
-     "winner": null,
-     "detail": "1:11 - 3rd",
+     "state": "post",
+     "completed": true,
+     "winner": "home",
+     "detail": "Final",
      "home": {
       "abbr": "KC",
       "name": "Kansas City Chiefs",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/kc.png",
       "color": "e31837",
-      "score": 13
+      "score": 20
      },
      "away": {
       "abbr": "SF",
       "name": "San Francisco 49ers",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png",
       "color": "aa0000",
-      "score": 6
+      "score": 9
      },
      "odds": {
       "provider": null,
@@ -7716,23 +7716,23 @@
      "id": "401873154",
      "date": "2026-12-28T01:20Z",
      "name": "JAX @ DAL",
-     "state": "pre",
-     "completed": false,
-     "winner": null,
-     "detail": "12/27 - 8:20 PM EST",
+     "state": "post",
+     "completed": true,
+     "winner": "away",
+     "detail": "Final",
      "home": {
       "abbr": "DAL",
       "name": "Dallas Cowboys",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/dal.png",
       "color": "002a5c",
-      "score": 0
+      "score": 24
      },
      "away": {
       "abbr": "JAX",
       "name": "Jacksonville Jaguars",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/jax.png",
       "color": "007487",
-      "score": 0
+      "score": 30
      },
      "odds": {
       "provider": "DraftKings",
@@ -7767,17 +7767,17 @@
       "score": 0
      },
      "odds": {
-      "provider": null,
-      "details": "DET -6",
+      "provider": "DraftKings",
+      "details": "DET -6.5",
       "overUnder": 50.5,
       "moneyline": {
-       "home": "-289",
-       "away": "+236"
+       "home": "-323",
+       "away": "+261"
       }
      }
     }
    ]
   }
  },
- "fetchedAt": "2026-12-27T23:22:42.156Z"
+ "fetchedAt": "2026-12-28T09:32:58.558Z"
 }
