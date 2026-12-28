@@ -7767,17 +7767,17 @@
       "score": 0
      },
      "odds": {
-      "provider": "DraftKings",
-      "details": "DET -6.5",
+      "provider": "Draft Kings",
+      "details": "DET -7",
       "overUnder": 50.5,
       "moneyline": {
-       "home": "-323",
-       "away": "+261"
+       "home": "-352",
+       "away": "+282"
       }
      }
     }
    ]
   }
  },
- "fetchedAt": "2026-12-28T09:32:58.558Z"
+ "fetchedAt": "2026-12-28T15:20:38.652Z"
 }

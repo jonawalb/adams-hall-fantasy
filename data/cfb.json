@@ -2,7 +2,7 @@
  "season": 2026,
  "week": 1,
  "poll": "AP Top 25",
- "fetchedAt": "2026-12-28T09:32:58.853Z",
+ "fetchedAt": "2026-12-28T15:20:38.931Z",
  "rankings": [
   {
    "rank": 1,
@@ -1389,7 +1389,7 @@
    "venue": "Alamodome",
    "broadcast": "ESPN",
    "spread": "ORE -3.5",
-   "overUnder": 59.5,
+   "overUnder": 60.5,
    "headline": null,
    "home": {
     "abbr": "ORE",
@@ -1462,8 +1462,8 @@
    "detail": "12/30 - 3:00 PM EST",
    "venue": "Nissan Stadium",
    "broadcast": "ESPN",
-   "spread": "UK -3.5",
-   "overUnder": 45.5,
+   "spread": "UK -4",
+   "overUnder": 44.5,
    "headline": null,
    "home": {
     "abbr": "UK",
@@ -1573,8 +1573,8 @@
    "detail": "12/31 - 2:00 PM EST",
    "venue": "Sun Bowl",
    "broadcast": "CBS",
-   "spread": "UCLA -6.5",
-   "overUnder": 49.5,
+   "spread": "UCLA -7",
+   "overUnder": 48.5,
    "headline": null,
    "home": {
     "abbr": "UCLA",
@@ -1611,7 +1611,7 @@
    "venue": "Allegiant Stadium",
    "broadcast": "ESPN",
    "spread": "USC -1.5",
-   "overUnder": 64.5,
+   "overUnder": 65.5,
    "headline": null,
    "home": {
     "abbr": "MISS",
@@ -1759,7 +1759,7 @@
    "venue": "Rose Bowl",
    "broadcast": "ESPN",
    "spread": "TEX -3",
-   "overUnder": 50.5,
+   "overUnder": 49.5,
    "headline": null,
    "home": {
     "abbr": "WAKE",
