@@ -2,7 +2,7 @@
  "season": 2026,
  "week": 1,
  "poll": "AP Top 25",
- "fetchedAt": "2026-12-29T14:23:05.914Z",
+ "fetchedAt": "2026-12-29T15:47:51.294Z",
  "rankings": [
   {
    "rank": 1,
@@ -1425,7 +1425,7 @@
    "detail": "12/30 - 11:30 AM EST",
    "venue": "EverBank Stadium",
    "broadcast": "ESPN",
-   "spread": "AUB -12.5",
+   "spread": "AUB -14",
    "overUnder": 49.5,
    "headline": null,
    "home": {
@@ -1462,7 +1462,7 @@
    "detail": "12/30 - 3:00 PM EST",
    "venue": "Nissan Stadium",
    "broadcast": "ESPN",
-   "spread": "UK -5.5",
+   "spread": "UK -6",
    "overUnder": 44.5,
    "headline": null,
    "home": {
@@ -1499,7 +1499,7 @@
    "detail": "12/30 - 7:30 PM EST",
    "venue": "State Farm Stadium",
    "broadcast": "TNT",
-   "spread": "MIA -1.5",
+   "spread": "UTAH -1.5",
    "overUnder": 60.5,
    "headline": null,
    "home": {
@@ -1573,7 +1573,7 @@
    "detail": "12/31 - 2:00 PM EST",
    "venue": "Sun Bowl",
    "broadcast": "CBS",
-   "spread": "UCLA -7.5",
+   "spread": "UCLA -8.5",
    "overUnder": 48.5,
    "headline": null,
    "home": {
@@ -1610,7 +1610,7 @@
    "detail": "12/31 - 3:45 PM EST",
    "venue": "Allegiant Stadium",
    "broadcast": "ESPN",
-   "spread": "MISS -1.5",
+   "spread": "MISS -3.5",
    "overUnder": 66.5,
    "headline": null,
    "home": {
