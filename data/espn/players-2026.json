@@ -1289,6 +1289,12 @@
   "pos": "QB",
   "proTeamId": 4
  },
+ "3915802": {
+  "id": 3915802,
+  "name": "Lucky Jackson",
+  "pos": "WR",
+  "proTeamId": 8
+ },
  "3915821": {
   "id": 3915821,
   "name": "Tony Brown",
@@ -2481,7 +2487,7 @@
   "id": 4248425,
   "name": "Carlos Washington Jr.",
   "pos": "RB",
-  "proTeamId": 15
+  "proTeamId": 0
  },
  "4248528": {
   "id": 4248528,
@@ -5685,7 +5691,7 @@
   "id": 4746079,
   "name": "Zach Davidson",
   "pos": "TE",
-  "proTeamId": 0
+  "proTeamId": 2
  },
  "4775196": {
   "id": 4775196,
@@ -5985,7 +5991,7 @@
   "id": 4912052,
   "name": "Justin Joly",
   "pos": "TE",
-  "proTeamId": 15
+  "proTeamId": 0
  },
  "4912218": {
   "id": 4912218,
@@ -6183,7 +6189,7 @@
   "id": 5155179,
   "name": "Jacob De Jesus",
   "pos": "WR",
-  "proTeamId": 12
+  "proTeamId": 0
  },
  "5155825": {
   "id": 5155825,

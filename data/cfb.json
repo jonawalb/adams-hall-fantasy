@@ -2,7 +2,7 @@
  "season": 2026,
  "week": 1,
  "poll": "AP Top 25",
- "fetchedAt": "2026-12-28T15:20:38.931Z",
+ "fetchedAt": "2026-12-29T14:23:05.914Z",
  "rankings": [
   {
    "rank": 1,
@@ -1235,14 +1235,14 @@
    "id": "401874423",
    "date": "2026-12-28T19:00Z",
    "name": "ARMY VS VT",
-   "state": "pre",
-   "completed": false,
-   "detail": "12/28 - 2:00 PM EST",
+   "state": "post",
+   "completed": true,
+   "detail": "Final",
    "venue": "Navy-Marine Corps Memorial Stadium",
    "broadcast": "ESPN",
-   "spread": "ARMY -3.5",
-   "overUnder": 43.5,
-   "headline": null,
+   "spread": null,
+   "overUnder": null,
+   "headline": "Army's ground game leads Black Knights to 34-18 win over Virginia Tech in Military Bowl",
    "home": {
     "abbr": "VT",
     "name": "Virginia Tech Hokies",
@@ -1250,8 +1250,8 @@
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/259.png",
     "color": "6a2c3e",
     "rank": null,
-    "score": 0,
-    "record": "6-6",
+    "score": 18,
+    "record": "6-7",
     "conferenceId": "1",
     "winner": false
    },
@@ -1262,24 +1262,24 @@
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/349.png",
     "color": "000000",
     "rank": null,
-    "score": 0,
-    "record": "7-5",
+    "score": 34,
+    "record": "8-5",
     "conferenceId": "151",
-    "winner": false
+    "winner": true
    }
   },
   {
    "id": "401915453",
    "date": "2026-12-28T22:00Z",
    "name": "DUKE VS ARIZ",
-   "state": "pre",
-   "completed": false,
-   "detail": "12/28 - 5:00 PM EST",
+   "state": "post",
+   "completed": true,
+   "detail": "Final",
    "venue": "Snapdragon Stadium",
    "broadcast": "CW",
-   "spread": "ARIZ -10",
-   "overUnder": 50.5,
-   "headline": null,
+   "spread": null,
+   "overUnder": null,
+   "headline": "Noah Fifita caps his career by leading No. 14 Arizona past Duke 24-14 in Holiday Bowl",
    "home": {
     "abbr": "ARIZ",
     "name": "Arizona Wildcats",
@@ -1287,10 +1287,10 @@
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/12.png",
     "color": "cc0033",
     "rank": 16,
-    "score": 0,
-    "record": "9-3",
+    "score": 24,
+    "record": "10-3",
     "conferenceId": "4",
-    "winner": false
+    "winner": true
    },
    "away": {
     "abbr": "DUKE",
@@ -1299,8 +1299,8 @@
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/150.png",
     "color": "00539b",
     "rank": null,
-    "score": 0,
-    "record": "7-5",
+    "score": 14,
+    "record": "7-6",
     "conferenceId": "1",
     "winner": false
    }
@@ -1314,8 +1314,8 @@
    "detail": "12/29 - 2:00 PM EST",
    "venue": "Protective Stadium",
    "broadcast": "ESPN",
-   "spread": "SC -14.5",
-   "overUnder": 46.5,
+   "spread": "SC -14",
+   "overUnder": 47.5,
    "headline": null,
    "home": {
     "abbr": "SC",
@@ -1351,7 +1351,7 @@
    "detail": "12/29 - 5:30 PM EST",
    "venue": "Camping World Stadium",
    "broadcast": "ESPN",
-   "spread": "CLEM -2.5",
+   "spread": "CLEM -3",
    "overUnder": 50.5,
    "headline": null,
    "home": {
@@ -1388,7 +1388,7 @@
    "detail": "12/29 - 9:00 PM EST",
    "venue": "Alamodome",
    "broadcast": "ESPN",
-   "spread": "ORE -3.5",
+   "spread": "ORE -4.5",
    "overUnder": 60.5,
    "headline": null,
    "home": {
@@ -1425,8 +1425,8 @@
    "detail": "12/30 - 11:30 AM EST",
    "venue": "EverBank Stadium",
    "broadcast": "ESPN",
-   "spread": "AUB -8.5",
-   "overUnder": 50.5,
+   "spread": "AUB -12.5",
+   "overUnder": 49.5,
    "headline": null,
    "home": {
     "abbr": "AUB",
@@ -1462,7 +1462,7 @@
    "detail": "12/30 - 3:00 PM EST",
    "venue": "Nissan Stadium",
    "broadcast": "ESPN",
-   "spread": "UK -4",
+   "spread": "UK -5.5",
    "overUnder": 44.5,
    "headline": null,
    "home": {
@@ -1500,7 +1500,7 @@
    "venue": "State Farm Stadium",
    "broadcast": "TNT",
    "spread": "MIA -1.5",
-   "overUnder": 59.5,
+   "overUnder": 60.5,
    "headline": null,
    "home": {
     "abbr": "UTAH",
@@ -1573,7 +1573,7 @@
    "detail": "12/31 - 2:00 PM EST",
    "venue": "Sun Bowl",
    "broadcast": "CBS",
-   "spread": "UCLA -7",
+   "spread": "UCLA -7.5",
    "overUnder": 48.5,
    "headline": null,
    "home": {
@@ -1610,8 +1610,8 @@
    "detail": "12/31 - 3:45 PM EST",
    "venue": "Allegiant Stadium",
    "broadcast": "ESPN",
-   "spread": "USC -1.5",
-   "overUnder": 65.5,
+   "spread": "MISS -1.5",
+   "overUnder": 66.5,
    "headline": null,
    "home": {
     "abbr": "MISS",
@@ -1758,8 +1758,8 @@
    "detail": "1/1 - 8:00 PM EST",
    "venue": "Rose Bowl",
    "broadcast": "ESPN",
-   "spread": "TEX -3",
-   "overUnder": 49.5,
+   "spread": "TEX -3.5",
+   "overUnder": 44.5,
    "headline": null,
    "home": {
     "abbr": "WAKE",
@@ -1795,7 +1795,7 @@
    "detail": "1/2 - 12:00 PM EST",
    "venue": "Camping World Stadium",
    "broadcast": "ABC",
-   "spread": "OU -3",
+   "spread": "OU -2.5",
    "overUnder": 37.5,
    "headline": null,
    "home": {
@@ -1832,7 +1832,7 @@
    "detail": "1/2 - 3:30 PM EST",
    "venue": "Gerald J. Ford Stadium",
    "broadcast": "ABC",
-   "spread": "MEM -9.5",
+   "spread": "MEM -10.5",
    "overUnder": 55.5,
    "headline": null,
    "home": {
