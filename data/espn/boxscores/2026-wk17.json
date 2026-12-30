@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "scoringPeriodId": 17,
- "archivedAt": "2026-12-30T13:30:41.388Z",
+ "archivedAt": "2026-12-30T18:59:03.233Z",
  "final": false,
  "matchups": [
   {
@@ -778,7 +778,7 @@
       "playerId": 4361370,
       "name": "Chris Olave",
       "pos": "WR",
-      "slot": "FLEX",
+      "slot": "BE",
       "points": 0
      },
      {
@@ -806,7 +806,7 @@
       "playerId": -16023,
       "name": "Steelers D/ST",
       "pos": "D/ST",
-      "slot": "BE",
+      "slot": "D/ST",
       "points": 0
      },
      {
@@ -820,7 +820,7 @@
       "playerId": 3139477,
       "name": "Patrick Mahomes",
       "pos": "QB",
-      "slot": "BE",
+      "slot": "QB",
       "points": 0
      },
      {
@@ -834,7 +834,7 @@
       "playerId": 4432577,
       "name": "C.J. Stroud",
       "pos": "QB",
-      "slot": "QB",
+      "slot": "BE",
       "points": 0
      },
      {
@@ -869,14 +869,14 @@
       "playerId": -16005,
       "name": "Browns D/ST",
       "pos": "D/ST",
-      "slot": "D/ST",
+      "slot": "BE",
       "points": 0
      },
      {
       "playerId": 4600981,
       "name": "Pat Bryant",
       "pos": "WR",
-      "slot": "BE",
+      "slot": "FLEX",
       "points": 0
      }
     ]

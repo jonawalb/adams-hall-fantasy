@@ -7805,12 +7805,12 @@
       "score": 0
      },
      "odds": {
-      "provider": "DraftKings",
+      "provider": "Draft Kings",
       "details": "CIN -10.5",
       "overUnder": 51.5,
       "moneyline": {
-       "home": "-541",
-       "away": "+409"
+       "home": "-530",
+       "away": "+403"
       }
      }
     },
@@ -7841,8 +7841,8 @@
       "details": "JAX -6.5",
       "overUnder": 43.5,
       "moneyline": {
-       "home": "-292",
-       "away": "+238"
+       "home": "-304",
+       "away": "+248"
       }
      }
     },
@@ -7873,8 +7873,8 @@
       "details": "KC -7.5",
       "overUnder": 43.5,
       "moneyline": {
-       "home": "+310",
-       "away": "-391"
+       "home": "+320",
+       "away": "-406"
       }
      }
     },
@@ -7902,11 +7902,11 @@
      },
      "odds": {
       "provider": null,
-      "details": "NO -3",
+      "details": "NO -2.5",
       "overUnder": 44.5,
       "moneyline": {
-       "home": "+136",
-       "away": "-161"
+       "home": "+123",
+       "away": "-145"
       }
      }
     },
@@ -7934,11 +7934,11 @@
      },
      "odds": {
       "provider": null,
-      "details": "CLE -4.5",
+      "details": "CLE -5.5",
       "overUnder": 40.5,
       "moneyline": {
-       "home": "-228",
-       "away": "+189"
+       "home": "-267",
+       "away": "+219"
       }
      }
     },
@@ -7966,11 +7966,11 @@
      },
      "odds": {
       "provider": null,
-      "details": "DAL -3.5",
+      "details": "DAL -3",
       "overUnder": 53.5,
       "moneyline": {
-       "home": "-184",
-       "away": "+155"
+       "home": "-160",
+       "away": "+135"
       }
      }
     },
@@ -7999,10 +7999,10 @@
      "odds": {
       "provider": null,
       "details": "PIT -2.5",
-      "overUnder": 37.5,
+      "overUnder": 38.5,
       "moneyline": {
-       "home": "+116",
-       "away": "-137"
+       "home": "+117",
+       "away": "-138"
       }
      }
     },
@@ -8030,11 +8030,11 @@
      },
      "odds": {
       "provider": null,
-      "details": "BUF -17.5",
+      "details": "BUF -15.5",
       "overUnder": 43.5,
       "moneyline": {
-       "home": "+770",
-       "away": "-1260"
+       "home": "+830",
+       "away": "-1380"
       }
      }
     },
@@ -8063,10 +8063,10 @@
      "odds": {
       "provider": null,
       "details": "MIN -4.5",
-      "overUnder": 37.5,
+      "overUnder": 38.5,
       "moneyline": {
-       "home": "+169",
-       "away": "-202"
+       "home": "+168",
+       "away": "-201"
       }
      }
     },
@@ -8158,11 +8158,11 @@
      },
      "odds": {
       "provider": null,
-      "details": "LV -6",
+      "details": "LV -5.5",
       "overUnder": 46.5,
       "moneyline": {
-       "home": "+221",
-       "away": "-269"
+       "home": "+218",
+       "away": "-265"
       }
      }
     },
@@ -8193,7 +8193,7 @@
       "details": "CHI -5.5",
       "overUnder": 49.5,
       "moneyline": {
-       "home": "-229",
+       "home": "-228",
        "away": "+190"
       }
      }
@@ -8225,8 +8225,8 @@
       "details": "SF -16.5",
       "overUnder": 40.5,
       "moneyline": {
-       "home": "-1620",
-       "away": "+920"
+       "home": "-1700",
+       "away": "+940"
       }
      }
     },
@@ -8289,13 +8289,13 @@
       "details": "GB -3.5",
       "overUnder": 41.5,
       "moneyline": {
-       "home": "-177",
-       "away": "+148"
+       "home": "-174",
+       "away": "+147"
       }
      }
     }
    ]
   }
  },
- "fetchedAt": "2026-12-30T13:30:37.854Z"
+ "fetchedAt": "2026-12-30T18:58:58.504Z"
 }
