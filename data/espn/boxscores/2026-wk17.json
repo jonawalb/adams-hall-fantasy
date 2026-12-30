@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "scoringPeriodId": 17,
- "archivedAt": "2026-12-29T15:47:56.530Z",
+ "archivedAt": "2026-12-30T13:30:41.388Z",
  "final": false,
  "matchups": [
   {
@@ -305,31 +305,10 @@
       "points": 0
      },
      {
-      "playerId": 17372,
-      "name": "Chris Boswell",
-      "pos": "K",
-      "slot": "K",
-      "points": 0
-     },
-     {
-      "playerId": 4688813,
-      "name": "Josh Downs",
-      "pos": "WR",
-      "slot": "BE",
-      "points": 0
-     },
-     {
       "playerId": 3915511,
       "name": "Joe Burrow",
       "pos": "QB",
       "slot": "QB",
-      "points": 0
-     },
-     {
-      "playerId": -16020,
-      "name": "Jets D/ST",
-      "pos": "D/ST",
-      "slot": "BE",
       "points": 0
      },
      {
@@ -340,34 +319,6 @@
       "points": 0
      },
      {
-      "playerId": -16018,
-      "name": "Saints D/ST",
-      "pos": "D/ST",
-      "slot": "D/ST",
-      "points": 0
-     },
-     {
-      "playerId": 4601080,
-      "name": "Raheim Sanders",
-      "pos": "RB",
-      "slot": "BE",
-      "points": 0
-     },
-     {
-      "playerId": 4241985,
-      "name": "J.K. Dobbins",
-      "pos": "RB",
-      "slot": "BE",
-      "points": 0
-     },
-     {
-      "playerId": 4372780,
-      "name": "Tommy Tremble",
-      "pos": "TE",
-      "slot": "TE",
-      "points": 0
-     },
-     {
       "playerId": 4887558,
       "name": "Emanuel Wilson",
       "pos": "RB",
@@ -375,8 +326,57 @@
       "points": 0
      },
      {
-      "playerId": 4241474,
-      "name": "Brian Robinson Jr.",
+      "playerId": 3929645,
+      "name": "Juwan Johnson",
+      "pos": "TE",
+      "slot": "TE",
+      "points": 0
+     },
+     {
+      "playerId": 4360234,
+      "name": "Evan McPherson",
+      "pos": "K",
+      "slot": "K",
+      "points": 0
+     },
+     {
+      "playerId": -16012,
+      "name": "Chiefs D/ST",
+      "pos": "D/ST",
+      "slot": "D/ST",
+      "points": 0
+     },
+     {
+      "playerId": -16002,
+      "name": "Bills D/ST",
+      "pos": "D/ST",
+      "slot": "BE",
+      "points": 0
+     },
+     {
+      "playerId": 4869645,
+      "name": "Caleb Douglas",
+      "pos": "WR",
+      "slot": "BE",
+      "points": 0
+     },
+     {
+      "playerId": 2969939,
+      "name": "Jameis Winston",
+      "pos": "QB",
+      "slot": "BE",
+      "points": 0
+     },
+     {
+      "playerId": 4569682,
+      "name": "Audric Estime",
+      "pos": "RB",
+      "slot": "BE",
+      "points": 0
+     },
+     {
+      "playerId": 4912274,
+      "name": "Sione Vaki",
       "pos": "RB",
       "slot": "BE",
       "points": 0
@@ -475,14 +475,14 @@
       "playerId": 4711533,
       "name": "Ollie Gordon II",
       "pos": "RB",
-      "slot": "BE",
+      "slot": "FLEX",
       "points": 0
      },
      {
       "playerId": -16004,
       "name": "Bengals D/ST",
       "pos": "D/ST",
-      "slot": "BE",
+      "slot": "D/ST",
       "points": 0
      },
      {
@@ -503,7 +503,7 @@
       "playerId": -16033,
       "name": "Ravens D/ST",
       "pos": "D/ST",
-      "slot": "D/ST",
+      "slot": "BE",
       "points": 0
      }
     ]

@@ -2,7 +2,7 @@
  "season": 2026,
  "week": 1,
  "poll": "AP Top 25",
- "fetchedAt": "2026-12-29T15:47:51.294Z",
+ "fetchedAt": "2026-12-30T13:30:38.286Z",
  "rankings": [
   {
    "rank": 1,
@@ -1309,14 +1309,14 @@
    "id": "401874424",
    "date": "2026-12-29T19:00Z",
    "name": "ECU VS SC",
-   "state": "pre",
-   "completed": false,
-   "detail": "12/29 - 2:00 PM EST",
+   "state": "post",
+   "completed": true,
+   "detail": "Final",
    "venue": "Protective Stadium",
    "broadcast": "ESPN",
-   "spread": "SC -14",
-   "overUnder": 47.5,
-   "headline": null,
+   "spread": null,
+   "overUnder": null,
+   "headline": "Sellers' record-setting day leads South Carolina to win over East Carolina in the Birmingham Bowl",
    "home": {
     "abbr": "SC",
     "name": "South Carolina Gamecocks",
@@ -1324,10 +1324,10 @@
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2579.png",
     "color": "73000a",
     "rank": null,
-    "score": 0,
-    "record": "6-6",
+    "score": 35,
+    "record": "7-6",
     "conferenceId": "8",
-    "winner": false
+    "winner": true
    },
    "away": {
     "abbr": "ECU",
@@ -1336,8 +1336,8 @@
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/151.png",
     "color": "582c83",
     "rank": null,
-    "score": 0,
-    "record": "7-5",
+    "score": 27,
+    "record": "7-6",
     "conferenceId": "151",
     "winner": false
    }
@@ -1346,13 +1346,13 @@
    "id": "401874425",
    "date": "2026-12-29T22:30Z",
    "name": "OKST VS CLEM",
-   "state": "pre",
-   "completed": false,
-   "detail": "12/29 - 5:30 PM EST",
+   "state": "post",
+   "completed": true,
+   "detail": "Final",
    "venue": "Camping World Stadium",
    "broadcast": "ESPN",
-   "spread": "CLEM -3",
-   "overUnder": 50.5,
+   "spread": null,
+   "overUnder": null,
    "headline": null,
    "home": {
     "abbr": "CLEM",
@@ -1361,8 +1361,8 @@
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/228.png",
     "color": "f56600",
     "rank": null,
-    "score": 0,
-    "record": "8-4",
+    "score": 21,
+    "record": "8-5",
     "conferenceId": "1",
     "winner": false
    },
@@ -1373,24 +1373,24 @@
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/197.png",
     "color": "fe5c00",
     "rank": null,
-    "score": 0,
-    "record": "8-4",
+    "score": 44,
+    "record": "9-4",
     "conferenceId": "4",
-    "winner": false
+    "winner": true
    }
   },
   {
    "id": "401874426",
    "date": "2026-12-30T02:00Z",
    "name": "HOU VS ORE",
-   "state": "pre",
-   "completed": false,
-   "detail": "12/29 - 9:00 PM EST",
+   "state": "post",
+   "completed": true,
+   "detail": "Final",
    "venue": "Alamodome",
    "broadcast": "ESPN",
-   "spread": "ORE -4.5",
-   "overUnder": 60.5,
-   "headline": null,
+   "spread": null,
+   "overUnder": null,
+   "headline": "No. 20 Oregon rolls past No. 16 Houston 38-16 in Alamo Bowl",
    "home": {
     "abbr": "ORE",
     "name": "Oregon Ducks",
@@ -1398,10 +1398,10 @@
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2483.png",
     "color": "00934b",
     "rank": 17,
-    "score": 0,
-    "record": "8-4",
+    "score": 38,
+    "record": "9-4",
     "conferenceId": "5",
-    "winner": false
+    "winner": true
    },
    "away": {
     "abbr": "HOU",
@@ -1410,8 +1410,8 @@
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/248.png",
     "color": "c8102e",
     "rank": 18,
-    "score": 0,
-    "record": "9-3",
+    "score": 16,
+    "record": "9-4",
     "conferenceId": "4",
     "winner": false
    }
@@ -1425,7 +1425,7 @@
    "detail": "12/30 - 11:30 AM EST",
    "venue": "EverBank Stadium",
    "broadcast": "ESPN",
-   "spread": "AUB -14",
+   "spread": "AUB -14.5",
    "overUnder": 49.5,
    "headline": null,
    "home": {
@@ -1462,8 +1462,8 @@
    "detail": "12/30 - 3:00 PM EST",
    "venue": "Nissan Stadium",
    "broadcast": "ESPN",
-   "spread": "UK -6",
-   "overUnder": 44.5,
+   "spread": "UK -1.5",
+   "overUnder": 42.5,
    "headline": null,
    "home": {
     "abbr": "UK",
@@ -1500,7 +1500,7 @@
    "venue": "State Farm Stadium",
    "broadcast": "TNT",
    "spread": "UTAH -1.5",
-   "overUnder": 60.5,
+   "overUnder": 63.5,
    "headline": null,
    "home": {
     "abbr": "UTAH",
@@ -1573,8 +1573,8 @@
    "detail": "12/31 - 2:00 PM EST",
    "venue": "Sun Bowl",
    "broadcast": "CBS",
-   "spread": "UCLA -8.5",
-   "overUnder": 48.5,
+   "spread": "UCLA -7.5",
+   "overUnder": 49.5,
    "headline": null,
    "home": {
     "abbr": "UCLA",
@@ -1611,7 +1611,7 @@
    "venue": "Allegiant Stadium",
    "broadcast": "ESPN",
    "spread": "MISS -3.5",
-   "overUnder": 66.5,
+   "overUnder": 67.5,
    "headline": null,
    "home": {
     "abbr": "MISS",
@@ -1759,7 +1759,7 @@
    "venue": "Rose Bowl",
    "broadcast": "ESPN",
    "spread": "TEX -3.5",
-   "overUnder": 44.5,
+   "overUnder": 43.5,
    "headline": null,
    "home": {
     "abbr": "WAKE",
@@ -1796,7 +1796,7 @@
    "venue": "Camping World Stadium",
    "broadcast": "ABC",
    "spread": "OU -2.5",
-   "overUnder": 37.5,
+   "overUnder": 38.5,
    "headline": null,
    "home": {
     "abbr": "WIS",
@@ -1832,7 +1832,7 @@
    "detail": "1/2 - 3:30 PM EST",
    "venue": "Gerald J. Ford Stadium",
    "broadcast": "ABC",
-   "spread": "MEM -10.5",
+   "spread": "MEM -10",
    "overUnder": 55.5,
    "headline": null,
    "home": {
@@ -1906,7 +1906,7 @@
    "detail": "1/2 - 7:30 PM EST",
    "venue": "Simmons Bank Liberty Stadium",
    "broadcast": "ABC",
-   "spread": "LSU -7",
+   "spread": "LSU -6.5",
    "overUnder": 52.5,
    "headline": null,
    "home": {

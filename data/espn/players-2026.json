@@ -969,7 +969,7 @@
   "id": 3123052,
   "name": "Michael Badgley",
   "pos": "K",
-  "proTeamId": 23
+  "proTeamId": 0
  },
  "3123075": {
   "id": 3123075,
@@ -3279,7 +3279,7 @@
   "id": 4372019,
   "name": "Jerome Ford",
   "pos": "RB",
-  "proTeamId": 22
+  "proTeamId": 0
  },
  "4372026": {
   "id": 4372026,
@@ -5991,7 +5991,7 @@
   "id": 4912052,
   "name": "Justin Joly",
   "pos": "TE",
-  "proTeamId": 0
+  "proTeamId": 10
  },
  "4912218": {
   "id": 4912218,
