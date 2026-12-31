@@ -2,7 +2,7 @@
  "season": 2026,
  "week": 1,
  "poll": "AP Top 25",
- "fetchedAt": "2026-12-31T13:45:54.769Z",
+ "fetchedAt": "2026-12-31T20:47:59.340Z",
  "rankings": [
   {
    "rank": 1,
@@ -1531,13 +1531,13 @@
    "id": "401874429",
    "date": "2026-12-31T17:00Z",
    "name": "FLA VS NEB",
-   "state": "pre",
-   "completed": false,
-   "detail": "12/31 - 12:00 PM EST",
+   "state": "post",
+   "completed": true,
+   "detail": "Final",
    "venue": "Raymond James Stadium",
    "broadcast": "ESPN",
-   "spread": "FLA -2.5",
-   "overUnder": 47.5,
+   "spread": null,
+   "overUnder": null,
    "headline": null,
    "home": {
     "abbr": "NEB",
@@ -1546,10 +1546,10 @@
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/158.png",
     "color": "e31937",
     "rank": null,
-    "score": 0,
-    "record": "7-5",
+    "score": 22,
+    "record": "8-5",
     "conferenceId": "5",
-    "winner": false
+    "winner": true
    },
    "away": {
     "abbr": "FLA",
@@ -1558,8 +1558,8 @@
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/57.png",
     "color": "0021a5",
     "rank": 19,
-    "score": 0,
-    "record": "8-4",
+    "score": 18,
+    "record": "8-5",
     "conferenceId": "8",
     "winner": false
    }
@@ -1568,13 +1568,13 @@
    "id": "401874396",
    "date": "2026-12-31T19:00Z",
    "name": "SMU VS UCLA",
-   "state": "pre",
+   "state": "in",
    "completed": false,
-   "detail": "12/31 - 2:00 PM EST",
+   "detail": "Halftime",
    "venue": "Sun Bowl",
    "broadcast": "CBS",
-   "spread": "UCLA -10.5",
-   "overUnder": 48.5,
+   "spread": null,
+   "overUnder": null,
    "headline": null,
    "home": {
     "abbr": "UCLA",
@@ -1583,7 +1583,7 @@
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/26.png",
     "color": "2774ae",
     "rank": 15,
-    "score": 0,
+    "score": 17,
     "record": "10-3",
     "conferenceId": "5",
     "winner": false
@@ -1610,8 +1610,8 @@
    "detail": "12/31 - 3:45 PM EST",
    "venue": "Allegiant Stadium",
    "broadcast": "ESPN",
-   "spread": "MISS -4",
-   "overUnder": 69.5,
+   "spread": "MISS -7.5",
+   "overUnder": 71.5,
    "headline": null,
    "home": {
     "abbr": "MISS",
@@ -1647,8 +1647,8 @@
    "detail": "12/31 - 7:30 PM EST",
    "venue": "Reliant Stadium",
    "broadcast": "ESPN",
-   "spread": "MIZ -2.5",
-   "overUnder": 42.5,
+   "spread": "MIZ -3.5",
+   "overUnder": 45.5,
    "headline": null,
    "home": {
     "abbr": "MIZ",
@@ -1684,7 +1684,7 @@
    "detail": "1/1 - 12:00 PM EST",
    "venue": "AT&T Stadium",
    "broadcast": "TNT",
-   "spread": "ND -10",
+   "spread": "ND -10.5",
    "overUnder": 43.5,
    "headline": null,
    "home": {
