@@ -2,7 +2,7 @@
  "season": 2026,
  "week": 1,
  "poll": "AP Top 25",
- "fetchedAt": "2027-01-01T11:57:32.149Z",
+ "fetchedAt": "2027-01-01T14:20:37.761Z",
  "rankings": [
   {
    "rank": 1,
@@ -1612,7 +1612,7 @@
    "broadcast": "ESPN",
    "spread": null,
    "overUnder": null,
-   "headline": "No. 24 Ole Miss beats No. 12 USC 35-24 in Las Vegas Bowl behind Chambliss' 345 yards and 3 TDs",
+   "headline": "Ole Miss beats USC 35-24 in Las Vegas Bowl behind Chambliss' 345 yards, 3 TDs",
    "home": {
     "abbr": "MISS",
     "name": "Ole Miss Rebels",
@@ -1759,7 +1759,7 @@
    "venue": "Rose Bowl",
    "broadcast": "ESPN",
    "spread": "TEX -3.5",
-   "overUnder": 43.5,
+   "overUnder": 44.5,
    "headline": null,
    "home": {
     "abbr": "WAKE",
@@ -1795,8 +1795,8 @@
    "detail": "1/2 - 12:00 PM EST",
    "venue": "Camping World Stadium",
    "broadcast": "ABC",
-   "spread": "OU -2.5",
-   "overUnder": 38.5,
+   "spread": "OU -1.5",
+   "overUnder": 37.5,
    "headline": null,
    "home": {
     "abbr": "WIS",
@@ -1832,7 +1832,7 @@
    "detail": "1/2 - 3:30 PM EST",
    "venue": "Gerald J. Ford Stadium",
    "broadcast": "ABC",
-   "spread": "MEM -10.5",
+   "spread": "MEM -11.5",
    "overUnder": 54.5,
    "headline": null,
    "home": {

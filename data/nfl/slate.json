@@ -7837,7 +7837,7 @@
       "score": 0
      },
      "odds": {
-      "provider": "DraftKings",
+      "provider": "Draft Kings",
       "details": "JAX -6.5",
       "overUnder": 43.5,
       "moneyline": {
@@ -7969,7 +7969,7 @@
       "details": "DAL -3",
       "overUnder": 53.5,
       "moneyline": {
-       "home": "-163",
+       "home": "-162",
        "away": "+137"
       }
      }
@@ -8065,7 +8065,7 @@
       "details": "MIN -3.5",
       "overUnder": 38.5,
       "moneyline": {
-       "home": "+163",
+       "home": "+162",
        "away": "-194"
       }
      }
@@ -8129,8 +8129,8 @@
       "details": "SEA -3.5",
       "overUnder": 45.5,
       "moneyline": {
-       "home": "+159",
-       "away": "-189"
+       "home": "+161",
+       "away": "-192"
       }
      }
     },
@@ -8161,8 +8161,8 @@
       "details": "LV -4.5",
       "overUnder": 46.5,
       "moneyline": {
-       "home": "+192",
-       "away": "-231"
+       "home": "+195",
+       "away": "-235"
       }
      }
     },
@@ -8194,7 +8194,7 @@
       "overUnder": 49.5,
       "moneyline": {
        "home": "-233",
-       "away": "+194"
+       "away": "+193"
       }
      }
     },
@@ -8257,8 +8257,8 @@
       "details": "DEN -2.5",
       "overUnder": 38.5,
       "moneyline": {
-       "home": "+123",
-       "away": "-145"
+       "home": "+125",
+       "away": "-148"
       }
      }
     },
@@ -8297,5 +8297,5 @@
    ]
   }
  },
- "fetchedAt": "2027-01-01T11:57:31.781Z"
+ "fetchedAt": "2027-01-01T14:20:37.476Z"
 }
