@@ -291,7 +291,7 @@
   "id": 2573079,
   "name": "Carson Wentz",
   "pos": "QB",
-  "proTeamId": 16
+  "proTeamId": 0
  },
  "2573401": {
   "id": 2573401,
@@ -4833,7 +4833,7 @@
   "id": 4594749,
   "name": "Michael Trigg",
   "pos": "TE",
-  "proTeamId": 0
+  "proTeamId": 6
  },
  "4595342": {
   "id": 4595342,
@@ -5169,7 +5169,7 @@
   "id": 4685381,
   "name": "Emmanuel Henderson Jr.",
   "pos": "WR",
-  "proTeamId": 0
+  "proTeamId": 21
  },
  "4685382": {
   "id": 4685382,

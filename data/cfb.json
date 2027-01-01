@@ -2,7 +2,7 @@
  "season": 2026,
  "week": 1,
  "poll": "AP Top 25",
- "fetchedAt": "2026-12-31T20:47:59.340Z",
+ "fetchedAt": "2027-01-01T11:57:32.149Z",
  "rankings": [
   {
    "rank": 1,
@@ -1538,7 +1538,7 @@
    "broadcast": "ESPN",
    "spread": null,
    "overUnder": null,
-   "headline": null,
+   "headline": "Anthony Colandrea rallies Nebraska to a 22-18 victory over No. 18 Florida in the ReliaQuest Bowl",
    "home": {
     "abbr": "NEB",
     "name": "Nebraska Cornhuskers",
@@ -1568,14 +1568,14 @@
    "id": "401874396",
    "date": "2026-12-31T19:00Z",
    "name": "SMU VS UCLA",
-   "state": "in",
-   "completed": false,
-   "detail": "Halftime",
+   "state": "post",
+   "completed": true,
+   "detail": "Final",
    "venue": "Sun Bowl",
    "broadcast": "CBS",
    "spread": null,
    "overUnder": null,
-   "headline": null,
+   "headline": "No. 15 UCLA rolls to 30-0 Sun Bowl victory over SMU to set school record with 11 wins",
    "home": {
     "abbr": "UCLA",
     "name": "UCLA Bruins",
@@ -1583,10 +1583,10 @@
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/26.png",
     "color": "2774ae",
     "rank": 15,
-    "score": 17,
-    "record": "10-3",
+    "score": 30,
+    "record": "11-3",
     "conferenceId": "5",
-    "winner": false
+    "winner": true
    },
    "away": {
     "abbr": "SMU",
@@ -1596,7 +1596,7 @@
     "color": "a80000",
     "rank": null,
     "score": 0,
-    "record": "7-5",
+    "record": "7-6",
     "conferenceId": "1",
     "winner": false
    }
@@ -1605,14 +1605,14 @@
    "id": "401874430",
    "date": "2026-12-31T20:45Z",
    "name": "USC VS MISS",
-   "state": "pre",
-   "completed": false,
-   "detail": "12/31 - 3:45 PM EST",
+   "state": "post",
+   "completed": true,
+   "detail": "Final",
    "venue": "Allegiant Stadium",
    "broadcast": "ESPN",
-   "spread": "MISS -7.5",
-   "overUnder": 71.5,
-   "headline": null,
+   "spread": null,
+   "overUnder": null,
+   "headline": "No. 24 Ole Miss beats No. 12 USC 35-24 in Las Vegas Bowl behind Chambliss' 345 yards and 3 TDs",
    "home": {
     "abbr": "MISS",
     "name": "Ole Miss Rebels",
@@ -1620,10 +1620,10 @@
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/145.png",
     "color": "13294b",
     "rank": 21,
-    "score": 0,
-    "record": "8-4",
+    "score": 35,
+    "record": "9-4",
     "conferenceId": "8",
-    "winner": false
+    "winner": true
    },
    "away": {
     "abbr": "USC",
@@ -1632,8 +1632,8 @@
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/30.png",
     "color": "9d2235",
     "rank": 12,
-    "score": 0,
-    "record": "9-3",
+    "score": 24,
+    "record": "9-4",
     "conferenceId": "5",
     "winner": false
    }
@@ -1642,14 +1642,14 @@
    "id": "401874431",
    "date": "2027-01-01T00:30Z",
    "name": "BAY VS MIZ",
-   "state": "pre",
-   "completed": false,
-   "detail": "12/31 - 7:30 PM EST",
+   "state": "post",
+   "completed": true,
+   "detail": "Final",
    "venue": "Reliant Stadium",
    "broadcast": "ESPN",
-   "spread": "MIZ -3.5",
-   "overUnder": 45.5,
-   "headline": null,
+   "spread": null,
+   "overUnder": null,
+   "headline": "Matt Zollers throws 3 TD passes as Missouri beats Baylor 31-28 in fight-filled Texas Bowl",
    "home": {
     "abbr": "MIZ",
     "name": "Missouri Tigers",
@@ -1657,10 +1657,10 @@
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/142.png",
     "color": "f1b82d",
     "rank": null,
-    "score": 0,
-    "record": "7-5",
+    "score": 31,
+    "record": "8-5",
     "conferenceId": "8",
-    "winner": false
+    "winner": true
    },
    "away": {
     "abbr": "BAY",
@@ -1669,8 +1669,8 @@
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/239.png",
     "color": "154734",
     "rank": null,
-    "score": 0,
-    "record": "6-6",
+    "score": 28,
+    "record": "6-7",
     "conferenceId": "4",
     "winner": false
    }
@@ -1685,7 +1685,7 @@
    "venue": "AT&T Stadium",
    "broadcast": "TNT",
    "spread": "ND -10.5",
-   "overUnder": 43.5,
+   "overUnder": 44.5,
    "headline": null,
    "home": {
     "abbr": "ND",
@@ -1833,7 +1833,7 @@
    "venue": "Gerald J. Ford Stadium",
    "broadcast": "ABC",
    "spread": "MEM -10.5",
-   "overUnder": 55.5,
+   "overUnder": 54.5,
    "headline": null,
    "home": {
     "abbr": "LT",
