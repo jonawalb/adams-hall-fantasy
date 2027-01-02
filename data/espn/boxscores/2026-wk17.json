@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "scoringPeriodId": 17,
- "archivedAt": "2027-01-01T14:20:43.887Z",
+ "archivedAt": "2027-01-02T12:23:26.730Z",
  "final": false,
  "matchups": [
   {
@@ -163,14 +163,14 @@
       "playerId": 3915416,
       "name": "DJ Moore",
       "pos": "WR",
-      "slot": "WR",
+      "slot": "BE",
       "points": 0
      },
      {
       "playerId": 4047650,
       "name": "DK Metcalf",
       "pos": "WR",
-      "slot": "FLEX",
+      "slot": "WR",
       "points": 0
      },
      {
@@ -178,13 +178,6 @@
       "name": "Tony Pollard",
       "pos": "RB",
       "slot": "RB",
-      "points": 0
-     },
-     {
-      "playerId": 12483,
-      "name": "Matthew Stafford",
-      "pos": "QB",
-      "slot": "BE",
       "points": 0
      },
      {
@@ -198,14 +191,7 @@
       "playerId": 4575131,
       "name": "Jacory Croskey-Merritt",
       "pos": "RB",
-      "slot": "BE",
-      "points": 0
-     },
-     {
-      "playerId": 4366031,
-      "name": "Tank Dell",
-      "pos": "WR",
-      "slot": "BE",
+      "slot": "FLEX",
       "points": 0
      },
      {
@@ -242,6 +228,20 @@
       "pos": "K",
       "slot": "K",
       "points": 0
+     },
+     {
+      "playerId": 4699354,
+      "name": "Harrison Wallace III",
+      "pos": "WR",
+      "slot": "BE",
+      "points": 0
+     },
+     {
+      "playerId": 4710855,
+      "name": "Konata Mumpfield",
+      "pos": "WR",
+      "slot": "BE",
+      "points": 0
      }
     ]
    }
@@ -259,7 +259,7 @@
       "playerId": 4241389,
       "name": "CeeDee Lamb",
       "pos": "WR",
-      "slot": "WR",
+      "slot": "BE",
       "points": 0
      },
      {
@@ -273,14 +273,14 @@
       "playerId": 4595348,
       "name": "Malik Nabers",
       "pos": "WR",
-      "slot": "FLEX",
+      "slot": "WR",
       "points": 0
      },
      {
       "playerId": 4241478,
       "name": "DeVonta Smith",
       "pos": "WR",
-      "slot": "WR",
+      "slot": "BE",
       "points": 0
      },
      {
@@ -303,13 +303,6 @@
       "pos": "QB",
       "slot": "QB",
       "points": 32.599999999999994
-     },
-     {
-      "playerId": -16030,
-      "name": "Jaguars D/ST",
-      "pos": "D/ST",
-      "slot": "BE",
-      "points": 0
      },
      {
       "playerId": 4887558,
@@ -340,17 +333,10 @@
       "points": 0
      },
      {
-      "playerId": -16002,
-      "name": "Bills D/ST",
-      "pos": "D/ST",
-      "slot": "BE",
-      "points": 0
-     },
-     {
       "playerId": 4869645,
       "name": "Caleb Douglas",
       "pos": "WR",
-      "slot": "BE",
+      "slot": "WR",
       "points": 0
      },
      {
@@ -368,9 +354,23 @@
       "points": 0
      },
      {
-      "playerId": 4912274,
-      "name": "Sione Vaki",
+      "playerId": 5081432,
+      "name": "Antonio Williams",
+      "pos": "WR",
+      "slot": "FLEX",
+      "points": 0
+     },
+     {
+      "playerId": 4429013,
+      "name": "Tank Bigsby",
       "pos": "RB",
+      "slot": "BE",
+      "points": 0
+     },
+     {
+      "playerId": 15818,
+      "name": "Keenan Allen",
+      "pos": "WR",
       "slot": "BE",
       "points": 0
      }
@@ -451,13 +451,6 @@
       "points": 0
      },
      {
-      "playerId": 4571557,
-      "name": "Spencer Shrader",
-      "pos": "K",
-      "slot": "K",
-      "points": 0
-     },
-     {
       "playerId": 4036378,
       "name": "Jordan Love",
       "pos": "QB",
@@ -498,6 +491,13 @@
       "pos": "D/ST",
       "slot": "BE",
       "points": -4
+     },
+     {
+      "playerId": 2473037,
+      "name": "Jason Myers",
+      "pos": "K",
+      "slot": "K",
+      "points": 0
      }
     ]
    }
@@ -903,7 +903,7 @@
       "playerId": 4567750,
       "name": "Emeka Egbuka",
       "pos": "WR",
-      "slot": "BE",
+      "slot": "FLEX",
       "points": 0
      },
      {
@@ -924,7 +924,7 @@
       "playerId": 16737,
       "name": "Mike Evans",
       "pos": "WR",
-      "slot": "FLEX",
+      "slot": "BE",
       "points": 0
      },
      {
