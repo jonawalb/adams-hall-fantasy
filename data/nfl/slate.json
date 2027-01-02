@@ -7837,12 +7837,12 @@
       "score": 0
      },
      "odds": {
-      "provider": "Draft Kings",
+      "provider": "DraftKings",
       "details": "JAX -6.5",
       "overUnder": 43.5,
       "moneyline": {
-       "home": "-309",
-       "away": "+251"
+       "home": "-306",
+       "away": "+249"
       }
      }
     },
@@ -8033,8 +8033,8 @@
       "details": "BUF -15.5",
       "overUnder": 44.5,
       "moneyline": {
-       "home": "+950",
-       "away": "-1740"
+       "home": "+910",
+       "away": "-1600"
       }
      }
     },
@@ -8297,5 +8297,5 @@
    ]
   }
  },
- "fetchedAt": "2027-01-02T12:23:22.361Z"
+ "fetchedAt": "2027-01-02T12:53:55.767Z"
 }
